@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-02",
+ "fetched_at": "2026-12-02 15:20",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "美国亿万富翁投资者沃伦·巴菲特逝世，享年96岁",
+   "summary": "被誉为“奥马哈先知”的美国亿万富翁投资者沃伦·巴菲特逝世，享年96岁。作为投资界的传奇人物，巴菲特以其卓越的价值投资理念影响了全球金融市场。他在最后的致股东信中已流露出淡出意向，全球各大主流媒体均对其传奇一生进行了深度报道。",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DeFFKaFROckVUd2tuYmZnd1lzb3N4VWtWZnRuSEpCWXJfb05OQ2NiUGdWUy1wcm9wcl9sWEdMQm10dHhXNVd0SHA2QVh4Tlg4bEhoa2hn?oc=5",
+   "pubTime": "15:12",
+   "pubTs": "2026-12-02T15:12:17+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "受AI热潮推动亚洲股市预计走高，美债价格下跌",
+   "summary": "受人工智能板块持续走强的带动，亚洲股市在最新交易时段呈现上涨态势。与此同时，美国国债价格出现下滑。市场分析认为，AI技术的广泛应用和需求增长正成为推动区域股市上涨的核心动力，投资者正密切关注全球宏观经济数据的进一步指引。",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
+   "pubTime": "13:02",
+   "pubTs": "2026-12-02T13:02:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "AI需求回升推动亚洲股市反弹",
+   "summary": "随着市场对人工智能技术的需求重新抬头，亚洲股市在近期交易中表现稳健并实现反弹。投资者对AI产业链的长期增长潜力保持乐观，这一情绪有效抵消了部分宏观经济不确定性，推动了区域内科技股及相关供应链企业的股价走高。",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iT0g4WmRndGZtUHFEQTJZV1ZIeE1MRnItWjYxU2hXX2RPSXhQZmxkNk4wRzdaQlRqNGp3V0pnbGloeUQ0LVFvaUlKSzAtM1RBRWJzZmlsMUFVcjRLVFpkVGFvR0NTM19EcG53NElzS2w?oc=5",
+   "pubTime": "12:50",
+   "pubTs": "2026-12-02T12:50:01+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达CEO黄仁勋就丑闻及芯片走私指控接受国会质询",
+   "summary": "英伟达首席执行官黄仁勋近日就婚外情丑闻及芯片走私指控接受美国国会质询。黄仁勋否认在私情中泄露公司机密，但其回答被议员批评为“选择性失明”。目前英伟达正面临严厉的监管审查，法律专家认为其面临的国会考验才刚刚开始。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVVYzR1SkExTGg1WDBlYXRKcUNlVTVEMS1RcUJBNmluMV9XWlQxVjR0dG1pU2p6OTNWb2MxLTZnZ1VUMHkxWnRrdEE0SVh2eUprZVN1RFRaajVjbDZMM0VKZUxJRGR4UEpwU1hQelZpMVNvU3JmTWpySmctbFFvaUR6WjBQazBhdEE?oc=5",
+   "pubTime": "11:52",
+   "pubTs": "2026-12-02T11:52:13+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "加拿大全球事务部遭网络攻击，逾12万份文件泄露",
+   "summary": "加拿大政府披露其全球事务部遭到大规模网络攻击，导致约12.5万份文件被窃取。此次攻击疑似涉及人工智能技术，加政府警告称可能因此暂停部分在线服务。目前相关部门正对数据泄露的范围进行调查，总理特鲁多证实部分敏感数据已遭到破坏。",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZW5scG9uWjBFZFIwWmRfS0dTX2lxbzRFRFFRcFRMLTQ4cEp4SmU5RFhHVU9FX1NmU1IwZVlwRUNLT003d29UMjRUZUhkaTFVQmdXMkdkSl9EM1BqVEVBR0p0TTZrY1p5cWlqQWc5RV9XUWVkLVYxM0N3WmNTM0RpUkFheXM5ZUtTTmpCYnp6d1hBM1BYeF8zMVU1eUxZdUE5dnNrTS1BbEJfbGc0aGwzOThrSdIBuAFBVV95cUxOMVRFbzF5czhjdllEQ1FObXl0VmViLTZHYW1YbEJtXzdWM2lhVXUtUWJTT0s0d2FzLTlVM3c1d1c2ZjA2NUhQNUdjcTBlSjkzLXpsdnAxRy01Y0RsTHNqZjdtalpnb1dkbmliUFFKRno1SFJCNzdEQVVjSFNRTmFkS0tzNWVmaFRoY0lOWU9BUWlpMzdIN0dta2hVcTdENEttYW9JLUI4Yjl5cFRaNkVOWjdSNkctRjBF?oc=5",
+   "pubTime": "10:49",
+   "pubTs": "2026-12-02T10:49:28+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国家长起诉谷歌，要求禁止Gemini AI进入校园",
+   "summary": "一群美国学生家长对谷歌提起诉讼，要求学校停止使用Gemini人工智能技术。原告认为AI工具在教育环境中的应用存在潜在风险，并呼吁彻底消除校园内的AI影响。此案引发了公众对科技巨头将AI引入课堂的广泛讨论及对学生隐私保护的担忧。",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVpUcGczaEFsb08tbGtyVFhSTFJTekhQam5RZ0lHWkl0T2l5V0pSNDdpcjNoVWRiY3B2NHEzTXhKeUplbVF2amVtZjBlWVNBQjBKcFNuN1A3ZXBxbE1DVjc0NHpVMmIzaDhjbTdWVF9tNDBjcG1lVDJWZmc3XzJxc0dOOA?oc=5",
+   "pubTime": "10:38",
+   "pubTs": "2026-12-02T10:38:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "科罗拉多州科尔特斯市发生三人命案，警方公布调查进展",
+   "summary": "美国科罗拉多州科尔特斯市警方发布了关于当地麦当劳餐厅发生的三人命案的新信息。这起致命枪击案造成包括一名青少年在内的三人死亡，引发了当地社区的深切哀悼。目前警方正在进一步调查案件细节及犯罪动机，并对受害者家属表示慰问。",
+   "source": "KRQE",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORnZwbUxsVUxqM29kQUFDeHZCOUdUU2ZGXzZKaG91UGxmY01zVlh5aVR3UldwZ1VmM1FMeTd1bnFUMjBtaDFfbHhoc3pmYURLYnNLd1psaDV5YjROc21pdExKZDJ4eHk4RnhqWXlJTzBfMUpkYmRyZWNjcnRUZWttV19UZGZzMUx6ajJybGtqeHBOQU04MThTaVlBNkFNelc0c0lz0gGoAUFVX3lxTE5pck1lNHhkNktqN3YteEdFUW1PcHJOeGJvOG9iWVIwWUxzamFtWklidU1mVzhYTWo3VnJhTDhhQ1puUE5YQ2tLTTg1MWpsRkZRa2NOY1Nwc0I3UW1MYnpFdVRDNldUNkRVUkpRYzgzNmpZWnJoV2lKM255Y0NZalpucms4RjdEWFRwR0pyTGxrNGlPZXpUQWlPanAwd0ZNYWhuUDl5bTN6dA?oc=5",
+   "pubTime": "08:15",
+   "pubTs": "2026-12-02T08:15:38+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "比亚迪发文悼念巴菲特 感念早期投资给予的信任与支持",
+   "summary": "美国传奇投资人巴菲特逝世，享年96岁。比亚迪发文悼念，回顾了2008年伯克希尔哈撒韦在芒格推荐下对公司的早期投资，称巴菲特的信任为公司坚持技术创新注入了信心与动力，其投资智慧深刻影响了全球经营者。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261202-10093296",
+   "pubTime": "15:10",
+   "pubTs": "2026-12-02T15:10:34+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "韩总统府：将同中国等国家密切沟通推动解决朝核问题",
+   "summary": "针对朝鲜领导人金正恩对中国进行国事访问，韩国总统府表示将与中方等有关国家保持密切沟通。韩方期待此次朝中交流能为半岛和平稳定做出贡献，并希望继续与各方合作推动朝核问题的解决，为重启对话营造有利环境。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261202-10093135",
+   "pubTime": "14:46",
+   "pubTs": "2026-12-02T14:46:12+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "郑丽文率国民党党务高层鞠躬道歉：选举结果不符预期",
+   "summary": "台湾国民党在“九合一”地方选举中失利，执政县市减至11个。面对党内要求下台的压力，党主席郑丽文率高层鞠躬道歉，坦言选举结果不符预期。她表示将与地方首长共商对策以迎战2028年大选，并对党内究责声浪作出回应。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261202-10093085",
+   "pubTime": "14:34",
+   "pubTs": "2026-12-02T14:34:07+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "郑丽文宴请国民党中常委 李乾龙否认党内筹组“倒郑联盟”",
+   "summary": "国民党在地方选举失利后频传“逼宫”传闻。党主席郑丽文出席了副主席李乾龙宴请中常委的午宴。李乾龙在受访时否认了党内存在“倒郑联盟”或要求召开临时全代会的说法，强调此次聚餐仅为每月例行活动，并非针对人事变动。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261202-10092930",
+   "pubTime": "14:12",
+   "pubTs": "2026-12-02T14:12:10+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国推进“三大球”管理体制机制改革",
+   "summary": "针对近年来中国“三大球”项目成绩下滑的现状，国家体育总局印发意见，宣布将分类推进足球、篮球、排球管理体制机制改革。通过畅通各类主体参与渠道，鼓励高校、企事业单位及社会力量深度参与，旨在提升竞技体育整体实力。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261202-10092890",
+   "pubTime": "14:07",
+   "pubTs": "2026-12-02T14:07:54+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "习近平彭丽媛与金正恩夫妇茶叙 强调加强中朝党际交流",
+   "summary": "中国国家主席习近平偕夫人彭丽媛在中南海与访华的朝鲜领导人金正恩夫妇举行茶叙。习近平强调，中朝关系本质是社会主义国家间的关系，双方应加强党际交流互鉴。两国领导人就保持高层交往及深化务实合作达成重要共识。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261202-10092893",
+   "pubTime": "14:05",
+   "pubTs": "2026-12-02T14:05:52+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "据报腾讯阿里字节将部分预算转向中国国产晶片",
+   "summary": "受美国对华半导体限制措施升级影响，腾讯、阿里巴巴和字节跳动等科技巨头正调整预算。路透社报道称，这些公司计划将原定采购英伟达芯片及算力服务的部分资金转向国产替代产品，以应对美国对先进算力资源获取的持续封锁。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261202-10092813",
+   "pubTime": "13:55",
+   "pubTs": "2026-12-02T13:55:19+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "超大头寸押注“降息交易”：交易员正豪赌美联储犯错？",
+   "summary": "期权市场近期出现巨量头寸，押注美联储将在一年内被迫转向降息。尽管目前主流预期仍为加息，但部分交易员担忧激进的紧缩政策将导致经济衰退。此外，对AI投资热潮的质疑也加剧了市场焦虑，促使投资者通过衍生品对冲风险。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2550603",
+   "pubTime": "14:45",
+   "pubTs": "2026-12-02T14:45:42+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "年内1700多亿赎回退出，存量银行优先股已跌破5000亿，永续债接力补充资本",
+   "summary": "随着市场利率下行，商业银行纷纷赎回早期发行的高息优先股，转而通过低成本永续债补充资本。今年以来已有8家银行赎回逾1700亿元优先股，存量规模跌破5000亿元。业内预计永续债将取代优先股，成为银行补充一级资本的首选。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2550551",
+   "pubTime": "14:45",
+   "pubTs": "2026-12-02T14:45:35+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "年度冠军基生悬念，“新贵基”三天涨25%，能反超第一？",
+   "summary": "2026年主动权益基金冠军争夺战进入白热化。目前易方达供给改革以超过94%的收益率暂居榜首，但排名第三的汇安趋势动力在过去三个交易日内净值暴涨逾25%，迅速缩小了与前两名的差距，使得年度冠军归属在最后一个月产生悬念。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2550609",
+   "pubTime": "14:34",
+   "pubTs": "2026-12-02T14:34:08+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "蛰伏的猛虎：读懂俄罗斯股票市场不断变化的格局",
+   "summary": "俄罗斯股票市场在外部限制与波动中展现出独特格局。尽管面临跨境金融限制，但凭借成熟的上市公司群体、规模庞大的本土投资者以及不断演进的金融基础设施，该市场仍具吸引力。专家建议在评估时需综合考虑其宏观环境与特有风险。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2549415",
+   "pubTime": "14:32",
+   "pubTs": "2026-12-02T14:32:36+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "全新VLE MPV中国首秀、Momenta R7世界模型量产上车 佟欧福：该花的时间一分一秒都不会少",
+   "summary": "梅赛德斯-奔驰在广州车展首秀全新VLE MPV，并展示了涵盖四大品牌的26款产品。集团董事佟欧福表示，中国是奔驰全球最重要的市场和创新沃土，公司将致力于为中国客户量身打造豪华产品，通过多元化的产品矩阵满足本土出行需求。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2550558",
+   "pubTime": "14:07",
+   "pubTs": "2026-12-02T14:07:42+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "固液电池批量上车“元年”将至 车企再次打响“卡位战”",
+   "summary": "随着2027年固液电池批量上车的行业共识临近，各大车企展开技术布局。东风汽车近期完成了硫化物全固态电芯试制服务的招标，由上海屹锂中标。这是主流央企首次以正式采购形式推进该类电芯的车规级试制，标志着产业化进程提速。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2550572",
+   "pubTime": "13:59",
+   "pubTs": "2026-12-02T13:59:48+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
+   "summary": "国务院总理李强在厦门同世界银行、国际货币基金组织等十家主要国际经济组织负责人举行“1+10”对话会。李强指出，当前世界经济在动荡中展现韧性，但也存在深层次矛盾，呼吁国际社会共同探讨推动全球经济强劲、可持续增长的路径。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2550543",
+   "pubTime": "13:28",
+   "pubTs": "2026-12-02T13:28:46+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
