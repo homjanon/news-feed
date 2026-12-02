@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-02",
+ "fetched_at": "2026-12-02 22:30",
+ "translator": "gemini-3-flash(7条) + agnes-3.0-flash(14条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "沃伦·巴菲特逝世：格雷格·阿贝尔、蒂姆·库克等各界人士发文哀悼",
+   "summary": "“奥马哈先知”沃伦·巴菲特逝世，格雷格·阿贝尔、蒂姆·库克等商界领袖纷纷表达哀悼。其1570亿美元遗产的去向引发关注，据悉其子女在继承方面须遵守严格规定。全球投资界正共同缅怀这位传奇投资者的离去。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV2NodjBlWDkxWlFhZmNZR1JJaUhMbFBuMUVVRngwUmR3cC1NUmxvR3JwSGZlNmE2aG5mZ3lNYjE1c1oyd1BKSzE3VzJSY1VXYlNXUkw1RzBqVkdWb2dFWHByb0xJdVNjeDJSVks3dURxVGtURWxGaDFSTTZPVXAyOTVISTRkQ0xVLVZpZldsaG14UzloaTkzZEFSeEY0X2J1NHl2eGpCSnZNaGlnRDZfM0x3OGtjMjdpZE55WkNNbzV4MXFPZGtvVi1Qc2hqcU1ZX2s5Q3ptU2I0emRYUVVUaUxzeTRYdDVpTXc?oc=5",
+   "pubTime": "22:00",
+   "pubTs": "2026-12-02T22:00:18+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "今日美股：黄仁勋出席听证会后科技股反弹受阻",
+   "summary": "美股科技股反弹势头在英伟达CEO黄仁勋出席国会听证会后陷入停滞。黄仁勋在会上承认部分AI芯片被转运至中国，有议员指责其存在“蓄意视而不见”的行为。此事引发了市场对芯片出口管制及合规性的高度关注。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUt2SkIteVZOZmtkUk00d2JsaWp5M1J2NEZhaXBLZnRyTU1tbHphSUdIWG1jT0N1NzZ5VU1WSTEybHM0c2pEbEVOMVBhLVZzYTU1U1RrSUJGMXZfaS0zeXhoemJqaGRrQW5qQnRVYkRfNjhqRmo1UGJWcnNrdlZhSUd1d2czdUk?oc=5",
+   "pubTime": "21:28",
+   "pubTs": "2026-12-02T21:28:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国11月私营部门新增就业7.6万人，基本符合市场预期",
+   "summary": "ADP报告显示，美国私营部门11月新增就业人数为7.6万人，与市场预期基本持平，表明劳动力市场保持稳定。受此数据影响，金价在盘中高点附近波动。该数据为即将公布的非农就业报告提供了重要的市场参考。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0ZTOTF1MWRsOThGOFRhM0ZHSC1zb1ZyU3R6ZlNHY3E4bV90NTk5akdtOTBYa2JpcDFQcHVoamJNQW5ISTc5R1hmeTJBQVFCRUFNNEVxLW42NDlCSlBYNXpXekN2YTlUUDdpb2dnSVg2Y3dSR0F0UGhHMXJaOHd0dUJkcTlIS2x4bF9ucDlDZTAwak41OE45U0F3NVcyWmREMXp3Q0M5NznSAa4BQVVfeXFMTklSdVA0aWZwYXNDWDJhZ2NHNFgwUXBfeDg5S3dZVFZTMEVmSDg3ZDZfVXdJMnVocnFZZF94QmhqSGk2dTF0d0twR0pCb3p1dUJMei0yN0JtSWk0QmhObDlEd28yVG1CcDRjWVc3RkhjSmZNVHBJSzdOWFhlRm5hZXZ3YWpRcmdKYkFvNmpxVWlmNHhrY3prOWVlZTVUTFR5a3ZnZGpmUDFNYjlkZXNR?oc=5",
+   "pubTime": "21:15",
+   "pubTs": "2026-12-02T21:15:01+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "优步与现代汽车在拉斯维加斯启动无人驾驶出租车服务",
+   "summary": "优步与现代汽车支持的Motional公司在拉斯维加斯正式推出无人驾驶出租车服务，并取消了安全员。用户现在可以通过优步应用预约自动驾驶汽车。此外，亚马逊旗下的Zoox也计划加入优步平台，标志着自动驾驶商业化进程加速。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObDZEcm5TalRoSkt2b1F2d2VUbWpLM3U4c2pNdnJreWpvWklabEtBV0N5VEE1N05SOFhfdTFYWDVKSjNrRVVkTFRJczY3NXVXUUZNeGh3bUlhSkpzeVVuYTExcE1NUkNKb0ozQjVGNjZ0RXRMVUdWQ3FtbGo3MTBuWG94QTg0Vll2NHp0Z1lGNHQ4WXc?oc=5",
+   "pubTime": "21:00",
+   "pubTs": "2026-12-02T21:00:05+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "福特汽车将停止在德国科隆生产整车",
+   "summary": "福特汽车宣布将停止在德国科隆的整车生产，结束了在该国近一个世纪的制造历史。此举预计将产生高达22亿美元的费用。福特正调整其在欧洲的战略，此次停产是其全球业务重组及向电动化转型过程中的重大挫折。",
+   "source": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORlU3dmtKcGthQnlZV1MtNFctNlpXLXlHdkVBQlhlaTZoSWZWeVJXMGtIUm9NRHhZRWVsekVlREF5c0hqemJRQlhrQzExNHNiQWlCTlNScTUySG41U0pFUzVvWXZuaDFhNVFwWXJ6SWVUcmlXOE5PYmRkbnQxeVZXLWJDU0MzZ9IBhgFBVV95cUxNQnBkdGRKZ2YwcWtxTlI2bUhTOGRWT25fTWFGbEg2M1hBVlBoMGtBbG5YLXl2Q2dFLURJQVpNWDk4OEg2VTk4c1UyMjFZeWRUNTAxZUQtSkFmMlRtTHJldzZMdHNDQk80Q01LWkRWVWZaLTM3TS1iTllrLXZSRURKTVYxTTM3dw?oc=5",
+   "pubTime": "19:37",
+   "pubTs": "2026-12-02T19:37:30+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "黄仁勋称对华芯片销售利好美国，但该观点引发争议",
+   "summary": "英伟达CEO黄仁勋辩称向中国销售芯片最终将使美国受益，但这一立场遭到多方质疑。近期调查发现，受限制的英伟达芯片出现在与黄仁勋亲属相关的中国公司。此事凸显了美国芯片巨头在出口管制与全球市场利益之间的复杂博弈。",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDFNTmIxNHRWc21NU0VHVHhLbnhaUWdFaWY1TVdWWEFlR284N2ZmSlBNM3hpd01ubjZjQUppUVhJVjl1YXNyMFpBWUV5cU5CajIyVC1SR29jSVE0YjRfZTNCS3AxOEJwNFlVUjdMTkMtSmtqeV9JeUhmN2FCOFd6dFZnRHc2VjZYaUlRbnVQRk9fRFBfSHpIZlJ5Q0RFWUNCOHc?oc=5",
+   "pubTime": "19:27",
+   "pubTs": "2026-12-02T19:27:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "特朗普政府制定医疗人工智能支付路线图",
+   "summary": "特朗普政府公布了医疗保健领域AI报销的路线图，美国医保中心（CMS）提议根据临床AI的实际效果进行支付。专家指出，虽然AI具有降低通胀的潜力，但目前仍处于投入阶段。该政策旨在通过经济激励推动AI技术在医疗诊断中的应用。",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vbHFsbjU2VDlHeTc3SC1CTmlmRkJKSnR1SVUtM0lZUjVZajFlZkdaNXh3bGhwUWdRYXBpbUc1cFh3bjh0dGZkRzViQXNESVRoSERKdGVGdEp3cHltUzc2UC1xX0pHOVlWa3VOMjd3?oc=5",
+   "pubTime": "19:18",
+   "pubTs": "2026-12-02T19:18:46+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "忧作品遭AI盗用 独立艺术家纷纷退出脸书和Instagram",
+   "summary": "因AI仿制作品泛滥及Meta拟修改服务条款，独立艺术家担忧知识产权受损，纷纷退出脸书和Instagram等平台以保护生计与权益。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261202-10093891",
+   "pubTime": "22:25",
+   "pubTs": "2026-12-02T22:25:42+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "少子化加剧兵源短缺 日本自卫队拟10年裁军1万人靠科技补足",
+   "summary": "受少子化影响，日本自卫队兵源短缺，计划10年内削减1万人编制，并引入无人机和人工智能等技术弥补人力缺口，确保国防实力。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261202-10095722",
+   "pubTime": "22:13",
+   "pubTs": "2026-12-02T22:13:49+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "美国本季流感已致至少3400人死亡",
+   "summary": "美疾控中心数据显示，本流感季累计病例至少460万例，住院逾6.1万例，死亡至少3400例。预计12月中旬住院及急诊人数将进一步上升。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261202-10094820",
+   "pubTime": "21:58",
+   "pubTs": "2026-12-02T21:58:24+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "澳大利亚维州选举惨败暴露工党困境 阿尔巴尼斯须正视民怨",
+   "summary": "澳大利亚工党在维州选举惨败，失去执政地位，暴露支持基础瓦解问题。分析称总理阿尔巴尼斯需正视民怨，否则联邦政府恐重蹈覆辙。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261202-10094852",
+   "pubTime": "21:19",
+   "pubTs": "2026-12-02T21:19:56+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "黄仁勋首认英伟达晶片转运中国 被批刻意无视国家安全",
+   "summary": "英伟达CEO黄仁勋在国会质询中首次承认芯片被转运至中国，遭共和党议员批评其无视国家安全，令其在国安问题上的信誉受损。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261202-10094951",
+   "pubTime": "21:07",
+   "pubTs": "2026-12-02T21:07:56+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "加密货币价格暴跌 特朗普家族数天蒸发近8.4亿新元",
+   "summary": "因投机热度消退及内部纠纷，特朗普家族旗下加密货币WLFI价格暴跌，导致其商业版图数天内账面损失约6.5亿美元，凸显金融风险。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261202-10094414",
+   "pubTime": "20:30",
+   "pubTs": "2026-12-02T20:30:23+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "中朝会谈通报再未提无核化 李在明三步走方案受考验",
+   "summary": "中朝首脑会谈通报第三次未提及半岛无核化，被视为对朝鲜拥核现状的默许，使韩国总统李在明借中国推动无核化的构想面临更大阻力。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261202-10095239",
+   "pubTime": "20:13",
+   "pubTs": "2026-12-02T20:13:12+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "港股公告精选｜国银金租拟采购逾48亿元信息技术设备 国星宇航完成智传网调用太空算力",
+   "summary": "国银金租拟采购48.29亿元信息技术设备；国星宇航与中国电信合作成功调用太空算力；林清轩拟收购“咿儿润”品牌51%股权。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551175",
+   "pubTime": "21:27",
+   "pubTs": "2026-12-02T21:27:37+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "全球约半数高端光模块产自这里！苏州光子产业链生态再扩容 这些城市亦“站在光里”",
+   "summary": "苏州光通信产业基地二期启动，投资150亿元。苏州集聚超1200家相关企业，产值突破4300亿元，全球约半数高端光模块产自该地。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551172",
+   "pubTime": "21:18",
+   "pubTs": "2026-12-02T21:18:30+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "从硬件到“AI全家桶”：PICO Space Pro发布背后，字节加速布局下一代AI终端",
+   "summary": "字节旗下PICO Space Pro头显正式发布，重264克，主打轻量化，标准版售价15999元。此举显示字节正加速布局下一代AI智能终端。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551171",
+   "pubTime": "21:15",
+   "pubTs": "2026-12-02T21:15:22+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "比亚迪“鲨鱼洄游”上市 或成国内新能源皮卡市场“压力测试”",
+   "summary": "比亚迪方程豹鲨鱼皮卡国内上市，起售价21.68万元。该车型采用出口先行策略，海外销量破7万台，其上市恰逢多地放开皮卡限行。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551167",
+   "pubTime": "21:15",
+   "pubTs": "2026-12-02T21:15:09+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "美股纳指期货盘前独跌 光通信、存储概念明显回落 | 今夜看点",
+   "summary": "美股盘前纳指期货下跌，道指、标普期货微涨。AI概念及存储、光通信板块回落，闪迪、希捷等跌幅居前，半导体ETF跌超2%。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551165",
+   "pubTime": "21:14",
+   "pubTs": "2026-12-02T21:14:00+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "又一地小贷公司监管细则出炉，重庆明确空壳、失联认定标准，业内：参考性很强",
+   "summary": "重庆发布小贷公司监管实施细则，将于2027年施行，明确空壳及失联认定标准，覆盖准入、融资等全链条，业内评价其规定详细严格。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551132",
+   "pubTime": "20:55",
+   "pubTs": "2026-12-02T20:55:09+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股风向标｜恒指上攻遇阻连续缩量 机构称圣诞行情或有条件开启",
+   "summary": "港股短线受挫，恒生指数跌0.6%，科技股分化，汽车锂电股跌幅居前。机构认为恒指上攻遇阻，圣诞行情开启需满足特定条件。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551152",
+   "pubTime": "20:55",
+   "pubTs": "2026-12-02T20:55:04+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
