@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-03",
+ "fetched_at": "2026-12-03 15:20",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "比特币跌破5.8万美元，美联储加息50个基点传闻再起",
+   "summary": "受美联储可能加息50个基点的传闻及人工智能贸易疲软影响，比特币价格跌破5.8万美元，未能守住6万美元关口。分析师建议投资者在熊市中积累筹码，以应对未来可能的牛市行情。",
+   "source": "CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUtHaW5yNlY0MUI1UE1HYjZ1UWhzdzA1c3FZNVkyeFZrNTd4TGY5Z0ZmUF9FZ042WG9yTENGaGxvWTU1VVJUdTdoS3lZVWpDenUzS0pzQWI5Z1hWQjZSQzctWXBDNzlGaGM5bTNvbzBkTHR5U01kQWtsaGZLa3E5Y0ZodDV4QnhSX1hocVhCNzhlUkZFd1czY0kwTTVmV1VKTTgyVUJ5dmszcldMekx0ZUNTOFYxazA?oc=5",
+   "pubTime": "13:45",
+   "pubTs": "2026-12-03T13:45:09+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "沃伦·巴菲特超前的非传统婚姻模式引发媒体关注",
+   "summary": "在“三人行”和开放式婚姻流行前，投资大亨沃伦·巴菲特就维持着一种非传统的婚姻模式。他曾在与妻子保持婚姻关系的同时，长期与另一位女性共同生活，这种独特的私人生活安排近期再次成为舆论焦点。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajBsNGRlQnFPVi11ZUxoZW43TGgxNEVzc1BsWFpTX1hoU0dPVTN6alVQTnBQeHhLa1hjZ0tjTEJLQjRvMzc3TXFBR2NoeVRfenZWOEVMMUJsdmZRZDJuUDlMZVFTSWM2aklrbVJGUWRPOVpIaXhGWkxnQjZrUEhHN1FOYUx5TzNVWllNOHh4Y2thS244eEJMSGstY0E?oc=5",
+   "pubTime": "11:57",
+   "pubTs": "2026-12-03T11:57:22+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达高管因涉嫌与首席执行官黄仁勋有染而休假",
+   "summary": "据《华盛顿邮报》等多家媒体报道，一名涉嫌与英伟达首席执行官黄仁勋存在不正当关系的英伟达副总裁目前已处于休假状态。该事件引发了外界对这家芯片巨头内部治理和高层私生活的广泛关注。",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3p5Yk9YdDNJTmtEUGNPX3EwX21Ec0ZOVzR4THk3cUZReERnNExUcmhBQ0NXdm9CTG5iQ0RGeV9SRWp4ZW9lcTVjNnV2QWFUOU1kNzcxWEFWbk9CbWNjdllUeGYxRU9JWnROa2EzVV9odEl3RldGNTRlb1ZQTG5KRnF3VVlQOXdJb2JWX19CNXhFZ3FaRUxEOXdNWGwza245X2RPY1lpRG4tanpTbGhCZXVkcUdMdmJsSDlGeFFoQQ?oc=5",
+   "pubTime": "11:24",
+   "pubTs": "2026-12-03T11:24:14+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "特朗普筹款人促成英伟达2500万美元白宫捐款",
+   "summary": "特朗普高级筹款人梅雷迪思·奥罗克促成了英伟达向白宫宴会厅捐赠2500万美元。此外，英伟达律师在听证会上作证称，一名疑似中国间谍曾向黄仁勋求职，这一系列事件在英伟达的华盛顿之行中引发关注。",
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUG96TjNlVEV3cmpKVFJmclU0aDFfMUhYOHFhemZqdC1ORWNVZU1SNDVya2ZWRFNiay1JMERLVXJjdlZfOEFVMElhTVA5cnZrVWN5cW54TV9YUl9Xb0pCcEhXQklhblJOMjZDV0RLVEk4OElhTDVGaTQ0R3RjRVEwMUZzU056ZHFaa2RodDJWb3JSbFhNT2xDQ1Z3MV9jV0NPYmtneGMwOC1BNEQ4VnRpdFFnbC1mdkFmLWc?oc=5",
+   "pubTime": "11:16",
+   "pubTs": "2026-12-03T11:16:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国国会将就禁止中国汽车进入美国市场进行投票",
+   "summary": "美国众议院计划于下周就一项具有里程碑意义的法案进行投票，旨在将中国汽车制造商排除在美国市场之外。该法案目前已进入立法关键阶段，反映出美国政府对中国汽车产业进入美国市场的严厉限制态度。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXN1M0QxaDdMOTRSSV9helpiYkdqOWFvMElXTHR0b1dMZXYwb1RJRElMQUp3eDhJaE1kSkk1dm16LWliYUxKOVZEV2NNVXhxM1o4aVJCbkt4b05ueVE3UExrVlU4eWdLMzctNzlOU1d4OGpmUlFIY29wOW53M3JZR9IBhgFBVV95cUxPZmlVVVp6X3AxQVNxYmI3Zkl1V1h1UldCUHV5Y3JIRUVwc3BiUzgyemZka3RiVDFQNHdsYmVheHFlYm05NlpDQ2ZQN2JYWEcySzNLbVg5emdDejBrY2NpR3dBYnl5YzJ4VUJwTEdnaFVqWDZ6dzY2SklQUVZoRXkyRlZXVXlrQQ?oc=5",
+   "pubTime": "10:09",
+   "pubTs": "2026-12-03T10:09:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国国家安全局呼吁立即升级加密技术以应对AI风险",
+   "summary": "在OpenAI和微软等顶尖人工智能公司发出私下警告后，美国国家安全局建议立即转向后量子加密技术。此举旨在保护国家安全系统免受先进AI技术带来的潜在威胁，并呼吁各界不要忽视这一紧迫的升级需求。",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsNDJROW9PQ3k3dGJiQ1c5cXVNazhSbC1HR1diVUpXZXdMemxKSENDZV81R1FjVi00WjRXaU40RjdJTEpCdV9GcG1vaGNQV2RiblkzekVCMldUcHgtODBfU1kxemZoNFFaVFZHX1U1eW5NbTZK?oc=5",
+   "pubTime": "10:04",
+   "pubTs": "2026-12-03T10:04:10+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "新加坡DayOne受美芯片禁令影响切断与Megaspeed合作",
+   "summary": "受美国芯片出口管制和黑名单影响，新加坡数据中心巨头DayOne决定切断与Megaspeed马来西亚业务的联系。由于涉及英伟达芯片的相关争议，DayOne正在重新评估租户关系，并终止了与相关方的租赁协议。",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDk1RmgxYWtFVHN0RzlMa1VqYTBRbDkydFJ1YTFOVnJuRjFucjBkUHMwWENmX1Fud09xZDkxNXhiMlpHOFIyS0tPX3ZobE54eW5iUVNCcXJsYVJLX2R3ZTZHOEVhZU1FZ2k2RGpYR1A3MnpZVVRUa1hmeGNfR2lLenhOemw5RF9zRlNpX2ZJUVBfeEhpWmpLbVZOZ3dmOVJHeDlsdWg1eHNTbjduWUdoQw?oc=5",
+   "pubTime": "09:59",
+   "pubTs": "2026-12-03T09:59:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "柯志恩吁国民党厘清两岸路线：2028再败选恐须打包走人",
+   "summary": "国民党立委柯志恩针对地方选举失利指出，当前关键在于解决党中央与地方的整合困境，而非党主席去留。她呼吁国民党在2028年大选前厘清两岸及国际路线，并直言若再次败选，国民党恐将面临生存危机。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261203-10098792",
+   "pubTime": "14:46",
+   "pubTs": "2026-12-03T14:46:53+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "北京交通大学原校长余祖俊主动投案被查",
+   "summary": "北京交通大学原党委副书记、校长余祖俊在卸任六个多月后，因涉嫌严重违纪违法主动投案。目前，他正接受中央纪委国家监委驻教育部纪检监察组的纪律审查，以及河南省许昌市监委的监察调查。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261203-10098589",
+   "pubTime": "14:18",
+   "pubTs": "2026-12-03T14:18:43+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "报告：深圳仍是港人在大湾区置业首选",
+   "summary": "贝壳研究院报告显示，深圳凭借跨境通勤优势，仍是香港人在大湾区置业的首选地。同时，港人置业需求正向周边城市扩散，其中惠州和中山成为养老居住的热门选择，反映出大湾区居住模式正趋于多元化。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261203-10098501",
+   "pubTime": "14:06",
+   "pubTs": "2026-12-03T14:06:04+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "伊藤康一出任日本驻台代表 曾任驻华公使",
+   "summary": "资深外交官伊藤康一正式接任日本台湾交流协会台北事务所代表，将于12月7日抵台。伊藤曾任日本驻华公使及驻希腊大使，拥有丰富的两岸事务经验，此次履新是他时隔18年再度派驻台湾担任要职。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261203-10098429",
+   "pubTime": "13:57",
+   "pubTs": "2026-12-03T13:57:13+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中央军委发文：大力选拔任用对党忠诚表里如一干部",
+   "summary": "中共中央军委印发《关于加强和改进选人用人工作的若干措施》，强调要持续纯正军队选人用人政治生态。文件明确将大力选拔对党忠诚、表里如一、担当尽责且实绩突出的干部，为强军事业提供坚强组织保证。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261203-10098389",
+   "pubTime": "13:45",
+   "pubTs": "2026-12-03T13:45:36+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国发报告称黄岩岛珊瑚礁或承受更大海水升温热压力",
+   "summary": "中国生态环境部发布报告显示，黄岩岛海域环境质量持续为优，珊瑚礁群落目前生机勃勃。但报告提醒，受全球变暖和厄尔尼诺事件影响，该海域未来可能承受更大的海水升温压力，需持续关注珊瑚热白化风险。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261203-10097795",
+   "pubTime": "13:32",
+   "pubTs": "2026-12-03T13:32:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "【视频】参加珠海航展中国战机进行适应性训练",
+   "summary": "参加第十六届中国航展的空军歼-16、运-20B及八一飞行表演队等多型战机，已在珠海开展适应性训练。此次训练旨在结合复杂气流环境校验装备性能并校准飞行参数，为即将到来的正式飞行展示打下基础。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261203-10098308",
+   "pubTime": "13:27",
+   "pubTs": "2026-12-03T13:27:25+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "ChatGPT付费用户突破1亿 OpenAI新智能体Dots扩大服务范围",
+   "summary": "OpenAI宣布ChatGPT付费用户数已突破1亿，周活跃用户达12亿。公司同步推出了新人工智能体产品Dots，并将其访问权限从部分商业用户扩大至所有Plus订阅用户及企业客户，进一步提升服务覆盖面。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551853",
+   "pubTime": "15:18",
+   "pubTs": "2026-12-03T15:18:33+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "八家科技巨头罕见联合发声！后量子密码升级已刻不容缓",
+   "summary": "亚马逊、微软、OpenAI等八家科技巨头发表联合声明，敦促全球机构尽快向后量子密码学（PQC）过渡。该技术旨在通过复杂的数学算法，抵御未来量子计算机对现有电子计算机加密系统的潜在攻击。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551870",
+   "pubTime": "15:16",
+   "pubTs": "2026-12-03T15:16:35+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "跨年理财到期潮来袭！1.42 万亿资金待承接",
+   "summary": "银行理财迎来跨年到期高峰，预计12月至明年1月底将有约1.42万亿元资金到期。在理财收益走弱的背景下，银行面临巨大的资金承接与再配置压力，其中明年1月的到期规模预计将接近9500亿元。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551777",
+   "pubTime": "14:57",
+   "pubTs": "2026-12-03T14:57:44+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "AI重塑网络安全产业！巨头联合推动向PQC迁移 量子科技概念应声走强",
+   "summary": "受亚马逊、苹果等巨头联合敦促向后量子密码学（PQC）迁移的消息提振，A股量子科技与网络安全板块集体走强。PQC作为应对量子计算攻击的关键技术，正成为AI时代重塑网络安全产业的核心驱动力。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551840",
+   "pubTime": "14:57",
+   "pubTs": "2026-12-03T14:57:39+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "加息到4%仅是开始？揭开美联储“零实际利率”陷阱",
+   "summary": "市场普遍预期美联储下周将把政策利率推升至4%以上，但业内人士警告称，即便名义利率上行，美国的实际利率水平依然极低。这意味着美联储未来可能被迫实施比市场预期更激进的紧缩政策以抑制通胀。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551800",
+   "pubTime": "14:43",
+   "pubTs": "2026-12-03T14:43:09+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "安克有充电宝3C证书暂停，客服回应",
+   "summary": "针对网友反映安克部分新国标充电宝3C认证证书暂停一事，安克官方回应称，证书暂停系产品外观调整优化所致，并非品质或安全问题。目前相关产品仍可正常标注3C标识，不影响消费者携带上飞机或日常使用。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551815",
+   "pubTime": "14:39",
+   "pubTs": "2026-12-03T14:39:35+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "Prada集团更名为1913集团",
+   "summary": "意大利奢侈品巨头普拉达集团正式更名为1913集团，旨在致敬品牌创立年份及长期价值观。更名后，其在香港联交所的上市主体将继续以原股票代码交易，此举反映了集团在全球品牌组合演进中的新身份。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2551806",
+   "pubTime": "14:30",
+   "pubTs": "2026-12-03T14:30:59+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
