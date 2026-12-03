@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-03",
+ "fetched_at": "2026-12-03 22:30",
+ "translator": "gemini-3-flash(7条) + agnes-3.0-flash(14条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "网络安全专家如何应对“数字末日”威胁",
+   "summary": "面对人工智能带来的安全威胁，网络安全专家建议通过设置家庭安全口令、准备现金等方式防范风险。同时，英国高校和金融部门也正面临日益严峻的挑战，被敦促升级系统以应对潜在的数字危机。",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZXhvVEhrRXRTVWNFS24tSm9sM3hkdXNOTGprNjBDbkZScDNiZVBhcVR0LUYxcjlQSTNiVDdnSV9xTnhpbzdkOFQtbDRleUZ0U2N6Y282SUMzRGdYQlU3cTdHUGVtZEZfemRMM3B0R0g3UWRZeGd4NmNaSnJLcGlHZXVwR3NGWjlwa2o4azZabGVIYTMtZXpIZVlnUmwyaWpiZDlrWFhzQk50YjcxbHc?oc=5",
+   "pubTime": "22:02",
+   "pubTs": "2026-12-03T22:02:45+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美股与比特币齐跌，英伟达担忧及安全疑虑重挫市场",
+   "summary": "受加密安全疑虑及英伟达相关负面情绪影响，美股三大股指期货全线下挫，比特币价格大幅跳水。市场正密切关注英伟达首席执行官黄仁勋即将举行的参议院听证会，投资者对加密技术可能被破解的担忧加剧。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
+   "pubTime": "21:42",
+   "pubTs": "2026-12-03T21:42:52+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "比特币因AI破解加密担忧暴跌，加密市场市值缩水",
+   "summary": "由于市场担心人工智能和量子计算可能破解加密技术，比特币价格暴跌13%，创下两年新低。华盛顿及科技巨头发出的加密警报引发恐慌，导致全球加密货币总市值跌破2万亿美元大关。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEtiVmN4SXNSSW5vLTRCMnBzT1V5bjUzRzl2SXg1Q3B3SmkzNzlLWG0yLTdDZHlhYnluczZ3TTF3LWZmdUdKRmFqVURwNFg3cEZZU2o1U25FR1BJSzNIa2VLUlJQcGQtOUZsTHA1NjhHOHZHUzdESU5US1lpdEN1eG1la084Vkk?oc=5",
+   "pubTime": "21:39",
+   "pubTs": "2026-12-03T21:39:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "AI密码学突破引发比特币“末日”担忧",
+   "summary": "人工智能在密码学领域的潜在突破及P=NP猜想的讨论引发了对比特币安全性的恐慌。尽管部分传闻迅速平息，但专家指出量子计算对加密货币构成的长期风险依然存在，这使得市场对比特币的底层安全机制产生疑虑。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSE54SDUwMkN1VXVIX0hMRS0wNmpuYS0wb09pRGlqQmdPYnF0UkYzbXNHSElmbmdXdjlwMW1rYXk2RlF2YVl0d0l3ZDhPOXgxc25xUlEyZklJMWtXWjNSUjd4ZUVqSkZZX1N6bFRfX21Mb1QzS0pzN1hUcllhYVU3Z0xlSmI2RVVsamVJamx1ZGV1bFZidDRrT2I3cGE3MXFHVWJ5MDZQaHlHLV9IYjZzUQ?oc=5",
+   "pubTime": "21:22",
+   "pubTs": "2026-12-03T21:22:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "帕丽斯·希尔顿开启新篇章：打造个人酒店帝国",
+   "summary": "知名名媛帕丽斯·希尔顿正计划进军酒店业，致力于建立属于自己的酒店帝国。这是她继香水和时尚品牌成功后的又一重大商业举措，标志着其个人品牌版图从娱乐界向高端地产与服务业的深度延伸。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcU95S281enVNSnhDMDZpYzlkdW5zZFhzWmRPS3NrNWtDTXhaX1RPNGw3bUZpamxkMGxGQUk1QkJhZVVycW5SdHQyUEY1SE1LajY5Qk5uM012amVmTmhqMmlGd0VVUGplNVZ2MWh1UjVhd3Y0aC1jaE9VN1JBWlNKT2QzWkR5Q09mMjJR?oc=5",
+   "pubTime": "21:00",
+   "pubTs": "2026-12-03T21:00:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "好时拟斥资28亿美元收购蛋白棒制造商Built",
+   "summary": "巧克力巨头好时公司宣布计划以28亿美元的价格收购蛋白棒制造商Built Brands。此举旨在进一步扩大好时在健康零食领域的市场份额，也是该公司近年来在多元化产品组合方面迈出的重要一步。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0FLUVVpQUl1RlJBZDNDdFRycjd4V3lubzlvZnJsUjdoek9jWTN3MDBEOEgtbExmRmliSXZHZkUtNXNXMW5KUlJ1QnI5RVl5N1hTQ0dwQkp0X2tPZHRMOUUtSUlEVGZlZmlwakRHeEx3Um9XN3lHemVfRXl0a3ZHR1lMWi1vaFRneGFyZGpFOVk3UHlnc29Fd2NJcGdoaGhBeW0zZ3ozMVRHbDFtSTlBZ1JhNXBGS1ZJU1c3SWZldEtTdw?oc=5",
+   "pubTime": "20:54",
+   "pubTs": "2026-12-03T20:54:34+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达CEO黄仁勋出席参议院听证会就芯片问题受审",
+   "summary": "英伟达首席执行官黄仁勋出席美国参议院银行业委员会听证会，就芯片流向及相关丑闻接受质询。此次听证会备受关注，民主党人正考虑调整相关政策，而黄仁勋的证词可能对英伟达的监管前景产生重大影响。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRVVmaUtZeThjQURvSlAtdGZTTUYweWFLakZndmhLdnBXTXhkT0VHRmkyQWh2MnhkY3BPTGlFNjlKSDBtU21RVmU5dnV5cFNMd1V1a2RMY1dJMzBIV1BOdWhNQWV6WHk0WTNRMGw4NTRHWjlZRldKaERFRm1yTVZFWkh1TEVLZEJXQzdHNWFZZGF3SW55UkxtMHRobXkyMkVaN1VFYThsUnVWMHItSG5ndV9EYnltSUI0a3AtbGNjUGlUWHZpNWZWMWZwS0pwR25u?oc=5",
+   "pubTime": "20:51",
+   "pubTs": "2026-12-03T20:51:32+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "诺贝尔和平奖主席未获连任创百余年首例 特朗普批受政治操控",
+   "summary": "挪威工党决定不提名现任诺贝尔和平奖委员会主席弗里德内斯连任，这是和平奖设立125年来首例。特朗普抨击此举印证了和平奖受到政治操控，指出委员会高度政治化。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261203-10101561",
+   "pubTime": "22:22",
+   "pubTs": "2026-12-03T22:22:16+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "鲁比奥：俄乌战争有外溢风险 北约须予以应对",
+   "summary": "美国务卿鲁比奥警告，近期导弹和无人机侵入欧洲领土事件表明，俄乌战争外溢风险加剧，北约需予以应对。尽管俄罗斯导弹落入波兰等地，北约尚未就拦截俄导弹达成共识。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261203-10100161",
+   "pubTime": "22:08",
+   "pubTs": "2026-12-03T22:08:09+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "欧盟拟限制向俄罗斯人发放旅游签证",
+   "summary": "欧盟各国同意实施更严格的签证政策，减少向俄罗斯人发放旅游等“非必要”旅行签证。此举旨在回应乌克兰战争及归咎于莫斯科的威胁事件，以惩罚和遏制俄罗斯。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261203-10101460",
+   "pubTime": "21:41",
+   "pubTs": "2026-12-03T21:41:00+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "沙特利雅得商业区首遭导弹波及 联军空袭也门",
+   "summary": "沙特首都利雅得市中心首次遭也门冲突导弹波及，被拦截导弹残骸击中办公大楼致四人受伤。随后，沙特领导的军事联盟空袭也门多地，据报造成三人死亡，商业区传出爆炸声。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261203-10101211",
+   "pubTime": "20:43",
+   "pubTs": "2026-12-03T20:43:16+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "黄仁勋发言稿曝光：最近才看清英伟达在地缘政治中的位置",
+   "summary": "英伟达CEO黄仁勋在参议院听证会前发布发言稿，坦言最近才意识到公司在 geopolitical 中的位置。他改变立场，承诺配合美国政府彻查“超速国际”可能非法转运晶片至中国的行动。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261203-10100604",
+   "pubTime": "20:36",
+   "pubTs": "2026-12-03T20:36:52+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "AI五年内可创造数百万岗位 劳动者转型面临极大挑战",
+   "summary": "世界经济论坛报告预计，到2032年全球新增2.17亿岗位，同时1.28亿岗位消失，净增8900万。其中约1900万新岗位由AI创造，但也有1800万因AI而消亡，劳动者转型面临巨大挑战。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261203-10099810",
+   "pubTime": "19:49",
+   "pubTs": "2026-12-03T19:49:05+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "研究：领英加强打击人工智能内容 占比仍未见回落",
+   "summary": "研究显示，尽管领英推出多项措施遏制AI生成的低质量内容，但平台仍有逾四成帖子完全由AI撰写。数据显示，领英AI帖子占比曾攀升至42%，在推出举报按钮后仍未明显回落。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261203-10100486",
+   "pubTime": "18:39",
+   "pubTs": "2026-12-03T18:39:29+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "子公司合同诈骗案二审败诉 金龙鱼：将支持广州益海继续申诉",
+   "summary": "金龙鱼子公司广州益海合同诈骗案二审败诉，被认定从犯并罚款100万元，预计致公司Q4净利润减少16.17亿元。金龙鱼董事穆彦魁表示，认为子公司不构成单位犯罪，将支持其申诉。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552434",
+   "pubTime": "21:52",
+   "pubTs": "2026-12-03T21:52:36+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "央行将开展8000亿元买断式逆回购操作 灵活操作平滑年末资金面扰动",
+   "summary": "央行宣布12月4日开展8000亿元买断式逆回购及4510亿元隔夜逆回购。因本月有5000亿元买断式逆回购到期，此次操作为加量续作，旨在灵活调节流动性，平滑年末资金面扰动。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552437",
+   "pubTime": "21:50",
+   "pubTs": "2026-12-03T21:50:59+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "美联储2027年票委轮换在即，两大地区联储人事存悬念",
+   "summary": "美联储FOMC即将迎来年度票委轮换，但亚特兰大联储主席空缺及纽约联储主席威廉姆斯是否退休等人事安排存悬念。在通胀高企及特朗普政府挑战央行独立性背景下，这些变动影响深远。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552423",
+   "pubTime": "21:25",
+   "pubTs": "2026-12-03T21:25:46+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "天承科技拟以5.32亿元至5.6亿元收购慧科高新70%股权 加码PCB电镀材料",
+   "summary": "天承科技发布公告，拟以现金收购慧科高新70%股权，对价5.32亿至5.6亿元。慧科高新核心产品为PCB电镀添加剂，收购完成后将成为天承科技控股子公司，以加码该领域业务。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552418",
+   "pubTime": "21:21",
+   "pubTs": "2026-12-03T21:21:11+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股公告精选｜越秀地产11月销售额同比增约7成 合生创展集团中期亏损或超25亿港元",
+   "summary": "越秀地产11月销售额87.92亿元，同比上升71.9%；雅居乐集团前11个月预售同比减少32.8%。合生创展集团发布盈警，预期中期亏损不少于25亿港元，亏损规模较上年同期进一步扩大。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552417",
+   "pubTime": "21:16",
+   "pubTs": "2026-12-03T21:16:58+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "每年670亿美元可降温1℃？高盛将目光投向高空喷硫等太阳地球工程",
+   "summary": "高盛测算显示，每年投入约670亿美元实施高空喷硫方案，可让全球降温1℃。在联合国气候大会未果背景下，这种太阳地球工程虽具经济性，但面临启动后难以停止及潜在气候风险。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552389",
+   "pubTime": "21:13",
+   "pubTs": "2026-12-03T21:13:49+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "加密概念盘前重挫、网安股走强 美股三大期指均跌超1% | 今夜看点",
+   "summary": "周四美股盘前，三大股指期货均跌超1%，加密货币概念重挫。受美国国安局警告AI威胁加密技术影响，网络安全概念股大幅走强，Cloudflare、Palo Alto Networks等涨幅显著。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552400",
+   "pubTime": "20:59",
+   "pubTs": "2026-12-03T20:59:56+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
