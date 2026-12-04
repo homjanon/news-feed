@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-04",
+ "fetched_at": "2026-12-04 15:20",
+ "translator": "gemini-3-flash(7条) + agnes-3.0-flash(14条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "亚洲股市随美芯片股走强，比特币价格下跌",
+   "summary": "亚洲股市预计将追随美国芯片股的涨势，但比特币价格出现下滑。与此同时，OpenAI在年底冲刺收入目标的过程中表现不及预期。受人工智能领域情绪波动影响，美股出现回落，而英国富时100指数则有望避开由科技股引发的抛售潮。",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+   "pubTime": "13:56",
+   "pubTs": "2026-12-04T13:56:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "标普500指数期货持平，市场静待11月非农就业报告",
+   "summary": "投资者正密切关注即将发布的11月美国非农就业报告，标普500指数期货表现平稳。然而，受OpenAI相关负面消息影响，纳斯达克期货下跌1.6%，科技股期货普遍走低。市场同时在评估网络安全风险及潜在的加息可能性，整体情绪趋于谨慎。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFbDlLX1dkMmdLMVhtUkpPNHlRQUdhNi1COF9CZU1EMXo5X2RJQ2Y2Z0Vtbm1GM0FBNFo2VmtGcm1lSXFvT3ZLT1V3TjVvdmtidUdoREktMWhRUnBqNVN0NVJFQUljUmZiNGdrUC1jWVN2bkpQcWY00gF8QVVfeXFMT3RMbzFIMEJJUFR1eko2eDNIeGpXanpsSTNHbll1YVBGUnpMTkU5aUxkY1pBdV9GY2xDclVPTUwzaXJWZlFzRXUzR3RWQzdTTXJEWS1JdEhaX29iSFhmelhla2Q1alotcDlBYldROGlqWGdrdXFvaTJ0RU1TQw?oc=5",
+   "pubTime": "13:19",
+   "pubTs": "2026-12-04T13:19:44+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "黄仁勋称拥有安全许可但未上报婚外情",
+   "summary": "英伟达首席执行官黄仁勋在参议院听证会上承认，尽管他拥有安全许可，但并未按规定上报其婚外情。埃隆·马斯克称此次听证会是“虚假的”，而部分科技界人士则对黄仁勋表示支持。此次事件引发了公众对这位科技巨头个人诚信及国家安全影响的广泛讨论。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQjUxVG1EMVdqZ09jZFpYUTUxNURLQUZCZ2NqNHptRHAybG5SeG5iMTF4UWVCeWJScTdON09EWlliU0pTbDNWSlkxcFJWOW1aMFFDZWhTZzJjVjUwbU40dlpRRFkyZUVESDhETkRrOU9mdTA1aUVzdjdicTAxOU9BWHM2b1EwNjJsRVlJTlNNMWJCRnZNNXA5aQ?oc=5",
+   "pubTime": "11:59",
+   "pubTs": "2026-12-04T11:59:10+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "比尔·盖茨警告重大网络攻击或将每周发生",
+   "summary": "微软创始人比尔·盖茨在Axios人工智能峰会上警告称，重大网络攻击可能很快会成为每周发生的常态。他呼吁国会加强对OpenAI、Anthropic及马斯克旗下公司的监管。盖茨认为人工智能是人类认知的替代品，并强调了在AI快速发展背景下保障网络安全的重要性。",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbmN0ODdFY2ZRdnMwOVdEZkxXSG5zUzRPVVNnU0U3SDhxaWFlVlBQdElNbllZamtqZWNrUVBNcXhGblRVZ2NCZ1FvSWhNMFdsNzB4VU1XVURzVlVPbkpzeUxwbmo2VHlxdkZ0M1RrdmxNeExPOEM0N0xwRVBGYmVTYw?oc=5",
+   "pubTime": "10:22",
+   "pubTs": "2026-12-04T10:22:01+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "特朗普称可能“非常容易”改变对黄仁勋的看法",
+   "summary": "美国当选总统特朗普暗示，他对英伟达首席执行官黄仁勋的支持并非毫无保留，并表示自己可能“非常容易”改变主意。尽管此前表现出愿意放权的姿态，但特朗普最新的言论表明其对科技巨头的影响力仍存戒心。这一表态为未来政府与半导体行业的互动增添了不确定性。",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3ZvaXVjc2c5YXRjWHBGZFRDdUhTbXR1OVBpVXFBRmViMWlqWVY1bkVMWUY1QUgwRkpUTFdPWTd4d0ZPV241YXJDTDNrZUpTSHJ3aHFEMEcxS1p4SGRBTWRER296bGlTNGxtTUJPOWhYNmE4eUd4ZTNPNlluRm4wb3c0NldINVlhNGRYZzVB0gGTAUFVX3lxTFBMZk5DbjY0dlVyZV9uZjBVRklqUDluc3ZPWUc2c0ZQS1pya2NWTmlDMmloNUVCZmx2ZTJKRWZ4WV8tbl9JNU5UY3NXU3BIUy0wTFBRRjB3NVYycWZmYkgtaC0xZ1BnZzhDUFpidzd3Y2FCUUZmYTJNc0RzMk1xelhlWENHSlJZQWRnT214ZjFQWnVoWQ?oc=5",
+   "pubTime": "09:19",
+   "pubTs": "2026-12-04T09:19:33+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "人工智能初创公司Anthropic将通过快速通道入选纳斯达克100指数",
+   "summary": "人工智能初创公司Anthropic将根据针对新上市公司的快速入选规则，正式加入纳斯达克100指数。这一举动标志着资本市场对生成式AI领域领军企业的高度认可。作为OpenAI的主要竞争对手，Anthropic的入选将进一步提升AI板块在主流指数中的权重。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0RKaHM4RlZRRG9tRDZEZDc5RkJGaUNGb0NrVl9BbGxaTVBCRkZuZnU1VWtLVnJGSXBvUHl0VUNLZWJ4MURsZ21HR2RQRnhvOHozRnJLalM4Wk5MWU5kUUEzcUs5SmYwdkNfOXpXOHRXNnlxUzBQR0NhRVZWTXZ5VlVqb2ZvcVNN0gGOAUFVX3lxTE1KWDlYc1RRZmtZUDV1SUxaX1ZEWG9lWnJyX2htVUk4dnJNVDJZbWpNUnd4b0NwWllzS19VVEJpZ19FVFV1M0ZBNXZDRnpyU1BSZFBjeHZ6bGd3TUgyZmZueEVZUnBFNU9Ba2pQS1Y2NWUtRGRVSWVVZ0dKOXNPOG4wYkNGMnpORDFIUGJkNEE?oc=5",
+   "pubTime": "09:18",
+   "pubTs": "2026-12-04T09:18:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "韩国综合股价指数冲高回落，结束六连涨势头",
+   "summary": "韩国综合股价指数（Kospi）在接近牛市区间后掉头向下，收盘大跌5%，结束了此前的六连涨。尽管过去七个交易日内韩股曾因芯片股走强而上涨20%，但随着外国投资者持续抛售，市场对“黑色星期一”的担忧再度升温，抹去了此前的部分涨幅。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83UW9JT0ZNdkNKRzYxTXFsTFMyanU1UGtvTHBjVUpyYXFqM0J6ZzAtRWtoangtcDlvTGo3Zm14dlVtXzd0OFBRdmRVSENQV0k5a2JROW82azB3elBFbnZHVlVOZEtoS3ZwUUhyMWU1RWtEY09Uc1E?oc=5",
+   "pubTime": "08:53",
+   "pubTs": "2026-12-04T08:53:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "中澳高级别对话会 李肇星：中澳应以更开放的精神深化合作",
+   "summary": "第十次中澳高级别对话会在悉尼举行，中方团长李肇星呼吁中澳以理性态度和开放精神深化合作。会议汇聚两国政府、商界及学界等约40名代表。此前中澳总理会晤已计划年底举行此次对话。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261204-10104662",
+   "pubTime": "15:04",
+   "pubTs": "2026-12-04T15:04:19+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "顺丰回应子公司被暂停全军采购资格：已提交申诉材料",
+   "summary": "顺丰集团回应旗下子公司被暂停全军采购资格一事，称已成立专项工作组并提交申诉材料。公告指出其涉嫌违规，集团强调合规经营，并确认此前提供的是标准化服务，未来若客户需要将继续提供服务。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261204-10104650",
+   "pubTime": "15:00",
+   "pubTs": "2026-12-04T15:00:57+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "台军直升机模拟器维护费达原预算586倍 顾立雄认行政疏失",
+   "summary": "国民党立委揭露台军阿帕奇直升机模拟器维护费达8675万新台币，为原预算586倍。防长顾立雄承认存在行政疏失，承诺检讨惩处相关人员，但否认违反预算法规定。此事件在台立法机构审查2027年度预算时提出。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261204-10104633",
+   "pubTime": "14:58",
+   "pubTs": "2026-12-04T14:58:58+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "彭博：中国国家队资金11月买入创纪录规模ETF",
+   "summary": "彭博估算中国“国家队”11月买入约640亿美元ETF，创追踪以来最高纪录。此举意在恢复投资者信心，稳定市场。11月底政府盘中发声强调“稳预期”，要求加力发挥“国家队”稳市作用，应对较弱市场情绪。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261204-10104532",
+   "pubTime": "14:41",
+   "pubTs": "2026-12-04T14:41:47+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国无人战机飞鸿-97A迎真机首秀 被视为歼-20“忠诚僚机”",
+   "summary": "被视为歼-20“忠诚僚机”的飞鸿-97A无人战机将在珠海航展首次以真机亮相。该机具备独立作战及多机协同能力，兼具制空和对地打击功能，可搭载多种载荷。经过实飞验证，其技术持续走向成熟并实现体系化发展。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261204-10104484",
+   "pubTime": "14:34",
+   "pubTs": "2026-12-04T14:34:12+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "香港名媛蔡天凤碎尸案 前夫等三人谋杀罪成",
+   "summary": "香港高等法院陪审团裁定蔡天凤碎尸案中，前夫邝港智、前家翁邝球及前大伯邝港杰谋杀罪成，判处终身监禁。该案因2023年轰动全港，今年9月开审，陪审团经长时间磋商后作出裁决，暂委法官依法判决。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261204-10104394",
+   "pubTime": "14:20",
+   "pubTs": "2026-12-04T14:20:53+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "日本前高官：日方应摸索举行中日首脑会谈",
+   "summary": "日本前外务事务次官谷内正太郎认为，尽管高市早苗涉台言论致中日关系降温，日方应在坚持立场同时创造首脑会谈环境。他预计中国可能在明年中共党代会前后表现会谈意愿，此前曾参与制定“自由开放印太”战略。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261204-10104353",
+   "pubTime": "14:13",
+   "pubTs": "2026-12-04T14:13:26+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "美国探月器的轮子被偷了",
+   "summary": "NASA“蝮蛇”月球探测器的一个轮子失窃，嫌疑人是前承包商加西亚。他承认盗窃并企图以2000美元出售，实际估值超4万美元。案件预计明年2月宣判，加西亚面临最高10年监禁和25万美元罚款的指控。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553087",
+   "pubTime": "15:15",
+   "pubTs": "2026-12-04T15:15:29+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "后量子密码概念突然爆火 这只港股“偷跑”近一月累涨超60%",
+   "summary": "受八家科技巨头支持美国后量子密码标准迁移影响，相关概念在资本市场升温。港股国富量子近一月累涨超60%，今日盘中最高涨近19%。美国国家安全局等机构也推动相关部署，提升市场对量子安全技术关注度。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553042",
+   "pubTime": "15:15",
+   "pubTs": "2026-12-04T15:15:18+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "一图看懂 | A股、美股进入盘中联动时代",
+   "summary": "输入信息中未提供具体正文内容，无法提取核心事实进行摘要。标题表明A股与美股交易时段重叠导致盘中联动，但缺乏具体数据或事件描述，建议补充原文以生成完整摘要。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552678",
+   "pubTime": "15:02",
+   "pubTs": "2026-12-04T15:02:02+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "合规治理推向“C位”，12家理财公司设置首席合规官，部分由总裁兼任",
+   "summary": "在监管导向下，理财公司密集设置首席合规官，目前至少12家设有该职位，部分由总裁兼任。最新批复核准施罗德交银理财首席合规官任职资格。该岗位为近年理财行业强化合规治理的重要管理岗位。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552967",
+   "pubTime": "14:43",
+   "pubTs": "2026-12-04T14:43:30+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "印度通胀突破6%阈值！央行一次性加息50个基点超预期",
+   "summary": "印度央行因通胀突破6%阈值，超预期将基准利率上调50个基点至6%。行长指出通胀压力根深蒂固，主要归因于食品和燃料价格上涨。此举旨在遏制通胀，强劲经济增长为政策收紧提供空间，未来通胀预期被修正。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552987",
+   "pubTime": "14:25",
+   "pubTs": "2026-12-04T14:25:35+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "钨市场深陷“完美风暴”！美产业链急了：财报会疯狂点名373次",
+   "summary": "美国试图减少对华钨依赖遭遇供应瓶颈，钨价飙升引发产业链“完美风暴”。美企财报会议中提及“钨”频次创纪录达373次，显示行业焦虑。中国出口限制加剧西方供应紧张，推高工业刀具等制造成本，影响深远。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552982",
+   "pubTime": "14:23",
+   "pubTs": "2026-12-04T14:23:49+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "电子级PPO紧俏行情显现 产业链扩产潮起",
+   "summary": "AI算力硬件迭代带动高频高速电子树脂需求上行，电子级聚苯醚（PPO）供需紧俏。圣泉集团等多家公司宣布扩产布局，PCB供应链各环节供不应求。PPO作为关键材料，对AI服务器信号传输性能具有重要影响。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2552996",
+   "pubTime": "14:19",
+   "pubTs": "2026-12-04T14:19:03+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
