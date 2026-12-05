@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-05",
+ "fetched_at": "2026-12-05 15:20",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "沃伦·巴菲特举行小规模葬礼，享年96岁",
+   "summary": "伯克希尔-哈撒韦公司创始人、传奇投资者沃伦·巴菲特去世，享年96岁。其子向美联社透露，巴菲特的葬礼已在小范围内低调举行。作为全球最成功的投资人之一，他的逝世标志着一个时代的终结，引发了金融界的广泛哀悼。",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTVzT3JNQ2xsTExiOTJRSjQzcTFWZ09nXzlvN0pKb192enFrcUtpUThqSTAySmpKWEhiNHpVOWNJbUpaamlRNnlmUGlXVTJOTTU4Q0FrTHV6YVZyWVpPaW5PWmMxb1IwUTFyclFWellfU2NnekVHbVlfTmJIVlExZ1h5ZEpjNFB5OURncmk3TVo?oc=5",
+   "pubTime": "13:56",
+   "pubTs": "2026-12-05T13:56:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达CEO黄仁勋接受国会质询，138次回答“不记得”",
+   "summary": "英伟达首席执行官黄仁勋在接受美国众议院闭门质询时，针对相关提问共计回答了138次“我不记得”。此次质询涉及他在特朗普5月访华后与相关人员会面的细节，白宫律师在听证会前曾为其法律团队提供指导建议。",
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTZkZEx5MktGcUR3RXMxOFRnc3ZaZHZxX1VoejlMZjV0Nm8tNkVvaUVOcTBsUjdXajVKMnlYUHd0VklULUc2M2FEc2ZPajR5UDAtYWxadGQ5dnhzWVVWZWM1anpHTTdiMndBX3pVM2wxaHdKeEozcGNFSVRwSnlQcjJzczdyTEU?oc=5",
+   "pubTime": "11:49",
+   "pubTs": "2026-12-05T11:49:54+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "特朗普在两党联合质询压力下公开支持黄仁勋",
+   "summary": "尽管英伟达首席执行官黄仁勋近期面临来自美国国会两党的严厉质询，前总统特朗普仍公开表达了对他的支持。在当前科技行业监管压力加大的背景下，特朗普的这一表态为这位深陷舆论漩涡的芯片巨头掌门人提供了政治背书。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+   "pubTime": "10:31",
+   "pubTs": "2026-12-05T10:31:41+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "台积电否认增加亚利桑那州工厂投资",
+   "summary": "台积电澄清表示，目前并未增加其在亚利桑那州芯片工厂的投资额。此前，特朗普与多家科技巨头高管共同出席了该工厂的扩建动工仪式，并借此机会强调美国本土芯片制造的重要性，同时再次为英伟达首席执行官黄仁勋进行辩护。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5",
+   "pubTime": "09:55",
+   "pubTs": "2026-12-05T09:55:35+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国国会拟投票禁止中国廉价汽车进入市场",
+   "summary": "美国国会正推进一项旨在将中国汽车排除在美国市场之外的禁令，相关投票预计于下周举行。该法案可能将限制期限延长至2042年，旨在保护本土汽车产业，但同时也为梅赛德斯-奔驰等部分车企提供了相应的过渡性安排。",
+   "source": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjhfRE9pZWxnU1Y0LWl1YUVnYmdwYkxwVkV1b2NRS2JIMXdNY2xHOHAzb01fTzNuTWR5SlppMzhwY21kVmVrSzNFd3JGaHRjSlBhT19JUWxRQjZtbmNSUTdGVXhfV3JkVGE0aWl3MjdPdjI5N3AwLVp2UExuNTJkdnlBWjNnSXFUSmU4SnZYQXphWVJVQkxiajVEblZjbVI0VkF3?oc=5",
+   "pubTime": "08:51",
+   "pubTs": "2026-12-05T08:51:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达调查前销售主管与超微关系，推迟财报提交",
+   "summary": "英伟达正对其前销售主管普里与超微电脑高管之间的关系展开内部调查，涉及潜在的利益冲突。受此调查影响，英伟达已推迟提交10-Q季度财务报告。公司董事会同时也在审查首席执行官黄仁勋是否存在违反公司规定的行为。",
+   "source": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZTdxbUZHQ3hDWUI5b19kZ3FKMkx4X3o4LVJNTnduekRPSW5xdFU0TVpfZGQyTmxvYkFXM2Vzd3h3T08xSUg4Q3FQeHBGZ3lfbWJpOXBTaVN1UzkyeDFVV3Rjc19zZ3NEVy0wY1A1ZDdqN2p4N0I1VFU3empLazdfVWhlR2thOW5YdTNtZ3pKZVJaUW5nYjY2bVJiZURRQmxGaGl3SlBMRVkyZw?oc=5",
+   "pubTime": "08:45",
+   "pubTs": "2026-12-05T08:45:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "哥伦比亚广播公司旗下频道因裁员预期出现人才流失",
+   "summary": "在Skydance并购预期的裁员压力下，哥伦比亚广播公司（CBS）旗下的KCBS、WBZ-TV等多家地方电视台出现大规模人才流失，多名资深新闻主播及高管离职。此次变动是CBS全美地方站点裁员与买断计划的一部分。",
+   "source": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEY0aTF5R01uMld4aWVPQ1JmbElSalYzN0ZNVmdBSGw1WXBLb19yNTlLVzNESXFudUp0a3UzbVN3R1ZqQXRwVmJXZjhpZUhSTUhiWFNVTlBkTk83em43c3FhdWpNSUE1Y0hHRi1wSkRqdEoxM19XZXc4cmhJdnhQOUdwNllXSU9wa1NBeHdVSjB0aXhURlRIQTg4ckZUM2lLNFQ3TzRKMlFKM01zX0NLQU56UTJJRjlaQlhSbE9hdmpKRm44b3FZa2FGa2ZUTEpZdlE?oc=5",
+   "pubTime": "08:31",
+   "pubTs": "2026-12-05T08:31:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "055型导弹驱逐舰亮相中国航展 首次向公众开放",
+   "summary": "中国海军舷号183的055型导弹驱逐舰于12月5日抵达珠海高栏港，正式亮相本届中国航展。作为中国自主研制的首款万吨级驱逐舰，该舰将首次向公众开放，展示其先进的防空、反导及对海打击能力。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261205-10108894",
+   "pubTime": "14:36",
+   "pubTs": "2026-12-05T14:36:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国国务院安委会挂牌督办福建隧道火灾事故",
+   "summary": "福建宁德沈海高速吉坑隧道于12月5日凌晨发生货车起火事故，造成26人遇难。中国国务院安委会决定对该事故查处挂牌督办，要求尽快查明原因并严肃追责，同时全力做好伤员救治与善后处置工作。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261205-10109308",
+   "pubTime": "14:14",
+   "pubTs": "2026-12-05T14:14:09+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "国民党失守台中 民调：近四成民众认为卢秀燕责任较大",
+   "summary": "台湾九合一选举中，国民党失去执政八年的台中市。最新民调显示，36.8%的受访者认为台中市长卢秀燕应承担较大败选责任，比例高于党主席郑丽文。此外，仅少数民众归咎于候选人江启臣或大环境因素。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261205-10108954",
+   "pubTime": "13:35",
+   "pubTs": "2026-12-05T13:35:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "台南议长之争引发民进党派系角力 妃系与非妃系对垒",
+   "summary": "台湾九合一选举后，民进党在台南市议会议长选举中陷入派系角力。“妃系”与“非妃系”议员在人选支持及会议程序上出现分歧，导致原定讨论正副议长人选的党团会议临时取消，目前正协调重新召开。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261205-10108187",
+   "pubTime": "12:36",
+   "pubTs": "2026-12-05T12:36:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "福建高速公路隧道火灾致26死 起火货车司机已被控制",
+   "summary": "福建宁德沈海高速吉坑隧道发生重型半挂货车起火事故，导致26人死亡。初步调查显示，事故系货车轮胎起火引发浓烟所致，司机在分离车头先行撤离后已被警方控制。目前官方正进一步核查事故具体原因。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261205-10109040",
+   "pubTime": "12:27",
+   "pubTs": "2026-12-05T12:27:39+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "东京都知事将车站推人案与中国抗日电影挂钩 被指涉歧视",
+   "summary": "东京都知事小池百合子在谈及一名中国籍男子涉嫌将日本学生推下站台致死案时，将其与中国播放抗日电影及过往儿童遇害事件联系起来。此番言论引发了关于其是否涉及国籍歧视及偏见的广泛争议。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261205-10108132",
+   "pubTime": "11:36",
+   "pubTs": "2026-12-05T11:36:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "英媒：Anthropic和OpenAI系统易受中国国家级黑客攻击",
+   "summary": "据英国《金融时报》报道，美国AI巨头Anthropic和OpenAI的先进模型仍极易受到中国等国家支持的黑客攻击。安全评估显示，两家公司的安全评级仅为第三级，若模型遭到滥用，可能引发灾难性后果。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261205-10108098",
+   "pubTime": "10:37",
+   "pubTs": "2026-12-05T10:37:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "追“魔戒”的人",
+   "summary": "智能戒指正成为消费科技新赛道，吸引了前小米高管、AR厂商及传统珠宝商等跨界入场。尽管市场需求旺盛，但行业已陷入“量增价降”格局，新入局者需在成本、供应链和渠道等方面跨越高门槛。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553843",
+   "pubTime": "15:09",
+   "pubTs": "2026-12-05T15:09:34+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "投行评级放榜！14家获A类，综合实力全面较量",
+   "summary": "中证协发布2025年度证券公司投行业务质量评价结果，在参与评价的92家券商中，14家获评A类。该评价旨在通过“指挥棒”作用，推动券商提升执业质量与内控水平，客观反映了各机构的综合服务能力。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553835",
+   "pubTime": "14:54",
+   "pubTs": "2026-12-05T14:54:32+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "北交所打新资金放量远超过往两年，谁是主力？",
+   "summary": "2026年以来，北交所新股网上申购冻结资金合计达71.18万亿元，远超前两年总和。打新热度攀升主要受新股供给扩容、全额现金申购机制及显著的赚钱效应驱动，普通投资者的参与热情持续高涨。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553832",
+   "pubTime": "14:33",
+   "pubTs": "2026-12-05T14:33:33+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "单日9张罚单，券商营业部负责人犯出多项错",
+   "summary": "陕西与浙江证监局集中披露9张针对券商营业部的罚单，涉及财通证券、开源证券及第一创业证券。相关违规行为包括廉洁从业管理不到位等，多名营业部负责人及从业人员被采取出具警示函或监管谈话措施。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553833",
+   "pubTime": "14:33",
+   "pubTs": "2026-12-05T14:33:10+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "一则传闻引爆币圈恐慌！比特币加速“失血”，原因找到了？",
+   "summary": "受“量子恐慌”传闻发酵影响，比特币价格在12月5日直线跳水，一度跌破42000美元，创年内新低。此次暴跌导致全网加密货币市场近53万人爆仓，总金额超39亿美元，马斯克的安抚言论也未能缓解市场情绪。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553827",
+   "pubTime": "14:28",
+   "pubTs": "2026-12-05T14:28:36+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "旺季超长待机！东南亚集运反常旺势延续数月 近洋班轮公司加码布局",
+   "summary": "东南亚集运市场近期呈现反常旺势，多条航线出现爆舱且运价持续高企。除传统旺季因素外，美国关税政策促使中国制造商将原料运往东南亚加工，推高了短程海运需求，吸引近洋班轮公司纷纷加码布局。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553819",
+   "pubTime": "13:32",
+   "pubTs": "2026-12-05T13:32:02+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "黄金重返3800美元！爆冷非农改写加息剧本 华尔街看空情绪尽散",
+   "summary": "受美国11月非农就业数据意外爆冷影响，市场对利率长期维持高位的预期减弱，推动黄金价格强劲反弹。美国黄金期货重回3800美元上方，周线连续两周上涨，疲软的就业数据彻底扭转了华尔街此前的看空情绪。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553793",
+   "pubTime": "10:58",
+   "pubTs": "2026-12-05T10:58:29+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
