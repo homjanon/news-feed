@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-06",
+ "fetched_at": "2026-12-06 15:20",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "前美国国土安全部部长克里斯蒂·诺姆完成离婚手续",
+   "summary": "前美国国土安全部部长克里斯蒂·诺姆的离婚程序已正式完成。与此同时，近期美国立法者在公开场合的表现引发争议，英伟达首席执行官黄仁勋在参议院公开听证会上的证词也成为了媒体关注的焦点。",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlNHQnNqbUF1NGRJX1pJOUFHSURsY3RjMEJYeVhPWGFrdklwVWhwMGt4M21XWXRtTDhHZ1drcDljUVU1ZXZuOE9wLV9DejhjQUFvR0ZKWFZXMXkzRy1NeFk2Ni1pQ2ozZDhEdlpBN3h4cnMybVViN2pld0JZdEJoNnlQQTNOS0FDOXFkYUgzcTN1eGlTV1IwM0JHNW5KcVhlV081eGlrajRza3EtZ01LRmlNbkg?oc=5",
+   "pubTime": "14:02",
+   "pubTs": "2026-12-06T14:02:29+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "华尔街准备开启23小时全天候股票交易模式",
+   "summary": "华尔街正准备迎接股票交易制度的重大变革，23小时交易制将于12月6日正式启动。这一变化旨在为全球投资者提供更多便利，尤其是对亚洲投资者而言，意味着他们可以在更接近本地时间段内参与美股交易。",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmwzQUhzWXlhRTZld2ZubEI1dDJOaVY1RWplemxrSG9ncDJBUFpFRFVfc0hvbnA5eEFBZk1xNG9obnV1OTVNTkFDUTk2NDRDZW1GUi1QaFJMdktKTkNhVWd0TDVqc0l2V2tNT19YY1BTelpzTGlpTmhJUGR1ejZYZ1hTQms?oc=5",
+   "pubTime": "13:01",
+   "pubTs": "2026-12-06T13:01:09+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "南加州知名连锁餐厅Roscoe's宣布暂停所有业务",
+   "summary": "南加州著名的连锁餐厅“Roscoe's House of Chicken and Waffles”突然宣布暂停所有门店的运营。作为洛杉矶的地标性餐饮品牌，这一突如其来的闭店消息令当地社区和广大食客感到震惊。",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZVd1YmRWNFhHc21WMlB3RXp4WkxPb0xURmdYcmt3MUlybU55NzlKSlVzTFpHR2pWUGRuWlVxNl8yZUp3U0hKdUM4cjJYdjRuLW5CY3NGMHZPdjUySjVUMWRVdTVtRWJxQ2Qzd0R5ZVVfRDFmb1dveEVLN1htV1lnV0RIYVpjU181U0JFZWhWSWNUOHlacHlPa2VDY1k?oc=5",
+   "pubTime": "12:53",
+   "pubTs": "2026-12-06T12:53:19+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "黄仁勋参议院听证会表现不佳，英伟达或面临领导层变动",
+   "summary": "在经历了一场被外界视为“灾难性”的参议院听证会后，英伟达首席执行官黄仁勋的处境变得微妙。市场分析人士预测，由于在国会证词中表现欠佳，黄仁勋可能会再次面临离开公司的风险，英伟达股价也随之出现波动。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUWpLSTJzR3FRMmwyNGtDSjdyZVR6ZDdYRjdoRlU0TXVPQ3lBQmNPUW1UaXFNdDNiTE1rQzZvMWt1ZTNvR25QRmdRd3diTzFJdlMxWElxclNraFoxSS1NOUpNOUk2eTNoeHU2a2xhMjBIZnB4elItTTE5RUE5RWxYR0NWWjJZRDZOUkYwT1JlQUxYalVBU08xRFl6eC0?oc=5",
+   "pubTime": "11:02",
+   "pubTs": "2026-12-06T11:02:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "比尔·盖茨就人工智能监管向美国国会发表公开信",
+   "summary": "微软创始人比尔·盖茨向美国国会发表公开信，呼吁加强对人工智能领域的监管。他警告称，AI可能被用于大规模生物恐怖袭击，并敦促立法者对OpenAI、Anthropic等公司及相关技术进行约束，以确保安全性。",
+   "source": "Gates Notes",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+   "pubTime": "10:24",
+   "pubTs": "2026-12-06T10:24:33+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "黄仁勋遭国会严厉质询，或预示科技巨头将面临更严监管",
+   "summary": "英伟达CEO黄仁勋在参议院接受了关于公司业务及潜在安全风险的严厉质询。此次听证会不仅揭示了更多关于英伟达与外部联系的细节，也被视为美国政府即将对大型科技公司展开更广泛审查和监管行动的预兆。",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3eENTQnJvdnAtNGpha3JrQWZRR2N3bmpraGNjQmR2THJPWFd1Wm1Bai15aW9mR2N6ZE5TdTRQU0lnbl9LWmt1Ui1kN1ZNcUEwX0Y2Q0JiVzFiZzg?oc=5",
+   "pubTime": "09:04",
+   "pubTs": "2026-12-06T09:04:36+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "亚马逊推出自研芯片驱动的AI模型，挑战英伟达市场地位",
+   "summary": "亚马逊正式发布了名为“Ergo”的前沿人工智能模型，该模型完全在亚马逊自研芯片上运行。这一举措标志着亚马逊在降低成本和摆脱对英伟达硬件依赖方面迈出重要一步，同时也加剧了美国科技巨头在AI基础设施领域的竞争。",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSmFBZ0tHVmYzM0o0bjFudkRSNDF1RHRzWTZVdDZNaXpCdDZGbmJxZmk2c05uOXdHZnhvV2Yyc193UFZ6aV9LTS1ta2d5OTZSZHF6bnBzWU94Y1dOU1ltbnplT1pWVHRhb01SeFdSeWMwd1NONE92Wnc1Wk1WNUFoRHc0Rm9UU2NUbkZEQ3pGdjNPT3NySGkyM0FPUHl2TXktY1FHMjM3d29zWUs4U09uekJIXy10YkU2TGJJT0NBWllPbENMemtBZnV1TzBQLTJDdEFDZWN2WEQxbEp2TkdxUG1sSkJrLUZsVDVOcVhTaF9vclp1U0E?oc=5",
+   "pubTime": "07:20",
+   "pubTs": "2026-12-06T07:20:01+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "中国两地大火致死被约谈 国务院：责任不查清不放手",
+   "summary": "福建泉州及山西太原近期先后发生重大火灾事故，分别造成28人及14人死亡。国务院安委办近日约谈两地政府负责人，要求深刻吸取教训，全面开展重点领域排查整治，坚持责任不查清、隐患不整改绝不放手，坚决遏制重特大事故发生。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261206-10112617",
+   "pubTime": "14:54",
+   "pubTs": "2026-12-06T14:54:35+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国多家地方中小银行下调存款利率",
+   "summary": "10月以来，江苏、辽宁、广东、贵州等多地中小银行密集下调存款利率。其中，江苏银行北京地区三年期利率降至1.6%，辽宁振兴银行及昌吉国民村镇银行也于12月起下调各期限利率，旨在应对市场变化并降低负债成本。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261206-10111803",
+   "pubTime": "14:43",
+   "pubTs": "2026-12-06T14:43:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国海军新一艘055型驱逐舰命名为珠海舰",
+   "summary": "中国海军宣布舷号183的055型导弹驱逐舰正式命名为珠海舰，并将于本届中国航展期间向公众开放参观。这是该型万吨大驱首次参加航展舰艇开放活动，同时参展的还包括075型两栖攻击舰湖北舰及054A型护卫舰黄山舰。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261206-10112522",
+   "pubTime": "14:21",
+   "pubTs": "2026-12-06T14:21:42+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "大陆游客“探灵”蔡天凤碎尸案现场 村民盼裁决后滋扰减少",
+   "summary": "香港名媛蔡天凤碎尸案发生后，大埔龙尾村常有大陆游客及“探灵团”深夜入村打卡拍照，给当地村民带来极大滋扰。随着案件于近日作出裁决，村民代表呼吁公众停止好奇心态下的滋扰行为，盼望村庄生活能恢复往日宁静。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261206-10111843",
+   "pubTime": "14:19",
+   "pubTs": "2026-12-06T14:19:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "英伟达重审台湾部分晶片出货是否符合美规定",
+   "summary": "英伟达正重新审查台湾部分受管制产品的出货是否符合美国法规，并评估其对财务报告的影响。因发现高级管理层未披露利益冲突等内部控制重大缺陷，公司将延迟发布季度财报。此前有报道称其Blackwell晶片出现在中国大陆数据中心。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261206-10112176",
+   "pubTime": "13:30",
+   "pubTs": "2026-12-06T13:30:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "知情人士：卢秀燕参选2028方向不变",
+   "summary": "尽管国民党在台中败选，知情人士透露台中市长卢秀燕参选2028年大选的目标未变。卢秀燕计划在台北设立办公室以加强联系，并预计在12月25日卸任市长前正式宣布动向，她将尊重党内初选机制并希望尽早启动。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261206-10111774",
+   "pubTime": "13:18",
+   "pubTs": "2026-12-06T13:18:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "鸿海11月营收增长49% 人工智能需求持续强劲",
+   "summary": "鸿海11月销售额达1.26万亿元新台币，同比增长49%，显示全球人工智能基础设施需求强劲。作为英伟达服务器的主要组装商，鸿海正从AI热潮中获益，尽管苹果业务仍占较大比重，但AI硬件的利润率表现更为突出。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261206-10111753",
+   "pubTime": "12:19",
+   "pubTs": "2026-12-06T12:19:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "万吨大驱183舰正式命名为 “珠海舰”",
+   "summary": "中国海军在第十六届中国航展发布会上宣布，舷号183的055型导弹驱逐舰正式命名为“珠海舰”。该舰已靠泊珠海高栏港，不仅是首次参加航展舰艇开放活动，也是人民海军055型万吨大驱首次向公众开放参观。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2554015",
+   "pubTime": "14:33",
+   "pubTs": "2026-12-06T14:33:54+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "微短剧强监管落地红果清理“重生”“甜宠”“穿越”等分类标签",
+   "summary": "为响应国家广电总局关于微短剧专项治理的要求，红果短剧App已撤下“重生”、“穿越”、“霸总”等同质化题材的分类标签。监管部门明确要求降低此类内容占比，不得在导航页设置相关关键词，以纠治微短剧市场的同质化问题。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2554006",
+   "pubTime": "13:24",
+   "pubTs": "2026-12-06T13:24:45+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "美股步入“不眠时代”：23小时博弈明晨开启，科技巨头成主战场？",
+   "summary": "纳斯达克与纽交所等五家交易所将于北京时间周日明晨正式上线夜盘交易，使美股交易时段实质性拓宽至23小时。此举标志着美股底层交易机制的重大变革，预计科技巨头将成为亚太投资者跨时区博弈的主战场，并深层重塑市场定价。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553990",
+   "pubTime": "12:10",
+   "pubTs": "2026-12-06T12:10:01+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "财联社创投通：一级市场本周138起融资、总额超134亿元，智元完成新一轮数十亿元融资",
+   "summary": "本周国内一级市场共发生138起投融资事件，披露总额超134亿元。人工智能领域以约37亿元的融资额居首，其中智元机器人完成新一轮数十亿元融资，为本周金额最高事件。先进制造、集成电路及医疗健康等领域表现持续活跃。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553989",
+   "pubTime": "12:01",
+   "pubTs": "2026-12-06T12:01:53+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "两年244单并购交易 科创板企业加速整合全球资源",
+   "summary": "随着科创板并购重组改革深化，截至2026年10月底，该板块累计披露244单并购交易，包含23单海外资产收购。凌云光收购丹麦JAI公司成为全球化布局典型案例，科创板企业正通过整合海外硬件与软件算法，加速在全球范围内配置优质资源。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553980",
+   "pubTime": "10:59",
+   "pubTs": "2026-12-06T10:59:59+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "“负非农”难逆加息剧本！美联储下周加完明年还得接着加？",
+   "summary": "尽管近期非农就业数据不及预期，但业内专家认为这不足以改变美联储的紧缩路径。市场普遍预期下周议息会议将加息25个基点。美联储官员坚持认为必须持续为通胀降温，劳动力市场的整体韧性使得货币政策在短期内仍将维持偏紧态势。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553965",
+   "pubTime": "09:18",
+   "pubTs": "2026-12-06T09:18:54+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "“算力金属”爆发，价格大涨350%",
+   "summary": "随着AI算力产业链的发展，支撑硬件核心的“算力金属”需求旺盛。其中稀有金属铟的价格自2020年以来大涨约350%，目前每吨约450万元。铟作为半导体和光伏的关键材料，主要从铅锌等矿床冶炼渣中回收，供应稀缺性推高了价格。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553963",
+   "pubTime": "09:06",
+   "pubTs": "2026-12-06T09:06:23+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
