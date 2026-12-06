@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-06",
+ "fetched_at": "2026-12-06 22:30",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "特朗普拟阻挠大麻禁令引发共和党不满，或导致政府停摆",
+   "summary": "美国国会共和党人对特朗普试图阻挠工业大麻禁令表示强烈不满，这一政策分歧甚至可能引发政府停摆。随着相关法律变动临近，市场担忧含THC成分的饮料可能从货架消失，零售商正面临巨大的政策动荡压力。",
+   "source": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmMyYkN5MXRyT1dYQnRyRlAtNXpvbWFvVVFmclJkZHZoamhySFBSSDUwX2lqNnpxdEI2VXJwd0x4UXJpWFZOTnpEQTk2dThkWGJGOFhOUnlMUWg2eGNnOURFNHdRTnJSa3hESG9EUjUwVVo3OUlTZGtadkVLUGlEeHpR?oc=5",
+   "pubTime": "20:00",
+   "pubTs": "2026-12-06T20:00:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "伊丽莎白·沃伦针对英伟达发起反垄断抨击，震动华盛顿与华尔街",
+   "summary": "美国参议员伊丽莎白·沃伦在针对英伟达的听证会上发表严厉言论，暗示可能需要拆分这家芯片巨头。此举在华盛顿和华尔街引发剧烈震动，反映出监管机构对人工智能领域垄断风险的担忧日益加剧。",
+   "source": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOckQwNzFXRnBtQlZKOXhsRi1QOVZKV2RVbXVRcGVwNmVyb09hYnhFSHVDbkpmeW5sZ0hjOU9Pdmx4aEpseDRfWjdpUE5ueHdJSDcwSmtfdzhqRGdzUHN2Y2hmVlk2c2g4S1hOQjctLUlfSTBoejI5bDB5ZS00N2VRR0ZNaHdFVmVlVEMzUkdfbmV1NnN0eDJpbF81a2Z3Umt2dGxvOU9Qa0JqV1o5QmMwdlNB?oc=5",
+   "pubTime": "20:00",
+   "pubTs": "2026-12-06T20:00:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "全球就业前景最佳与最差学位排名出炉",
+   "summary": "Visual Capitalist发布了关于不同专业学位就业难易程度的最新排名。报告详细分析了哪些学科在当前就业市场中更具竞争力，以及哪些专业的毕业生面临更高的失业风险，为求职者和学生提供决策参考。",
+   "source": "Visual Capitalist",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS29jTFdCeFZiU0d4akpvVWtzZl9UUFhEWVlFR0xhcE42bUZBbEpUR1otLUNHR0NwWDFpS3VLUEhrZVNaMjRkcjQ3WGFpUFJ2TUF3MzJmaDdwWUhlbUN5bjBpc1ZETVJDWWJXQ0UzTklOZzAtNFE2WjlxZ0M5ajdLZjhBVGp1cUtV?oc=5",
+   "pubTime": "19:08",
+   "pubTs": "2026-12-06T19:08:07+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "比特币暴跌导致特朗普媒体面临2500万美元追加保证金通知",
+   "summary": "受比特币价格下跌影响，特朗普媒体科技集团面临2500万美元的追加保证金通知。据报道，该公司已向相关平台转账以履行义务。此次事件凸显了该公司近期通过加密货币贷款进行融资所面临的市场波动风险。",
+   "source": "Mashable",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbThkRUhUeEJldnJYc2JSTHQtbmh0VWZMQzlfN05RVlBDLUJ1cjk2OVB2N0pRNU1kUzAxbXBvQWNyY3hfSHdPWE5KN0diVkdmSDJleUc5U0xKOERqTjZZbDlZNEdDODJyUmxIajhJYmZkbENUYW9qeWUzZXp6Zw?oc=5",
+   "pubTime": "18:56",
+   "pubTs": "2026-12-06T18:56:53+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国股市开启全天候交易模式，多数交易员仍持观望态度",
+   "summary": "美国证券交易所正式启动每周5天、每天23小时的近全天候交易模式。尽管市场向持续交易迈进，但许多华尔街交易员对此并不热衷，计划维持传统作息，认为深夜时段的流动性和市场需求仍有待观察。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlHVVhReFQ0TEN2TlFHUHRzN1dzUzZNMUk4NkNxdTQweUZZY3NCLXpSSGZEczNYcHlxVDg1NThxdHd5clVQUVRTNVowOXlnNnpHTHpuV3FRVXpHQm43RDNLWkd3NzExdmozT092OVM3OThndGlOTFlxYWVQblVtTV9DMzN3bGdLSUFBUGM0dklfbklfSkkzWEpVWmNkVkVEdUdEU3pFeXBhTnJXenpLTUh3NjEyYm1k?oc=5",
+   "pubTime": "18:30",
+   "pubTs": "2026-12-06T18:30:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "OpenAI与Anthropic联手加强防御，应对AI领域加密攻击威胁",
+   "summary": "OpenAI与Anthropic发表联合声明，宣布将加速研发以防御针对人工智能系统的加密攻击。随着密码学技术的快速演进，两家公司正与监管机构合作，旨在提升AI安全性并向后量子加密时代平稳过渡。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5",
+   "pubTime": "18:24",
+   "pubTs": "2026-12-06T18:24:14+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国房主坚守3%低利率房贷，导致二手房市场流动性受阻",
+   "summary": "许多美国房主为了保留疫情期间获得的3%超低抵押贷款利率，宁愿推迟搬家或换房计划。这种“锁定效应”显著降低了住房市场的流动性，使得购房者面临供应短缺，同时也反映了当前高利率环境对房地产市场的深远影响。",
+   "source": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdjlxaHBRRkgtUUhSZHU1Q3lHWEwzZ1YzRmJwY2FJUDNQUWMxaG5jTG9aY1BMZGVjU2lxSkd2eGU2VUJUVFYyUlgyZ2IzdHE4RlpsMjM2Tlk0TnlYRWpLNmRFaG5RYVk1ZldFZkVJM25BYlY1UVJEb0lRVDd3OGFaUzdJelBLSlRPc0d6bURxWjBuV0EzXzEzRFA1THBtNHVHZ3VrZXo0YXhtRWVobG9DWnRmcFQzMlZxOTR4cncwd0JGTHBsS0NN?oc=5",
+   "pubTime": "18:06",
+   "pubTs": "2026-12-06T18:06:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "巴基斯坦矿场袭击事件 武装分子引爆两公吨汽车炸弹",
+   "summary": "巴基斯坦俾路支省雷科迪克矿场遭分离主义武装分子袭击，对方引爆两公吨汽车炸弹并劫持23名矿工为人质。事件导致包括三名外国人在内的八人丧生。事发时营地有上千人，武装分子从多方向发起进攻。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261206-10114236",
+   "pubTime": "21:51",
+   "pubTs": "2026-12-06T21:51:07+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "美参院民主党领袖舒默计划在2028年退休",
+   "summary": "现年76岁的美国参议院民主党领袖舒默计划在2028年任期届满后不再寻求连任。作为美国史上首位领导参议院的犹太裔政治人物，舒默在应对党内挑战并保住领袖位置后做出此决定，其任期将于2029年初结束。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261206-10114170",
+   "pubTime": "21:26",
+   "pubTs": "2026-12-06T21:26:30+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "中国测试在轨卫星发射拦截武器 美司令：太空战面纱已被揭开",
+   "summary": "美国印太司令部司令帕帕罗指责中国首次测试在轨卫星发射拦截武器，称此举揭开了太空战面纱，预示美中太空竞争步入武器化对抗阶段。美方称中国曾试图通过同步发射地对空导弹掩盖行动，并警告面临全新军事挑战。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261206-10113600",
+   "pubTime": "21:06",
+   "pubTs": "2026-12-06T21:06:28+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "世卫总干事：刚果暴力冲突加剧 恐使伊波拉疫情几乎无法遏制",
+   "summary": "世卫组织总干事谭德塞警告，刚果（金）东部地区不断升级的暴力冲突严重阻碍了伊波拉疫情的应对工作，恐使疫情变得无法遏制。自今年5月暴发以来，该疫情已导致逾6200人死亡，目前超过95%的新增病例集中在战事地区。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261206-10114036",
+   "pubTime": "20:50",
+   "pubTs": "2026-12-06T20:50:27+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "获任美国白宫新闻秘书 沃尔兹誓当特朗普“战士”",
+   "summary": "获任下任白宫新闻秘书的美国常驻联合国代表沃尔兹表示，他履新后将充当特朗普的“战士”和“阻挡者”，并承诺与民主党控制的国会合作。特朗普称赞其在削减联合国预算等岗位上表现出色，该任命将于2027年生效。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261206-10113940",
+   "pubTime": "20:32",
+   "pubTs": "2026-12-06T20:32:33+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "中国AI企业智谱被指靠英伟达晶片训练模型 美议员拟收紧出口管制",
+   "summary": "情报公司调查显示，被美国列入黑名单的中国AI企业智谱高度依赖英伟达晶片训练模型，主要通过与首都在线等公司的业务联系获取算力。此发现引发美方对英伟达遵守出口管制情况的审视，美国国会正酝酿进一步收紧管制。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261206-10113254",
+   "pubTime": "20:26",
+   "pubTs": "2026-12-06T20:26:03+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "AI助黑客加速入侵美国机构 FBI促加强防范",
+   "summary": "美国联邦调查局警告称，黑客正利用人工智能工具以极快速度探测系统并窃取数据，关键基础设施及政府部门已成为攻击目标。为此，OpenAI与Anthropic宣布将提前升级加密防护，并加强限制AI模型协助发动攻击。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261206-10112946",
+   "pubTime": "19:51",
+   "pubTs": "2026-12-06T19:51:06+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "“吸金”超百亿后，脑机接口拼什么？",
+   "summary": "2026年被视为脑机接口临床应用元年，首款植入式医疗器械获批上市，赛道融资规模突破百亿元。行业正加速从实验室走向市场，重点攻坚严肃医疗、消费级产品及工业军事等场景，旨在构建AI时代人机交互的关键桥梁。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2554148",
+   "pubTime": "21:12",
+   "pubTs": "2026-12-06T21:12:31+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "大厂竞相建设FDE体系，这笔账软件企业怎么算？",
+   "summary": "随着AI智能体加速落地，字节、阿里、腾讯等头部企业及软件公司正大规模建设FDE（前沿部署工程师）体系。FDE已从单纯的复合型人才岗位演变为涵盖驻场交付、业务诊断及工程落地的全套交付模式与组织机制。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2554143",
+   "pubTime": "20:51",
+   "pubTs": "2026-12-06T20:51:01+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "2026，为何券商高管变动这样密集？",
+   "summary": "2026年中国证券业高管变动异常密集，年内已有至少48家券商的125余名高管发生变动，频率远超往年。变动涉及15家公司的董事长及20家公司的总裁，目前仍有多家券商的总经理职位空缺，预计未来还将有新的人事调整。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2554131",
+   "pubTime": "19:54",
+   "pubTs": "2026-12-06T19:54:46+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "【明日主题前瞻】物理AI的核心网络底座，中国电信将超前布局6G关键技术",
+   "summary": "中国电信董事长柯瑞文表示，公司将超前布局6G关键技术，围绕星地融合、频谱融合及智能内生加快创新，打造物理AI的核心网络底座。此外，热点还涉及厄尔尼诺对农作物的影响、ChatGPT付费用户突破1亿及全球半导体市场预测。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2553104",
+   "pubTime": "19:49",
+   "pubTs": "2026-12-06T19:49:08+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "A股将迎来跨年行情？投资主线有哪些？十大券商策略来了",
+   "summary": "中信证券等十大券商发布最新策略，建议在内外流动性约束下主动降低波动，聚焦高质量底仓。分析指出，美日央行可能的加息及加密货币波动正压制全球风险偏好，并可能对AI融资链条及远期算力采购预期产生扰动。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2554125",
+   "pubTime": "19:29",
+   "pubTs": "2026-12-06T19:29:13+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "突发！50亿电梯企业拟跨界收购光通信检测商60%股权|盘后公告集锦",
+   "summary": "快意电梯拟以4.68亿元收购江木智能60%股权，跨界布局光通信检测领域。标的公司在CPO及高速率光模块测试设备领域具备核心技术，原股东承诺2026至2028年度累计净利润不低于2.1亿元。交易完成后将纳入合并报表。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2554121",
+   "pubTime": "19:03",
+   "pubTs": "2026-12-06T19:03:44+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "证监会就公司治理专项行动进展情况答记者问",
+   "summary": "中国证监会有关负责人就上市公司治理专项行动进展答记者问。该行动自2026年4月开展以来已取得阶段性进展，旨在通过深化改革增强资本市场内生动力，依法强化全链条监管，解决部分公司治理机制“形似而神不至”的问题。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2554106",
+   "pubTime": "18:26",
+   "pubTs": "2026-12-06T18:26:25+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
