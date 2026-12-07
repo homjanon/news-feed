@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-07",
+ "fetched_at": "2026-12-07 22:30",
+ "translator": "agnes-3.0-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "特斯拉与SpaceX终止合并谈判，纳指期货下跌1%",
+   "summary": "因特斯拉与SpaceX终止合并谈判，且英伟达股价持续承压，纳斯达克期货下跌1%。芯片股普遍走弱带动美股期货走低，比特币价格趋于稳定。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
+   "pubTime": "22:12",
+   "pubTs": "2026-12-07T22:12:36+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达令交易者保持谨慎，股市波动",
+   "summary": "市场在英伟达财报发布前保持谨慎，AI相关股票担忧情绪蔓延，导致全球股市普遍下跌。交易员在财报前持观望态度，市场波动加剧。",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+   "pubTime": "22:04",
+   "pubTs": "2026-12-07T22:04:40+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美光遭降级，英伟达引领芯片股走低",
+   "summary": "美光科技被下调评级，英伟达股价下跌带动芯片板块走低。知名分析师对英伟达股价暴跌感到意外，并警告12月17日将是关键时间节点。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5",
+   "pubTime": "21:28",
+   "pubTs": "2026-12-07T21:28:23+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "特斯拉与SpaceX因估值分歧终止合并谈判",
+   "summary": "特斯拉与SpaceX因无法就特斯拉估值达成一致，终止了这场史上最大规模的企业合并谈判。谈判失败后，特斯拉股价出现下滑。",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
+   "pubTime": "21:26",
+   "pubTs": "2026-12-07T21:26:27+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "纽约时报公司3.3亿美元收购Letterboxd",
+   "summary": "纽约时报公司宣布以3.3亿美元收购电影评分网站Letterboxd。交易完成后，该平台将保持免费使用并独立运营，成为纽约时报的新业务。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0Z4R0ZMMHd3ZWdCZ25sdFZYMVVPU2lRQm9pT3kzOWZiNU5lbnZLbUZsZkZYblFyLXc4ZDIxWEtHUUdBdDFHVnBLN0JqRi1fc29RTThuS3ZzZjNkMkpvQ0tFNkI3d0xKNnlMWkpyd1pCZERILWhBUTJ1cHRsOVJvRUN4Y1ZqcFdLY2VBV28tdw?oc=5",
+   "pubTime": "21:00",
+   "pubTs": "2026-12-07T21:00:06+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达夜盘交易首夜：投资者夺回近800亿美元市值",
+   "summary": "在23/5全天候交易机制启用的首个夜间交易时段，英伟达的隔夜交易者成功夺回了近800亿美元的市值，缓解了日间市场的下跌压力。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdXQteDlicU4xNW9qWlFHeWhUN3cxb2lnMHZZY1l2ejN5QkJUQ3hIU2hicGtKTlN6TDZqZlowTnlPZV8tX1dWVGVIRGhsdDh6dDF6ZjlzbGp2TERYdTdCY1dLTmVUek9UaUg3VS1oT0hjQ3pTT3padUY5dnpOd3lKZTRzNXVlVTh6RGpJNEt5TlJ2aXNlS1hFMHc0M1VDX2x4WFNVRHZHdjBweTBINHctYWN6SnkxaXhXWWY3T2RvTmJWbzZjOTF4X192dnRkcGs?oc=5",
+   "pubTime": "20:54",
+   "pubTs": "2026-12-07T20:54:48+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "越南为寻求贸易协议，公布9.19亿美元特朗普大厦计划",
+   "summary": "越南为寻求与美国的贸易协议，公布了在河内建造9.19亿美元、86层特朗普大厦的计划。该项目被视为两国关系缓和的信号。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVFadVFJLVhaeDUyaElsU1JpUzkycHA1YUpZMVBNai1TTzdWdVZjaVN0U1FCeVNweTR6UGx4c2lPeHM4cllJZjBxU29lRW9qUlR0c3YxcVlidTNPNmJUWXFIaVRXVlN0THEycTl1OE5ZRzlmNmtRZDBFMUZmMFl1dmdB?oc=5",
+   "pubTime": "20:39",
+   "pubTs": "2026-12-07T20:39:15+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "日经召开专家团探讨”台湾有事” 警戒日本“经济有事”",
+   "summary": "日本经济新闻召开专家会议推演台海局势，指出中国可能通过经济胁迫及网络攻击冲击日本。会议警示若台海发生紧急事态，日企或蒙受数万亿日元损失，日元汇率恐大幅下挫，凸显日本面临严峻“经济有事”风险。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261207-10119377",
+   "pubTime": "22:23",
+   "pubTs": "2026-12-07T22:23:47+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "英国巨石阵明年起可办私人婚礼 一年仅开放四天",
+   "summary": "英国巨石阵将从明年起首次允许举办合法婚礼，英格兰遗产委员会已开放预订。2027年仅有5月、7月、8月及9月四个特定日期可供新人选择，让这座拥有五千年历史的古迹见证婚礼，相关场次预计非常抢手。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261207-10119448",
+   "pubTime": "21:52",
+   "pubTs": "2026-12-07T21:52:00+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "乌军总司令称前线趋稳 无需对俄让步",
+   "summary": "乌克兰总司令德拉帕特表示前线战事趋于稳定，俄军攻势放缓且乌军收复部分失地。鉴于此，乌方认为目前无需在和平谈判中向俄方作出让步，并指出过去数月俄军推进速度显著低于前两年的平均水平。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261207-10117166",
+   "pubTime": "21:29",
+   "pubTs": "2026-12-07T21:29:18+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "航班接到炸弹威胁 克罗地亚首都机场一度关闭数小时",
+   "summary": "克罗地亚萨格勒布机场因接获针对土耳其客机的炸弹威胁，于周一上午暂停运作数小时。涉事飞机安全降落后，警方对其进行了彻底安全检查。在确认安全后，机场于中午重新开放，航班起降随即恢复正常。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261207-10119338",
+   "pubTime": "21:09",
+   "pubTs": "2026-12-07T21:09:38+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "韩国“大雪”逢雨 滑雪场等雪 便利店冷面热卖",
+   "summary": "受强厄尔尼诺影响，韩国在“大雪”节气期间反常出现高温降雨，多地打破气象纪录。滑雪场因缺雪仅开放部分雪道，而便利店冷面销量激增至去年同期三倍，显示出极端暖湿天气对当地生活及旅游业的显著冲击。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261207-10117292",
+   "pubTime": "20:59",
+   "pubTs": "2026-12-07T20:59:14+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "波兰青年扬言炸校园刺同学被捕",
+   "summary": "波兰一名18岁学生因发布视频威胁炸毁学校并计划刺伤同学被捕，警方搜出刀具等物品。检方指控其预谋杀人及发出刑事威胁，该生承认袭击计划但辩称发布视频仅为博取流量，目前面临最高15年监禁刑罚。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261207-10119265",
+   "pubTime": "20:50",
+   "pubTs": "2026-12-07T20:50:13+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "美国阿肯色州遭龙卷风重创 30人受伤",
+   "summary": "美国阿肯色州赛洛姆斯普林斯遭龙卷风侵袭，约30人受伤，200多栋建筑受损。州长宣布进入紧急状态以加快援助，目前美国南部多州逾900万人处于预警范围，3.8万户居民及商家因灾断电。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261207-10117144",
+   "pubTime": "20:34",
+   "pubTs": "2026-12-07T20:34:25+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "11月ABS发行重回2000亿，16单数据资产项目拟募资额349亿遭终止",
+   "summary": "11月国内ABS发行规模重回2000亿元以上，环比增长18%，但结构性分化明显。沪深两市16单数据资产项目悉数终止，拟募资349亿元。业内分析称此举并非监管突然收紧，而是延续前期政策，坚守“真数据、真资产、真现金流”原则。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2554859",
+   "pubTime": "22:08",
+   "pubTs": "2026-12-07T22:08:08+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股公告精选｜牧原股份11月商品猪销售额同比降逾两成 保利置业集团年内销售收入约390亿元",
+   "summary": "港股多家公司披露最新业绩：牧原股份11月商品猪销售额同比下降超26%；保利置业前11月合同销售额约390亿元，同比减少18%；龙湖集团前11月总销售额280.8亿元。此外，欢创科技获三星电子订单及机器人公司量产订单。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2555373",
+   "pubTime": "21:35",
+   "pubTs": "2026-12-07T21:35:35+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "英伟达监管逆风叠加网络安全担忧 拖累纳指期货跌超1%｜今夜看点",
+   "summary": "纳指期货跌超1%，主要受英伟达监管危机、财报推迟及网络攻击频发拖累。特斯拉因终止与SpaceX合并谈判大跌8%，英伟达股价盘前跌超5%，其CEO黄仁勋即将出席国会听证会，市场避险情绪显著升温。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2555380",
+   "pubTime": "21:35",
+   "pubTs": "2026-12-07T21:35:26+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "礼来下一代减肥药正面击败Zepbound！三期试验减重幅度达25.7%",
+   "summary": "礼来公布下一代减肥药瑞他鲁肽三期数据，其在减重效果上显著优于现有明星药Zepbound。试验显示瑞他鲁肽组平均减重25.7%，而对照组仅为20.3%。消息发布后，礼来股价盘前上涨约1.5%。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2555368",
+   "pubTime": "21:15",
+   "pubTs": "2026-12-07T21:15:37+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股风向标｜多空观望恒指缩量震荡 机构称港股或延续高波动",
+   "summary": "港股三大指数窄幅震荡收涨，恒指成交缩量反映观望情绪浓重。盘面上大型科网股及消费板块走强，AI硬件板块回调。机构认为在多空博弈背景下，港股市场短期内可能延续高波动特征，需关注资金流向变化。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2555367",
+   "pubTime": "21:11",
+   "pubTs": "2026-12-07T21:11:20+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "科创板晚报|杰普特签订5亿美金光连接产品意向协议 拓荆科技拟2亿元至3亿元回购股份",
+   "summary": "科创板最新动向显示，杰普特签订5亿美金光连接意向协议；拓荆科技拟回购2亿至3亿元股份。此外，特斯拉终止与SpaceX合并，亚马逊参与蓝色起源融资。中央政治局会议强调完善资本市场稳市机制，促进平稳健康发展。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2555324",
+   "pubTime": "20:58",
+   "pubTs": "2026-12-07T20:58:39+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "史上最大企业合并案搁浅，特斯拉与SpaceX终止谈判",
+   "summary": "特斯拉与SpaceX宣布终止潜在合并谈判，因估值等条款未达成一致，这场有望成为史上最大企业合并案正式搁浅。消息导致两家公司股价盘前走势分化，特斯拉下跌近8%，SpaceX小幅下跌。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2555321",
+   "pubTime": "20:48",
+   "pubTs": "2026-12-07T20:48:46+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
