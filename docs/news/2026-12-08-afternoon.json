@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-08",
+ "fetched_at": "2026-12-08 15:20",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "科技股抛售致标普500连跌，美股指期货盘前反弹",
+   "summary": "受科技股抛售潮影响，标普500指数连续两个交易日下跌，纳指与芯片板块表现疲软。尽管人工智能增长担忧和特斯拉股价大跌令华尔街承压，但美股指期货在盘前交易中有所回升，市场正密切关注比特币企稳后的整体走势。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tSlBLb3dVeTRTaVBVUWFDWmRfMUc4TzdFdjI1WGhISl9IVHJqZWpjcWVIR0VZZXRzOVo4QjBIOHBvWTVmRDRUaWh3bTlueGZSMDlrdDJ2SmJFanEyUk9kYW91M1dOMHJ5eVhHM0JRaWNfYjVRaVNn0gF8QVVfeXFMTjNNZ1JvcHdCaHZzOHMyUllYbHRDWTdEd3BXVjdIdFMtS3JOaHA0RHJnOVpCeU1XVlNRUHltU3F1UmY5aWhzSGNaeHZuWjdUUVZEOEdzRl9jMkNhZVVuWmFSWjhqdkNXSXgtX0NJVFVCQjk2M2ZLbnJlRk1JTw?oc=5",
+   "pubTime": "13:16",
+   "pubTs": "2026-12-08T13:16:20+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "礼来称其新型减肥药临床效果优于Zepbound",
+   "summary": "礼来公司宣布，其研发的下一代GLP-1减肥药物在后期临床试验中表现强劲。在一项直接对比研究中，该实验性药物的减重效果超越了公司现有的明星产品Zepbound，成为首个在头对头临床试验中击败Zepbound的减肥药。",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaU81NGg2bXdsb2pmOGJSVEdjbHZNWlVvNzV0a0JJMnRRMDhlRWtZbndFdDNuZkJ1MkJpNDBCQzJ5LWM2TGlUaUFEbG9wa0UwclphdHdBZVYwV19BS003a1p0dEpUV29DQV90bjQwSlliaGJ0QkxUbkQyTFZBS2VZY2VtbzhrSXNiUnM0c0tnYmFUNGgwQ0VVWkdiemMwRFZxTWVUN3JkSWZWY093YktxZTZVVlVTd3pzMi1B?oc=5",
+   "pubTime": "13:05",
+   "pubTs": "2026-12-08T13:05:03+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "亚洲股市涨跌互现，AI板块忧虑情绪拖累市场",
+   "summary": "受英伟达等人工智能相关股票拖累美股走低的影响，亚洲股市表现分化。市场对AI增长的担忧以及加密货币市场的波动，令新兴市场股票连续第二日承压。与此同时，原油价格和澳元汇率出现下跌，投资者情绪整体偏向谨慎。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
+   "pubTime": "12:10",
+   "pubTs": "2026-12-08T12:10:53+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "尽管面临美欧阻力，中国出口额仍大幅增长三分之一",
+   "summary": "尽管面临来自美国和欧盟的贸易压力，中国出口额依然实现了三分之一的增长。数据显示，中国有望连续第二年创下贸易顺差纪录，这可能进一步加剧与贸易伙伴的紧张关系。此外，11月中国进口增速也创下五年新高。",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
+   "pubTime": "11:14",
+   "pubTs": "2026-12-08T11:14:05+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "证词显示英伟达为获取关键技术与中国达成秘密协议",
+   "summary": "法庭证词显示，英伟达曾与中国政府达成一项“非公开”协议，以换取关键技术准入。该秘密协议此前一直未向美国政府披露，直至上周才曝光。受此消息及相关的股东诉讼影响，英伟达股价在二级市场出现下跌。",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUhCU2hGa1gxM3N1OE9QNG9yYjNZc19MdC16dUI3OUpaN1QtTXFRRWQwZ0lmQkRhTm9uU0xSdXlhVzVONlJ3Z00ya092UEctaXRoSng1Uk0wYnNOcHZmdjBiRWtfWDljb1hPX0h5Mk03a250eWtmRWV1YWVsejZxQk5DWmp3YnppMGFUYVMxZV9qQQ?oc=5",
+   "pubTime": "10:33",
+   "pubTs": "2026-12-08T10:33:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达力争按期提交财报，董事会考虑进一步推迟",
+   "summary": "英伟达正努力在截止日期前完成财报提交，但董事会成员仍在考虑是否进一步推迟。由于首席执行官黄仁勋的个人私情引发了会计审计难题，公司10-Q文件的延迟加剧了投资者的焦虑，管理层正面临巨大的审计压力。",
+   "source": "Semafor",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWNDQ3g1OUpMd3NaQXJyRUE5V0E4X3VOZWN5LWNGOUVYdUJBU1BPZHNLVU1MZjRmeEN3ZExIRUthZVNGQ1Z6Qk5YYm56TGYxRnlxclJFRU9sRVJMaGU2WTFFdFlRenVyUGxKLTVCMk9rN1h3MVlKczRkSTJMNkx4WGUzX1VPYlZCdUNoNURfRDBMTmwtc2tTWF9majAzb2lkbUUzUUs2dUtoN0txaFY3WjNyc3pRLXJYY1VqTg?oc=5",
+   "pubTime": "10:22",
+   "pubTs": "2026-12-08T10:22:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达首席律师质疑黄仁勋私情是否影响公司决策",
+   "summary": "英伟达首席律师表示，他怀疑首席执行官黄仁勋的个人私情可能影响了公司的重大决策。此外，相关报道披露英伟达在获准向中国销售芯片前几周，曾向白宫捐赠2000万美元，律师的证词与商务部及黄仁勋此前的说法存在矛盾。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0xYZ053S2NaWlJwcUJDS2pOaHh2bnlRSHZFZWt1TThOZXRIZDkzQVVTSHM0ME1nMGVRaFpZaFhUMlY0dElmOFJFT002dm1BbEZjdWprWjJscFplVnBaZnJZck9fWGZocXEtb3J2T0M0OTB3V1k3TGNteDFZdWxtRzRyM0pBNUVFZ2MxLQ?oc=5",
+   "pubTime": "09:53",
+   "pubTs": "2026-12-08T09:53:29+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "四川简阳一茶楼发生持刀伤人案 致二死四伤嫌犯被刑拘",
+   "summary": "12月6日晚，四川简阳一茶楼发生持刀伤人案。53岁万姓男子因个人纠纷酒后滋事，持刀刺伤多名劝阻人员，导致2人死亡、4人受伤。目前嫌犯已被警方当场控制并依法刑拘，案件正在进一步侦办中。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261208-10122500",
+   "pubTime": "15:10",
+   "pubTs": "2026-12-08T15:10:55+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "澳洲起诉四个涉华投资方 指未按令出售稀土矿商股份",
+   "summary": "澳大利亚政府起诉稀土矿商Northern Minerals的四个涉华投资方，指控其违反外资法，未按命令在规定期限内出售所持股份。此前澳方因担心投资方试图取得公司控制权，曾下令要求其剥离相关股份。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261208-10122355",
+   "pubTime": "14:54",
+   "pubTs": "2026-12-08T14:54:35+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "不到半年再换帅 海南副省长巴特尔任自然资源部中共党组书记",
+   "summary": "中国自然资源部高层近日再次变动，海南省副省长巴特尔接替刘国洪，出任该部党组书记。巴特尔现年59岁，曾长期在国土资源系统工作，并历任海南省多个重要厅局长及省委常委、秘书长等职。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261208-10122255",
+   "pubTime": "14:40",
+   "pubTs": "2026-12-08T14:40:41+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "河南选手在吃辣条比赛夺冠赢大奖",
+   "summary": "12月6日，深圳举行“年轻之夜”辣条争霸赛，经过全国海选的十位选手同台竞技。来自河南的20岁选手韩林泽在两分钟内吃下90根辣条，最终夺得冠军并赢得10万元人民币大奖。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261208-10121896",
+   "pubTime": "13:58",
+   "pubTs": "2026-12-08T13:58:08+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国网民在谷爱凌微博留言 吁她为纽约遇害厨师发声",
+   "summary": "针对中国厨师梁杰财在纽约地铁被殴打致死一案，多名中国网民在运动员谷爱凌的微博下留言，呼吁她利用影响力为受害者发声。目前谷爱凌正因训练中肩膀脱臼进行复健，不少粉丝也留言为其加油打气。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261208-10121900",
+   "pubTime": "13:47",
+   "pubTs": "2026-12-08T13:47:48+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国11月大豆进口量降至八年来同期最低",
+   "summary": "中国海关数据显示，11月大豆进口量为610万公吨，同比减少近四分之一，创下2018年以来同期最低水平。受油厂库存偏高、压榨利润较低以及饲料需求疲软等因素影响，买家采购节奏明显放缓。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261208-10121679",
+   "pubTime": "13:34",
+   "pubTs": "2026-12-08T13:34:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国11月稀土出口量环比增长近17%",
+   "summary": "中国11月出口稀土5129.4公吨，环比增长16.9%，创下今年5月以来新高。尽管环比回升，但同比仍下降6.6%。作为全球最大的稀土生产国，中国今年前11个月的累计出口量同比下降了8.5%。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261208-10121596",
+   "pubTime": "13:09",
+   "pubTs": "2026-12-08T13:09:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "港股评级汇总：浙商证券给予智谱买入评级",
+   "summary": "浙商证券近日发布研报，给予智谱和MINIMAX“买入”评级，看好其在架构创新及网安业务方面的增长潜力。此外，中信证券国际维持对波司登的买入评级。机构普遍关注国产算力闭环与模型迭代的投资价值。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556116",
+   "pubTime": "15:05",
+   "pubTs": "2026-12-08T15:05:54+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "三大指数均涨超1%，全市场超百股涨停",
+   "summary": "12月8日A股震荡反弹，三大指数均涨超1%，全市场超5200只个股上涨，逾百股涨停。大消费、大飞机、可控核聚变及机器人等板块表现活跃。沪深两市成交额达1.56万亿元，中小盘股走势相对较强。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556092",
+   "pubTime": "15:01",
+   "pubTs": "2026-12-08T15:01:40+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "当美联储决议撞上英伟达冲刺10-Q！市场将迎“超级星期三”？",
+   "summary": "英伟达财务团队正加班赶制推迟披露的10-Q季报，预计将于美东时间周三递交，以避免违反SEC规定并确保1500亿美元回购计划顺利实施。届时市场将同时迎来美联储决议与英伟达合规申报的关键时刻。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556000",
+   "pubTime": "15:01",
+   "pubTs": "2026-12-08T15:01:36+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "特斯拉、三星、DeepSeek接连加码布局 港股机器人概念迎多重催化走强",
+   "summary": "受全球科技巨头加速布局及产业链商业化提速影响，港股机器人概念股12月8日集体走强。马斯克近期透露特斯拉人形机器人Optimus预计于2027年实现规模化生产，这一消息进一步强化了市场对行业前景的预期。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556049",
+   "pubTime": "14:55",
+   "pubTs": "2026-12-08T14:55:27+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "苏姿丰物理AI版图再拓展 AMD官宣收购机器人仿真软件企业",
+   "summary": "AMD宣布完成对波兰机器人仿真软件企业Robotec.ai的收购，旨在拓展物理AI能力并加速机器人及自主系统的开发部署。Robotec.ai的技术可实现在虚拟环境中反复验证工况，帮助开发者在部署前评估系统可靠性。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556028",
+   "pubTime": "14:47",
+   "pubTs": "2026-12-08T14:47:04+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "近3000亿“红包”落地过半，银行中期分红将迎发放高峰，未来一周超1200亿",
+   "summary": "上市银行中期分红进入兑付高峰，未来一周四家国有大行将合计发放超1200亿元分红。今年共有27家银行披露近3000亿元的分红计划，规模显著扩容，分红队伍也从大型银行向中小银行全面扩展。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2555936",
+   "pubTime": "14:47",
+   "pubTs": "2026-12-08T14:47:01+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "沉寂多时的消费基金为何走强？“含酒量”是关键，背后有三层潜台词",
+   "summary": "12月7日A股消费板块迎来强劲反弹，食品饮料行业指数及相关ETF领涨，其中白酒权重股表现尤为突出。此次走强主要受政策利好驱动，中共中央政治局会议明确提出要把实施扩大内需战略摆在突出位置。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556004",
+   "pubTime": "14:38",
+   "pubTs": "2026-12-08T14:38:10+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
