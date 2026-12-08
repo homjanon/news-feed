@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-08",
+ "fetched_at": "2026-12-08 22:30",
+ "translator": "gemini-3-flash(7条) + agnes-3.0-flash(14条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "美股指期货走高，芯片股反弹，市场静待美联储会议",
+   "summary": "随着芯片股回升，道指、标普500及纳指期货小幅走高。投资者正密切关注即将召开的美联储会议，科技股期货在会议前出现反弹，但特斯拉股价因市场担忧持续走低。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5",
+   "pubTime": "21:31",
+   "pubTs": "2026-12-08T21:31:55+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美股期货预示科技股反弹，特斯拉与SpaceX成关注焦点",
+   "summary": "美股期货显示科技板块有望反弹。市场焦点集中在特斯拉与SpaceX的相关动态上，投资者正密切关注这两家公司的最新进展及其对整体市场情绪的影响。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYW82VEp5UXFiVzI0bElmVjdvYnBNZld0U1Q1cHZrd19Idk5tR2c5UmJpQzVIVk5rSlVVdEJ4aEJ5c1Q4eWJuUl83dTdzbmJJcDQ1NGNkVkIzOWtJVXBObHdnMThxTzRINnpONnJQZDQtMVZvZ2FEZDdGak1Ib0JVWHNRZ1kyWm8?oc=5",
+   "pubTime": "21:15",
+   "pubTs": "2026-12-08T21:15:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国国家安全局担忧人工智能或威胁数字安全核心工具",
+   "summary": "美国国家安全局（NSA）对人工智能可能破解现有加密技术表示担忧，认为这会威胁数字安全。NSA建议立即向后量子加密技术过渡，以保护国家安全系统，防止在线机密泄露。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+   "pubTime": "21:06",
+   "pubTs": "2026-12-08T21:06:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "科技股抛售缓解，全球股市在央行决议前反弹",
+   "summary": "随着科技股抛售压力减轻，全球股市在多国央行公布关键利率决议前出现反弹。尽管人工智能引发的担忧依然存在，但亚洲股市普遍上涨，抵消了此前华尔街下跌的影响。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
+   "pubTime": "20:12",
+   "pubTs": "2026-12-08T20:12:30+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "微软总裁警告：美国立法者在人工智能“灾难”中梦游",
+   "summary": "微软总裁警告称，美国立法者在应对人工智能潜在威胁方面行动迟缓，正走向“灾难”。他呼吁采取紧急法律行动限制AI，以防止危机发生，并强调必须立即采取大胆措施保护公众安全。",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHlldFR4aU45OTZEQ1R3azNPZE1kRV9GQVJRSDY3NEcyVEpRSURzemY3MWR3Rk5jUG0xaDdtaGgxU1VYLXp2ODY0YXk4cUlaaXkzTFJvTDNjSVNGTEZSM25jNWNUam5EeTAwU0ptWFlvQU1ZemRla0FCZWJtdlgycl90UkU?oc=5",
+   "pubTime": "20:00",
+   "pubTs": "2026-12-08T20:00:04+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "特朗普曾面临巨额英伟达相关损失，后推动恢复黄仁勋职位",
+   "summary": "据悉，特朗普在帮助恢复黄仁勋职位前，曾面临高达1.04亿美元的英伟达相关股票损失。此外，特朗普推动政府持股英伟达的提议引发关注，若实施，政府持股成本或超3000亿美元。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
+   "pubTime": "19:00",
+   "pubTs": "2026-12-08T19:00:01+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "特斯拉股价再次下跌，马斯克的SpaceX合并计划破灭",
+   "summary": "由于特斯拉与SpaceX的合并谈判因估值分歧而破裂，特斯拉股价再次下跌。在合并计划告吹后，特斯拉面临寻找新增长动力的巨大压力，市场对其未来发展前景表示担忧。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmd2cmNBVEFwcU5UOHIzNkhKSURrcjdUeXJBVDVQRTRYWWRFUzhXYTRCTTI1VnQtbkdGTWhxdDU2d08xRl85dXlvVVA5dXZkbDZvQ2k0Wm55amxudzFUYmFhM3FDQmhMRHdpTTRXeVEyQ1RBSy0wWGdMVmtScUJoWTlGbjdBR2tHcXh1TXZINFJmdV90UEtqZXZIODlvZXg5NXNGM2puTUI3SWZaRDJqQUdaZjFPZUYzS0Z6cndoTVJSOHRyREhIQXRCRUdvbm8?oc=5",
+   "pubTime": "18:07",
+   "pubTs": "2026-12-08T18:07:41+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "厄尔尼诺带来暖冬 日本滑雪场苦盼降雪",
+   "summary": "受厄尔尼诺影响，日本多地迎来罕见暖冬，东京气温升至20度，令滑雪场陷入缺雪困境。气象厅预测2026年底至2027年初全国大部分地区将持续暖冬，导致古时祈雨如今变求雪的奇异景象。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261208-10124794",
+   "pubTime": "21:59",
+   "pubTs": "2026-12-08T21:59:15+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "美国政府再面临停摆 特朗普恫言从欧亚撤军中断援乌",
+   "summary": "美国国会未就拨款达成协议，联邦政府面临停摆风险。特朗普威胁若停摆将从亚洲、欧洲撤军并切断对乌援助，五角大楼已拟定相关草案。临时拨款法案12月12日到期，若未续则将成特朗普任内第四次停摆。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261208-10124211",
+   "pubTime": "21:14",
+   "pubTs": "2026-12-08T21:14:39+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "伊朗政府发言人到访大学 引发罕见反政府示威",
+   "summary": "伊朗政府发言人穆哈杰拉尼到访德黑兰阿米尔卡比尔理工大学，引发学生愤怒质问及罕见反政府示威。大批学生高喊口号，强硬派不满当局未能为已故最高领袖复仇，现场局势紧张，突显社会矛盾。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261208-10124891",
+   "pubTime": "21:10",
+   "pubTs": "2026-12-08T21:10:13+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "“谁会是下一位？”白宫墙面增空白相框隐喻2028年继任者“我说了算。”",
+   "summary": "特朗普在白宫总统星光大道墙面新增一个空白金色相框，内写“谁会是下一位？”，预留2029至2033年任期位置。此举模仿其真人秀风格，暗示在2028年共和党初选中对继任者拥有决定权，引发政治关注。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261208-10124406",
+   "pubTime": "20:38",
+   "pubTs": "2026-12-08T20:38:54+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "德国选择党首次夺得州政府领导权",
+   "summary": "德国极右翼政党德国选择党在萨克森—安哈尔特州议会投票中胜出，36岁新星齐格蒙德当选州长。这是二战以来极右翼首次在德地方掌权，打破主流政党合作防火墙，获5名其他政党议员支持。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261208-10124698",
+   "pubTime": "20:28",
+   "pubTs": "2026-12-08T20:28:17+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "研究：食品常见化学物质或增加高血压及心脏病风险",
+   "summary": "法国研究人员分析超10万人数据发现，食品中常见的丙烯酰胺及阻燃剂等化学物质，可能增加患高血压、心脏病及二型糖尿病的风险。其中摄入最多者患高血压风险高出12%，建议需更多研究证实因果关系。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261208-10124672",
+   "pubTime": "20:24",
+   "pubTs": "2026-12-08T20:24:33+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "京都明年实施巴士双轨收费 游客车资高于居民",
+   "summary": "京都市最快于2027年4月起实施市营巴士双轨收费，开日本先例。当地居民车资下调至200日元，游客上调至360日元。乘客需使用绑定个人编号卡的交通卡证明身份，此举旨在应对过度旅游并让居民受益。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261208-10124660",
+   "pubTime": "20:19",
+   "pubTs": "2026-12-08T20:19:44+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "微软总裁主张加强AI监管 建议赋予政府暂停危险模型发布的权力",
+   "summary": "微软总裁布拉德·史密斯呼吁美国国会在2027年上半年通过AI安全立法，赋予政府强制评估及暂停高风险模型发布的权力。建议包括限制最危险AI能力开发、要求云服务商核实高风险客户身份等五项核心措施。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556676",
+   "pubTime": "22:22",
+   "pubTs": "2026-12-08T22:22:27+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "九洲生物医药艾多沙班将被上海暂停采购 国采专利承诺红线落地",
+   "summary": "九洲药业子公司九洲生物医药的甲苯磺酸艾多沙班片因国采申报未提交知识产权承诺书，自12月10日起被上海暂停采购资格。公司称主营CDMO业务，影响不大，系申报系统处理原因导致，其他省份情况未明。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556656",
+   "pubTime": "22:11",
+   "pubTs": "2026-12-08T22:11:35+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "拼多多升级“自动收货提现”服务，商家回款提速20%",
+   "summary": "拼多多推出升级版自动收货提现服务，将全量商家自动收货时效缩短至8天，回款速度提升20%。同时取消单笔提现额度限制，最高可达100万元，旨在盘活商家现金流，缓解中小商家资金压力，促进产业创新转型。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556657",
+   "pubTime": "21:57",
+   "pubTs": "2026-12-08T21:57:19+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "英伟达盘前反弹 美股三大期指携手走高 | 今夜看点",
+   "summary": "周二美股盘前，三大期指走高，英伟达股价反弹约1%缓解AI股压力。此前标普500及纳指连跌两日，道指连跌三日。英伟达已申请延期提交季度报告，黄仁勋将于周四出席众议院涉密听证会，避险需求减弱致美债收益率上升。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556644",
+   "pubTime": "21:45",
+   "pubTs": "2026-12-08T21:45:48+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股公告精选｜华润置地拟供股融资逾233亿港元 易鑫集团三季度交易量同比降约两成",
+   "summary": "易鑫集团三季度交易量同比下降20.4%，融资总额降28.1%，预计年度净利润显著下降。拉近网娱决定不向GEM上市复核委员会复核，上市地位将于2026年12月14日被取消。华润置地拟供股融资逾233亿港元。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556630",
+   "pubTime": "21:22",
+   "pubTs": "2026-12-08T21:22:17+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "三星新材“断腕”光伏：曾贡献近半营收的子公司国华金泰关停部分产线 | 速读公告",
+   "summary": "三星新材公告称，因光伏玻璃业务持续亏损，控股子公司国华金泰将关停部分生产线。受市场价格低位影响，深加工业务毛利率为负，现金流无法支撑现有产能，公司决定关停以止损，告别曾寄予厚望的光伏业务。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556597",
+   "pubTime": "21:01",
+   "pubTs": "2026-12-08T21:01:00+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "量子计算威胁骤然升级，网络安全行业或迎多年支出热潮",
+   "summary": "AI发展与量子计算风险升温，全球网络安全行业或迎持续多年的支出热潮。分析师上调多只网安股目标价，认为后量子密码技术升级正加速转化为企业近期预算需求，将为长期网安投资及计算基础设施带来利好。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2556592",
+   "pubTime": "20:48",
+   "pubTs": "2026-12-08T20:48:50+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
