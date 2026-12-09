@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-09",
+ "fetched_at": "2026-12-09 22:30",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "美联储利率决议实时更新：关注利率路径及2027年展望",
+   "summary": "美联储即将公布12月利率决议及最新的政策制定者预测。市场普遍预计美联储将宣布加息，并重点关注其对2027年的经济展望。此外，美联储官员沃什可能再次在利率问题上违背特朗普的意愿，引发外界高度关注。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5",
+   "pubTime": "22:17",
+   "pubTs": "2026-12-09T22:17:31+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美联储议息会议今日召开：利率决议前夕科技股再度承压",
+   "summary": "在美联储即将公布利率决议之际，由于交易员普遍预期美联储将加息，美股期货出现下跌。科技股再次面临抛售压力，英伟达等权重股表现低迷。市场正严阵以待，关注加息决定对科技板块及整体市场的进一步影响。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR?oc=5",
+   "pubTime": "22:02",
+   "pubTs": "2026-12-09T22:02:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "CNBC将于1月11日推出全新数字订阅服务及AI投资工具",
+   "summary": "CNBC宣布将于明年1月11日推出两款全新的直接面向消费者（DTC）产品，包括数字订阅服务和人工智能驱动的投资工具。此举旨在为不再订阅有线电视的用户提供商业新闻服务，标志着该媒体在数字化转型和DTC领域加大投入。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUFHVU1Qc1lmMkdfVm9KNzdNaTJOdVp3a0NMQWZZOFdNUHI0dWhoQWdZbEZmbTdLRTRTSEJpWWRZd3F5S2wzRzI5Vlk0bmdDbUk2b1JDUDFFRWtsX2dnSFZhYndvU0wyczlTN1V1QVF1TlN6UWJVVjFVTEt5dkl6TnhIczVYd9IBiwFBVV95cUxOUkZIVXlqTFRXNGgxUUdSakVkWFVZUXVEUWgxVm0yZlNnMWsxb0JZM2RjWGMxVWNKYUY3MmhMNnJQMUZZNmlMOVljWjNoWnVGeXlsT2ZJVW1WRHVqUGVscVJHTE1qdDc4Ui1PbXhaYWY0eVJuSzVFOHpRc1RJM3MzMTVnZzlwbHVPaW1j?oc=5",
+   "pubTime": "21:00",
+   "pubTs": "2026-12-09T21:00:01+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国国会拟收紧对华芯片出口管制，英伟达面临严厉审查",
+   "summary": "美国众议院正考虑在国防法案中加入针对中国的新芯片限制措施，英伟达等企业的芯片及ASML的工具出口可能面临更严苛的管控。与此同时，参议院正顶住压力敲定年底的一揽子协议，旨在进一步收紧对华高科技出口。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXJBY2RXcDUzTGpsX2lHSnhtX1hlaVN4N0owZk1CZWt4SnNESG5aRTlSandUSXVHZlN6c1l3NGU2RHIzUTdldXF6ZVFOSTN1R3o5OHhIYUtBMU9YemJwRzNJallncWFCZlQ1MkwydzJpYWF2ZHprZ1N2ZlVqWE1WdWFPU2k1VHJRaWhsbTNBWnJpaUd3bEt6bldWM190dnhTM1BHb216b015eGt0YTVoMTlOZHRJelRYNThZb1ZOMl92ckhxZTE0SjBqS3l5ci1vNEVIRG5QYVNDZw?oc=5",
+   "pubTime": "20:27",
+   "pubTs": "2026-12-09T20:27:04+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "特朗普在美联储议息会议前施压要求降息",
+   "summary": "在美联储利率决议公布前夕，特朗普通过直接致信和发送电子邮件的方式，向美联储官员及理事施压，要求其降低利率。这一举动加剧了外界对美联储独立性的担忧，也让本次议息会议的政策走向更具争议性。",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+   "pubTime": "20:03",
+   "pubTs": "2026-12-09T20:03:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "Anthropic将禁止用户利用其AI开发或改进破译密码的方法",
+   "summary": "人工智能初创公司Anthropic宣布，将禁止用户利用其技术开发或改进破译密码的方法。此前，美国国家安全局（NSA）曾担忧AI可能威胁数字安全工具，并建议立即向后量子加密技术过渡，以保护国家安全系统。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5",
+   "pubTime": "20:00",
+   "pubTs": "2026-12-09T20:00:29+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国国会预算办公室：10月及11月美财政赤字达5880亿美元",
+   "summary": "美国国会预算办公室（CBO）报告显示，美国财政部在10月和11月累计出现5880亿美元赤字，其中11月赤字达1840亿美元。报告指出，当前的关税收入甚至不足以支付债务利息，凸显出美国政府面临的严峻财政压力。",
+   "source": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWk2VWwwTFY2dXE2VGZZTkhCeFA5RG9FN00ya2ZiXzN0TzFXc0gydHhZWUlXSUhCVTBtUDJpMzY1eXFyb2s2eVJydE1OUmxZNzAwSk1wekx4T0tMNFRqY29OY0g4dGNGaE1IWWlPLUZacXVqMzg5aW5lV0JVemZLYUFDbk4tM05tcUdUVzlwTGdzbW53dmc?oc=5",
+   "pubTime": "19:54",
+   "pubTs": "2026-12-09T19:54:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "老龄化与AI加剧资本竞争 全球债务破纪录",
+   "summary": "受中美借贷推动，前三季度全球债务激增逾16万亿美元，三季度创下372万亿美元新高。随着人口老龄化与AI投资热潮碰撞，全球资本竞争进一步加剧，预计年底全球债务将突破377万亿美元。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/world/story20261209-10130191",
+   "pubTime": "20:05",
+   "pubTs": "2026-12-09T20:05:58+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "巴西发现全球最大热带海底藻类森林",
+   "summary": "巴西研究人员在巴伊亚州近海发现全球已知最大的热带海底海藻森林，面积达1.45万平方公里，相当于纽约市的19倍。该研究历时十年测绘完成，预计该森林实际面积可能达到2万平方公里。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/world/story20261209-10130336",
+   "pubTime": "19:52",
+   "pubTs": "2026-12-09T19:52:59+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "华裔厨师遇袭身亡后 纽约增派巡逻警员加强地铁安保",
+   "summary": "针对华裔厨师在纽约地铁遇袭身亡引发的安保担忧，纽约州州长宣布增加地铁警力，并将国民警卫队的巡逻范围扩大至200多个地铁站。当局还指示再培训300名成员，以进一步强化公共交通安全。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/world/story20261209-10129423",
+   "pubTime": "19:26",
+   "pubTs": "2026-12-09T19:26:52+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "伊朗最高领袖指美以企图挑拨伊朗各族关系",
+   "summary": "伊朗最高领袖穆杰塔巴发表声明，指责美国和以色列利用欺骗手段企图在伊朗民众间挑拨离间，煽动叛乱并破坏民族团结。此时正值示威活动一周年之际，穆杰塔巴还指称美以支持的特工正发动袭击。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/world/story20261209-10130195",
+   "pubTime": "19:23",
+   "pubTs": "2026-12-09T19:23:10+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "英国提控一名涉嫌为伊朗从事间谍活动的男子",
+   "summary": "英国警方起诉一名英伊双重国籍男子，指其涉嫌为伊朗情报机构监视英国外交部人员，触犯国家安全法。英国外长对此表示震惊并召见伊朗大使。该男子于一周前被捕，涉嫌从事协助外国情报机构的活动。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/world/story20261209-10130138",
+   "pubTime": "19:20",
+   "pubTs": "2026-12-09T19:20:32+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "英国指伊朗或为全球工业设备遭网攻的幕后黑手",
+   "summary": "英国安全部长贾维斯称，伊朗极有可能是今年7月针对全球工业设备网络攻击的幕后黑手，该事件干扰了一家英国企业运营。英国宣布将投入25亿英镑，加强进攻性网络能力以应对日益严峻的敌对威胁。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/world/story20261209-10130105",
+   "pubTime": "19:16",
+   "pubTs": "2026-12-09T19:16:32+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "法国下调经济增长预测 维持削减财政赤字目标",
+   "summary": "法国政府宣布下调今明两年经济增长预测，将2026年预期降至0.2%，2027年降至0.5%。尽管法国经济已陷入技术性衰退且宏观环境风险极高，但政府仍表示将坚持原定的削减财政赤字计划。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/world/story20261209-10130051",
+   "pubTime": "19:12",
+   "pubTs": "2026-12-09T19:12:14+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "苹果、英伟达等巨头拒绝参与 SEC股票代币化新机制遇阻",
+   "summary": "美国证券交易委员会推出的股票代币化机制遭遇阻力，包括苹果、英伟达和谷歌在内的至少66家发行人明确反对其股票在区块链平台交易。这给特朗普政府推动的上市股票上链改革带来了新的阻碍。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557788",
+   "pubTime": "22:31",
+   "pubTs": "2026-12-09T22:31:18+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "头部银行日均Token消耗已超千亿，大行与中小行在大模型运营中差异化突围",
+   "summary": "银行业大模型应用正迈向规模化落地，头部银行日均Token消耗量已超千亿。大型银行倾向于全栈自研并扩张场景，而中小银行则采取轻量化部署策略，侧重特定场景适配，行业普遍关注大模型安全问题。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557510",
+   "pubTime": "22:24",
+   "pubTs": "2026-12-09T22:24:52+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "新能源飞机政策方向明确，产业落地仍需跨过适航与成本关｜航展观察",
+   "summary": "在第十六届中国航展上，新能源飞机及eVTOL备受关注。专家指出，产业落地的核心难点在于实现可持续、可监管且盈利的商业运营，目前仍需克服电池能量密度、动力集成、适航取证及运营成本等多重关卡。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557784",
+   "pubTime": "22:15",
+   "pubTs": "2026-12-09T22:15:24+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "长债走牛，2029只中长纯债基近98%上涨，也有部分产品跌超10%",
+   "summary": "随着资金面持续宽松，债市长端行情加速演绎，带动近98%的中长期纯债基金在12月录得正收益。然而市场也出现显著业绩分化，部分产品逆势下跌超10%，引发行业对纯债基金业绩悬殊表现的关注。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557557",
+   "pubTime": "22:13",
+   "pubTs": "2026-12-09T22:13:36+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "市场静候美联储利率决议与英伟达季报 美股期指走低 | 今夜看点",
+   "summary": "受美联储决议前风险偏好下降影响，美股期指周三走低。英伟达因内部控制缺陷推迟提交季报，股价已连跌五日。此外，博通即将发布的财报也将为市场需求提供线索，投资者情绪在多重因素影响下趋于谨慎。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557780",
+   "pubTime": "22:02",
+   "pubTs": "2026-12-09T22:02:18+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股公告精选｜丘钛科技11月手机产品销量同比降超三成 中国金茂年内销售额达千亿元",
+   "summary": "丘钛科技11月手机产品销量同比下降36.6%，汽车及IoT产品销量亦下滑。中国金茂前11月累计销售额突破千亿元，同比增长2.91%。远洋集团披露其附属公司到期未偿还借款合计约183.48亿元。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557698",
+   "pubTime": "21:21",
+   "pubTs": "2026-12-09T21:21:27+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股风向标｜恒指成交额创近两月新低 资金观望静待海外扰动落地",
+   "summary": "港股周三跟随外盘走弱，恒指收跌0.49%，全天成交额创近两个月新低。盘面上科网股震荡分化，内房及生物医药领跌。资金观望情绪浓厚，正静待美联储决议等海外不确定性因素落地。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557752",
+   "pubTime": "21:21",
+   "pubTs": "2026-12-09T21:21:15+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
