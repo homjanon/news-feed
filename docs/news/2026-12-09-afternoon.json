@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-09",
+ "fetched_at": "2026-12-09 15:20",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "美股指期货小幅下跌，市场静待美联储利率决议",
+   "summary": "随着美联储即将公布最新的利率决议，美股指期货出现小幅下滑。投资者在经历了两天由人工智能板块带动的亏损后表现谨慎，市场正密切关注政策走向。此外，特朗普对美联储利率政策提出的要求也进一步加剧了市场的观望情绪。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j?oc=5",
+   "pubTime": "14:23",
+   "pubTs": "2026-12-09T14:23:37+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "特朗普助手致信美联储官员要求降息",
+   "summary": "特朗普的助手娜塔莉·哈普致信美联储董事会成员，直接要求降低利率。据报道，特朗普本人也曾直接联系美联储官员推动降息。这一举动在美联储利率决议前夕引发了外界对央行独立性的广泛关注，并对市场预期产生了一定影响。",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0xCdTE5dVFhZS1DWVlwVFNNQ0gxOGJOT2Q2ZHB6eVM1WkZ3WEhZdUoxUnREd2ZkcUlrcnFaeW9ab3B4bWZPTWp6Yno5V3p5c3h4MDQ3OUN0Y0NCQ0xTaUpLVmtGY0VPNzZpLXd4TTk5SmNXYWFWdThuR0dIQ2d2cVNFclo?oc=5",
+   "pubTime": "12:54",
+   "pubTs": "2026-12-09T12:54:55+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国10月贸易逆差激增，违背特朗普政策目标",
+   "summary": "美国10月贸易逆差突破1200亿美元，创下19个月以来的新高。这一数据与特朗普缩减逆差的目标背道而驰。尽管政府采取了相关贸易政策，但逆差规模依然显著扩大，显示出美国在全球贸易平衡及供应链调整方面面临着持续的挑战。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVNNZ0xXbUxsR1NITFlEdDBMRU1hdzczSXNJQTEzWTZsLVlyQTBlM0gzRm5BNHBXQ1JsdTc0VzVGcnE4amNUOWp3X3NwSzRKZ1hGU2JiRW4wZGxKWlBrRkhMNllkejV0RDFUb2RGZGhibjFUQlBzNnYwcTB4Z1dPV09mbjdZUkt5LUE?oc=5",
+   "pubTime": "12:23",
+   "pubTs": "2026-12-09T12:23:09+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "科技股走低拖累亚洲股市，英伟达及美联储动向引发担忧",
+   "summary": "受科技股走弱影响，亚洲股市普遍下跌。投资者对英伟达的业绩前景以及美联储即将公布的利率决议感到不安。人工智能板块的波动加剧了市场情绪的低迷，导致新兴市场股票连续第二天出现下滑，原油和澳元等资产也随之走低。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
+   "pubTime": "12:06",
+   "pubTs": "2026-12-09T12:06:29+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国指控中国公司CEO涉嫌向中国转移英伟达技术",
+   "summary": "美国司法部指控一名中国籍CEO与Megaspeed公司合作，密谋将受管制的英伟达技术转移至中国。起诉书显示，共有三名被告因涉嫌违反美国出口管制法律、非法转移敏感技术而面临指控，此举反映了美方对高科技领域技术外流的严厉打击。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+   "pubTime": "11:33",
+   "pubTs": "2026-12-09T11:33:13+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "福特因发动机起火风险召回逾5.6万辆汽车",
+   "summary": "福特汽车宣布召回超过5.6万辆汽车，涉及探险者警用车和全顺面包车。召回原因是发动机连杆可能出现裂纹，从而引发起火风险。目前福特正面临多项关于召回问题的法律诉讼，公司正试图通过大规模的质量改革来应对日益严峻的品牌信誉挑战。",
+   "source": "Fox Business",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTERNcFlJUUxTeGhsU3NEcUxmYUFxTFRDQ0V1TWNHMmtJbnI5aGhGLUxoeU55dUc3aUdRX3hlUW5na29xcUVvT21PaGNDQUM2bHptUjZ6ckZKRk1ReHo4UDlPaGc0RFdodGFLRnl5ZFJjTEtPYUJ0S0FSb0UwazFzeGRpQTZDdFE4YWRCUjZZYXJ6c1BtWjhySk5pWdIBoAFBVV95cUxNSmZfSHl2VVMzRnk4R0twUGpyN1M1SUJXSUZXTXlZYTkxc1NIMnhFSDQ5ZUVHaDB0cnRreHc4d2xiLV9GUkdILWpsemdWOWpRLU5CUGFMcUU0STFJdWhCa3R0YzA4OHpna2N6TlJsRWZVN19QbHBERXRXZlAxOUlkWEpxQnBtVzZUakVqQVltWmtUazBJUmFqU2thcks3cmxX?oc=5",
+   "pubTime": "11:22",
+   "pubTs": "2026-12-09T11:22:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "三星拟斥资145亿美元收购Modexus，发力数据中心业务",
+   "summary": "三星电子宣布将以145亿美元的价格收购Modexus公司，旨在通过扩展人工智能冷却业务来加强其在数据中心领域的竞争力。尽管此举被视为重要的战略扩张，但由于收购金额巨大，三星股价在消息公布后出现下跌，反映出投资者对成本的担忧。",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOG1rOWo5ZGR2c3BDbDJnYnV2X1kteVFOamlzMUxLWUhMUm1FTm5sajlqZzZRWWpnODhYYmg0MWRVOTFnVzNqREhXeVdBRUlfRkFRMzdCWmFiNlFWVnctejQ1M1pkQTJuZTU5MGp3Sk5ZNGxRRGwwMUtMcXViU0xIOC02aVowREZ6clVOd0FFM0xNT3VzSjUzdzNyVVNRcFVSblZNbjJfRllZTHF4RWp3?oc=5",
+   "pubTime": "10:47",
+   "pubTs": "2026-12-09T10:47:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "香港中联办原副主任卢新宁已任广西政协党组副书记",
+   "summary": "香港中联办原副主任卢新宁在卸任广西壮族自治区党委常委职务后，已出任自治区政协党组副书记，并继续担任自治区政府副主席。现年60岁的卢新宁曾长期在《人民日报》任职，此次变动标志着其在广西履职两年多后的最新岗位调整。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261209-10128056",
+   "pubTime": "14:58",
+   "pubTs": "2026-12-09T14:58:51+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "香港有记录以来首次在12月录得雷暴",
+   "summary": "香港天文台于12月9日上午发布黄色暴雨警告信号，这是自1947年有完整记录以来，香港首次在12月份录得雷暴天气。受强雷雨区影响，大屿山等部分地区雨量超过100毫米，天文台提醒民众提防罕见冬季强降雨引发的山洪暴发。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261209-10128034",
+   "pubTime": "14:50",
+   "pubTs": "2026-12-09T14:50:17+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国外交部：防止军国主义复活是中美共同责任",
+   "summary": "在太平洋战争爆发85周年纪念日之际，中国外交部发言人毛宁强调，维护战后国际秩序、防止军国主义复活是中美两国的共同责任。中方回顾了二战期间两国作为盟友共同抗击日本军国主义的历史，呼吁铭记历史以更好地走向未来。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261209-10128024",
+   "pubTime": "14:48",
+   "pubTs": "2026-12-09T14:48:56+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "珠海华发陷偿债困境 中国逾百笔地方债券发行计划取消",
+   "summary": "珠海市政府旗下国企华发集团因陷入偿债困境，引发中国地方债券市场发行取消潮。过去六周内，已有逾百笔总值639亿元的债券发行计划被取消。此举动摇了投资者对政府救助地方融资平台的信心，也对房地产市场稳定构成考验。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261209-10127827",
+   "pubTime": "14:22",
+   "pubTs": "2026-12-09T14:22:56+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "华裔厨师梁杰才纽约遇袭不治 谷爱凌发文谴责暴力",
+   "summary": "华裔厨师梁杰才上月在纽约地铁遭围殴后不幸身亡，引发广泛关注。冬奥冠军谷爱凌随后在社交媒体发文，强烈谴责暴力行为，并呼吁亚裔群体在面对悲剧时应保持团结与凝聚，而非以分歧对立应对悲剧。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261209-10127829",
+   "pubTime": "14:19",
+   "pubTs": "2026-12-09T14:19:34+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "61岁中国籍女性在日本横滨遇袭受重伤",
+   "summary": "一名61岁中国籍女性在日本横滨购物途中遭陌生男子尾随并殴打，导致严重颅脑损伤。中国驻日本大使馆已向当地警方提出交涉，要求严惩施暴者并切实保护中国公民安全。目前嫌疑人已被控制，但作案动机尚未披露。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261209-10127782",
+   "pubTime": "14:12",
+   "pubTs": "2026-12-09T14:12:01+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国摧毁向境外非法销售芬太尼前体等敏感化学品犯罪网络",
+   "summary": "中国公安部成功摧毁一个向境外非法销售芬太尼前体及兴奋剂原料的犯罪网络，抓获25名嫌疑人，涉案金额逾4700万元。该团伙在两年间累计向境外销售敏感化学品13余吨及制毒设备，目前相关省份公安机关已完成侦破工作。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261209-10127685",
+   "pubTime": "13:48",
+   "pubTs": "2026-12-09T13:48:55+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "无AI不APP，券商APP这一年焕新重点在AI，多家重大迭代",
+   "summary": "临近年底，国内多家券商掀起APP升级潮，AI技术成为核心驱动力。华泰、国金、中金财富等券商通过重大版本迭代，将AI从单一辅助功能渗透至交互、开户及资产配置等核心流程，标志着券商智能化产品建设进入深度重构阶段。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557257",
+   "pubTime": "15:16",
+   "pubTs": "2026-12-09T15:16:06+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股评级汇总：浦银国际维持蒙牛乳业买入评级",
+   "summary": "浦银国际发布研报，维持蒙牛乳业“买入”评级并上调目标价至28.5港元，看好其原奶价格上行及深加工业务前景。同时，招商证券维持中国海外宏洋集团“增持”评级，认为其在二三线城市定位明确且具备较高安全边际。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557243",
+   "pubTime": "15:08",
+   "pubTs": "2026-12-09T15:08:43+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "中东金主看好中国量化，多家头部私募拿到中东投资，加拿大也在投",
+   "summary": "以阿布扎比投资局为代表的中东主权资本及加拿大养老金等境外机构，正加大对中国量化私募的资金配置。目前已有鸣石投资、九坤投资等多家头部量化机构获得注资。这标志着外资对华投资正从A股、港股延伸至更专业的量化策略领域。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557209",
+   "pubTime": "14:52",
+   "pubTs": "2026-12-09T14:52:32+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "美联储2026“最后一舞”：今晚这几大看点比加息更重要",
+   "summary": "美联储即将公布2026年最后一份利率决议，市场普遍预期将加息25个基点。相比加息本身，投资者更关注反映官员未来利率预期的“点阵图”，以寻找2027年政策走向的线索。目前利率期货显示明年1月继续加息的概率依然较高。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557165",
+   "pubTime": "14:49",
+   "pubTs": "2026-12-09T14:49:17+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "90后陈宇森领衔！阿里成立企业AI事业部 大厂B端战事加码",
+   "summary": "阿里巴巴宣布成立企业AI事业部，由90后高管陈宇森统筹，整合了钉钉、千问办公及瓴羊等团队。该部门旨在通过多智能体协同重构企业级工作流，为企业客户提供统一的AI解决方案，标志着阿里在B端AI市场的竞争进一步升级。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557173",
+   "pubTime": "14:41",
+   "pubTs": "2026-12-09T14:41:04+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "强流重离子加速器装置通过国家验收 正式开放运行",
+   "summary": "国家重大科技基础设施“强流重离子加速器装置（HIAF）”于12月9日正式通过国家验收并投入运行。作为世界上脉冲流强最高的大型全离子加速器，该装置将助力我国在核科学前沿、核天体物理及核能开发等领域取得重大原创突破。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557161",
+   "pubTime": "14:23",
+   "pubTs": "2026-12-09T14:23:50+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "票据贴现利率横盘于0.5%，波动不再后，信贷属性或趋弱化",
+   "summary": "近期国内主要期限国股票据转贴利率持续维持在0.5%的低位，波动幅度大幅收窄。分析认为，随着转贴现业务价格受到下限约束，票据利率的调节功能被削弱，未来票据在调剂信贷规模方面的功能可能趋于弱化。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2557115",
+   "pubTime": "14:15",
+   "pubTs": "2026-12-09T14:15:55+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
