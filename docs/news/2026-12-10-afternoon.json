@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-10",
+ "fetched_at": "2026-12-10 15:20",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "美股期货在美联储加息后上涨，英伟达股价走高",
+   "summary": "美联储加息并暗示2027年将有更多加息举措后，美股期货震荡走高。尽管道指小幅下跌，但标普500和纳斯达克指数在英伟达股价上涨的带动下录得微涨。市场目前在美联储的鹰派信号与科技股的反弹动力之间寻找平衡。",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
+   "pubTime": "14:59",
+   "pubTs": "2026-12-10T14:59:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达自查台湾芯片出货情况，警告或面临巨额罚款",
+   "summary": "英伟达在审查其台湾芯片出货情况后警告投资者，公司可能面临巨额罚款。目前台湾正与美国合作，调查AI服务器转运至中国的相关情况。此外，涉及首席执行官黄仁勋的丑闻也可能给公司带来潜在的重大财务影响。",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlVoNy1hbVdZU2NELTRhTG4zeGFVSGdWeUdhWEtOVi1OdHRtZXlfSWV0S3VKN3puSVJjQ293MVBjRldoYzYwQVZVRkNzcUNlazkxdnh6RWtwcy1yQmJRbkcxTG56TV9LbEdwX3Z6OHEzZXVfREhnRTc5U0dST0h1b3hiX1JJX2NnV2NQMl9RZmZTN0NNb1BBblJRdWlabGhRdHhELTh3b0MyOVY1Y2VjVmxIZk84b2lNSXZzX3l3?oc=5",
+   "pubTime": "13:45",
+   "pubTs": "2026-12-10T13:45:21+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达将黄仁勋薪酬降至1美元，警告面临重大处罚风险",
+   "summary": "英伟达在延迟提交的季度财报中披露，已将首席执行官黄仁勋的薪酬降至1美元。公司同时警告称，受所谓的中国间谍丑闻影响，可能面临“重大”罚款和处罚风险。受此影响，黄仁勋已放弃了价值高达1800万美元的补偿金。",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkNVVGU3UVNjX1owaTVnV2E2X2oyNFRpZkR1M0xRbEd3Qk9hSV9rRk9MLXZMbnpLRlMwTUFHZlNzTEM4QVJpUVFqbUlLT3JMM3dlaGtOSHZuR3VhVV9RQXItb0JmT0lpdDgtbnZCVmJnODU1NVFab2o2bG85TGJJRjlTajIxblQwdi0tOEZ1Z0kxNTREdy0tVjF3VnJjN0NKZUUzWk94STdoMXVHXzB3SDJn0gG3AUFVX3lxTE85U3JncWk4RDFRWGI4a2ZuM3BKdGYwM0xLTnBBUWI4TG52ZlRENnQxMkVRREtyZDFaVnpkcFRjQXJFYjFtb2NNME5xdUp4dktlRUlGbm4wbEVaeUoyVkxGQXBQdVlJNWlROGwzTlU0Vk1rb1ZXMzdfcy1xSGc0R2xJZ3BGWHcySjlRWkZzTG9ab291YkJWaHY1U3lEMUlqd1ZYX0E5X2ZodUlNOXpyZWQtZGx5THhFZw?oc=5",
+   "pubTime": "13:29",
+   "pubTs": "2026-12-10T13:29:05+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国十余州失业登记网站遭大规模AI网络攻击",
+   "summary": "美国至少17个州的失业保险系统遭到大规模AI网络攻击，导致其中7个州的门户网站被迫离线。此次疑似网络攻击造成多地系统瘫痪，严重影响了失业救济金的申请与发放，目前相关州政府正在紧急应对系统中断问题。",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdW85akE2OGNNcGpfcVRzVmtURmk3R1c0RFg3ZVVIZ190YUtZMXp1OGE2OFU5dVoyVGtHNUowQUNMNW40OG1ISy1ja3dmR1NlUXNCSnJkM3VFTTVhdVpWamtycVgwRmVhNXYyTWFKbGhDeUMxRTNjMXpLVjc2d0JqN3hrWGZnbW5MdEw3SkY0cGJzTXZtNXNTZjZmUVZJS1B6T1RpazJyU1poTVIwdEo3Z1A5UV9OZVU?oc=5",
+   "pubTime": "12:46",
+   "pubTs": "2026-12-10T12:46:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "纽约市议会就监管亚马逊配送业务法案达成协议",
+   "summary": "纽约市议员马姆达尼与市议会就一项监管亚马逊配送网络的法案达成协议。该法案旨在规范这家科技巨头在纽约市的物流运作，预计将于下周进行投票。亚马逊此前曾警告，若该法案获得通过，可能会考虑缩减其在纽约的仓库规模。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOXdtZGw0dXVCU1JKelFMcHhOWWZOZkNkNTV4LTQ3WUpLaGpueW0xblBuQjdyZ2EzTHFST3oxeTN6MVRuaUtMaUdQVmcxVlluZnpQLVJ4SjFvanFZeThCc3ItdjRRcWxoWTVubG5ZR1hqUk1EZ3drZDlxSTlSMXY3UWtROGwxem1yWjh2c3VB?oc=5",
+   "pubTime": "12:35",
+   "pubTs": "2026-12-10T12:35:50+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美联储加息及英伟达提交财报后，亚洲股市震荡波动",
+   "summary": "在美联储加息及英伟达提交季度财报后，亚洲股市呈现震荡走势。尽管美联储立场偏向鹰派，但受科技股反弹和AI板块收益的带动，亚洲市场整体情绪依然较为乐观，投资者正密切关注美联储未来的利率路径及科技行业动态。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
+   "pubTime": "11:52",
+   "pubTs": "2026-12-10T11:52:56+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "独家：美国农业部对两家巴西肉类加工商展开新调查",
+   "summary": "美国农业部已对两家巴西肉类加工巨头展开新调查。特朗普政府此举旨在打击所谓的“外资肉类加工垄断集团”。相关政府官员正聚焦于这些行业巨头的市场行为，调查其是否涉及不正当竞争或操纵市场的行为。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEIxYnNuS2FZSWpOeUFOOEluSzM1MWIzT2p3bWdvTUlFRnItZzJESnhwYjN5S1pCX21NM3JEdGRsX0RHbmpibXc2MFI5Z1BqemJ6NGttbVN1MW5kVl91bDBRcTE5VkIzQnA2NngzNjI4NmxreURUSmRkTnl1aDJXNzBxam83eEZmemgxUGdSVVUtSHB1?oc=5",
+   "pubTime": "09:56",
+   "pubTs": "2026-12-10T09:56:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "中国空军首度公开运-20野战起降画面 验证复杂环境投送能力",
+   "summary": "中国空军首次公开运-20大型运输机在土质简易跑道起降的试飞画面。这标志着解放军现役最大运输机已具备野战起降能力，能有效减少对高标准机场的依赖，显著提升空军在复杂环境下的战略投送与运输灵活性。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261210-10133762",
+   "pubTime": "14:26",
+   "pubTs": "2026-12-10T14:26:37+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "谢锋：把中美相互成就愿景变成现实需两国各界共同努力",
+   "summary": "中国驻美大使谢锋在芝加哥发表致辞，指出中美元首有望在迈阿密G20峰会期间实现年内第四次会晤。他强调，落实两国元首共识、将相互成就的愿景转化为现实，需要两国各界共同努力，推进构建建设性战略稳定关系。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261210-10133614",
+   "pubTime": "14:03",
+   "pubTs": "2026-12-10T14:03:58+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国大学生“翻墙”浏览反华媒体炒作敏感事件 被国安抓获",
+   "summary": "西安警方公布多起大学生非法“翻墙”案例。一名新闻专业学生因长期浏览境外反华媒体、收受经费炒作国内敏感事件并接受境外培训，被国家安全机关抓获。另有学生因使用免费VPN导致电脑感染病毒，造成重要科研数据丢失。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261210-10133610",
+   "pubTime": "14:02",
+   "pubTs": "2026-12-10T14:02:59+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "徐巧芯示警2028蓝委恐不足20席 卢秀燕认同须有危机意识",
+   "summary": "国民党立委徐巧芯警告，若党内无法有效整合，2028年大选不仅可能丢掉总统宝座，立委席次甚至可能跌破20席。台中市长卢秀燕对此表示认同，认为国民党必须具备危机意识，立法院副院长江启臣也强调选后须进行检讨。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261210-10133571",
+   "pubTime": "13:51",
+   "pubTs": "2026-12-10T13:51:46+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "国民党称促成“中华民国”名称纳入国际民主联盟决议案",
+   "summary": "国民党代表在华盛顿出席国际民主联盟论坛期间，提议将“中华民国”正式名称纳入涉及台海安全的决议案，并获与会代表无异议通过。此举旨在通过国际政党交流平台，提升台湾在国际安全议题中的正式称谓认可度。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261210-10132749",
+   "pubTime": "13:33",
+   "pubTs": "2026-12-10T13:33:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "指学生食堂盛两碗饭属重大违纪 河南涉事教师被调离",
+   "summary": "河南滑县一学生因在实行包餐制的食堂盛了两碗饭，被三名教师指责为“重大违纪”并拍摄视频。当地教育局回应称，校规并无相关违纪条款，目前已对涉事教师进行批评教育，并将其调离该校区，以回应社会关切。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261210-10132888",
+   "pubTime": "13:02",
+   "pubTs": "2026-12-10T13:02:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "时隔九年 中华鲟在中国天然水域实现自然繁殖",
+   "summary": "中国中华鲟保护取得重大突破，在连续九年未监测到自然繁殖后，科研团队在赤水河天然水域成功实现中华鲟自然繁殖并孵化出仔鱼。通过营造适宜生境与投放亲鱼，本次试验地产出受精卵近7万粒，成功孵出仔鱼1.3万尾。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261210-10132153",
+   "pubTime": "12:55",
+   "pubTs": "2026-12-10T12:55:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "2027年大变局！美联储恐挥别利率“点阵图”时代？",
+   "summary": "美联储在最新议息会议上如期加息25个基点，并释放鹰派信号。美联储主席沃什暗示，备受市场关注的利率“点阵图”可能在2027年成为历史，届时美联储将调整沟通方式，以更适应新的政策环境与市场预期。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2558452",
+   "pubTime": "15:08",
+   "pubTs": "2026-12-10T15:08:20+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "科创50指数冲高回落涨0.44% 全市场超4600股飘红",
+   "summary": "A股市场呈现冲高回落走势，科创50指数收涨0.44%，全场超4600只个股上涨。大消费板块与芯片产业链表现活跃，多只个股涨停。沪深两市成交额达1.67万亿元，较前一交易日明显放量，但午后主要指数涨幅有所收窄。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2558496",
+   "pubTime": "15:01",
+   "pubTs": "2026-12-10T15:01:39+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "熊猫债年内发行破3000亿创历史新高，美联储如期加息25个基点，人民币融资优势再放大",
+   "summary": "随着美联储加息推高美元融资成本，人民币债券融资性价比凸显。截至12月9日，今年熊猫债发行规模已突破3000亿元大关，创历史新高。同时，离岸人民币点心债发行量也大幅增长，显示出人民币在国际融资市场中的吸引力持续增强。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2558443",
+   "pubTime": "14:54",
+   "pubTs": "2026-12-10T14:54:54+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "权益上限降至15%、投资范围扩容，银行理财策略密集调整加速“降波”",
+   "summary": "面对净值波动，多家银行理财机构近期密集调整投资策略。贵州银行将部分产品权益类资产比例上限由20%下调至15%，并降低业绩基准；而招银理财等机构则通过扩容投资范围至港股通、REITs等品种，力求在波动中平滑收益。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2558394",
+   "pubTime": "13:58",
+   "pubTs": "2026-12-10T13:58:34+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "香港发“免税红包”吸引对冲基金与家族办公室 外资称中环写字楼最受益",
+   "summary": "香港立法会通过新条例，将“附带权益”免税范围扩大至对冲基金和家族办公室。这一政策红利旨在吸引全球高端资管机构落户，巩固香港国际财富管理中心地位。外资机构预计，此举将直接带动中环等核心地段写字楼的租赁需求。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2558396",
+   "pubTime": "13:58",
+   "pubTs": "2026-12-10T13:58:17+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "200亿银行转债即将到期，“白衣骑士”再临解转股难题，全市场仅剩4只",
+   "summary": "面对200亿元大额可转债即将到期的压力，上海银行获“白衣骑士”驰援。上海基建及世博发展集团通过购买并转股的方式进行增持，使该转债转股比例从不足4%快速提升至约47%，有效缓解了银行到期兑付的压力。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2558416",
+   "pubTime": "13:58",
+   "pubTs": "2026-12-10T13:58:10+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "120余位院士齐聚“2026腾冲科学家论坛” 哪个前沿赛道成为关注焦点？",
+   "summary": "2026腾冲科学家论坛近日闭幕，吸引了百余位院士及众多专家参与。论坛聚焦生物制造、人工智能及脑机接口等前沿赛道，发布了包括AI科研平台在内的30项重要成果，探讨了AI与生物技术融合背景下的产业化路径与国际合作。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2558411",
+   "pubTime": "13:50",
+   "pubTs": "2026-12-10T13:50:36+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
