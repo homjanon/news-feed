@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-10",
+ "fetched_at": "2026-12-10 22:30",
+ "translator": "gemini-3-flash(7条) + agnes-3.0-flash(14条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "美国11月消费者价格指数环比下降，通胀压力依然高企",
+   "summary": "美国11月消费者价格指数（CPI）出现五个月来首次环比下降，主要受汽油价格大幅下跌推动。尽管如此，整体通胀水平仍处于高位，市场正密切关注周四公布的详细报告，以评估美联储未来的货币政策走向。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
+   "pubTime": "22:06",
+   "pubTs": "2026-12-10T22:06:16+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美联储鹰派立场及通胀压力致美股期货走低",
+   "summary": "受美联储释放激进加息信号及通胀数据持续高企影响，美股期货大幅下跌，道指期货一度下挫600点。科技股普遍走低，市场对通胀测试的担忧加剧，投资者普遍预期美联储将维持紧缩政策以抑制物价上涨。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
+   "pubTime": "21:54",
+   "pubTs": "2026-12-10T21:54:12+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达事件重塑欧美中三方关系",
+   "summary": "英伟达在华业务受限正成为改变欧美中关系的转折点。受美国出口管制影响，英伟达芯片在中国黑市价格飙升30%。同时，美国司法部指控多名被告涉嫌违规向中国转移美国技术，地缘政治紧张局势进一步升级。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iTVB5ZUFDSFFJQ3cxcllQY2NWVDZvakZmazlBUU5zVzN5QXBZSVRHeW9GUWVOclJGcHJCSzFtclc4REp6ekRNVHpuTkVwbnlFOW85OEhvZUlrbndGZWgyVmRSdXlZcmI2ZWtZd0dGeGo4RFRwU0trWjRR?oc=5",
+   "pubTime": "21:38",
+   "pubTs": "2026-12-10T21:38:34+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "数据中心公司融资受阻引发美股期货下跌",
+   "summary": "由英伟达支持的数据中心公司Nscale因融资受阻，暂停了为AI巨头Anthropic建设的数据中心项目。这一消息导致纳斯达克100指数期货走低，市场情绪受挫，该项目涉及金额高达450亿美元，引发了对AI基建融资的担忧。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5",
+   "pubTime": "21:12",
+   "pubTs": "2026-12-10T21:12:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "博通财报小幅超预期，AI芯片销售额飙升",
+   "summary": "博通最新财报显示其业绩小幅超出预期，AI芯片销售额同比猛增245%。公司上调了2027年AI芯片业务展望至1250亿美元，并发布了强劲的业绩指引。受此提振，博通股价在盘后交易中稳步上涨，分析师对其表现表示赞赏。",
+   "source": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QT3V6TGdtbUU2WU9SVEJQTFB1R1RjX2FHZ0FfbDFkYmREUlJRdDNnck9IUThYSWFqV3JSU0cxNzNxZGhwN3QwbjZ4bF9qY25RdWhFeW5kWjduYklPZF9FdVBUR0VpQ05SWXhHUVRqOF9ieWtId1NENkZpbw?oc=5",
+   "pubTime": "21:11",
+   "pubTs": "2026-12-10T21:11:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "Anthropic首席执行官达里奥·阿莫代当选《时代》周刊2026年度人物",
+   "summary": "《时代》周刊宣布AI初创公司Anthropic的联合创始人兼首席执行官达里奥·阿莫代当选为2026年度人物。作为人工智能领域的领军人物，阿莫代及其公司在推动AI技术发展与安全治理方面的影响力获得了国际社会的高度认可。",
+   "source": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdXoxaGg5anQwRlc0Um5GT0xSOC1kSE9QUnlWeHhTa0ZxMHc1alZoX1l1NTFlbFMzdmZEcld1TzQ5ZWVBWDgzc1RvLWItdTZQVm1DenZXVE02WmFHX1NJTHBTQks3b19fU3IwVGhNT0JjYldMdy1sUE1WbVlHdV92NUxmVHBEdjlDNnNTVkZ5VFFJYnJHMDBfcG5NLTFJd3lzamZHSDQ2S3lWSWlrdmJ3V1RPS1RiQnNIMGxlVmFwTjRJWEJHX2FTUVl3ZmpTTVNwZXlMMGk3NHJQVkpDV2c?oc=5",
+   "pubTime": "20:52",
+   "pubTs": "2026-12-10T20:52:47+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美股盘前异动股：博通、Adobe、塔吉特等表现活跃",
+   "summary": "周四美股盘前，多家知名公司股价出现显著波动。博通因强劲财报受到追捧，Adobe、塔吉特及英伟达等个股也因业绩指引或市场情绪变化成为投资者焦点，反映出当前市场对科技与零售板块的高度关注。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2x0Um9RUVliNjBka1o5M1JDQ28tbmQ5QW5UQkpXeDBiU3pQSDMxcm51RC1iSVFhMTlFcUFhUWtiQ3k0bS1YTk54TFlJal96b09MQnhQMi1XbzJENjgybjRYazg5S2NzcjkwWVBJRDhVSTJvUHF0ZmMyRTg0d0ItWnh3UDXSAYoBQVVfeXFMT1YxVnBXUXdYcTNkbFBGQk91YVcwbXFKTDR1eVdVb0NlVURiUTdXN0hacEg4cFNheGo4TXBDNXpvOGp2VUs0M1d6QTQ5MElfNF9hZmEtRFZ3SEtzYXVtd3llc0V0ZjBrUm1vNnMxWnBvT0o2MGo3TnotcllqTEg4X0psYzd2SmZlVWR3?oc=5",
+   "pubTime": "20:29",
+   "pubTs": "2026-12-10T20:29:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "Anthropic首席执行官阿莫代伊获选《时代》年度人物",
+   "summary": "《时代》杂志宣布Anthropic首席执行官阿莫代伊获选2026年年度人物，表彰其在AI领域作出的历史性决策。总编辑雅各布斯称其为“AI时代的先知”，肯定他开创新智能形式并引领定义时代的竞赛。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261210-10136968",
+   "pubTime": "22:28",
+   "pubTs": "2026-12-10T22:28:06+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "黄仁勋未来一年余领一美元工资 没有现金或股权奖励",
+   "summary": "英伟达季报显示，CEO黄仁勋在截至2028财年期间基本薪资为1美元，无现金或股权奖励。此前他年薪超3400万美元。报告提及他因违反行为准则曾辞职，失去未归属股权，随后于11月复职。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261210-10136500",
+   "pubTime": "22:13",
+   "pubTs": "2026-12-10T22:13:59+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "伊朗能源危机持续 当局关闭学校及公共机构节能",
+   "summary": "受中东战事及基础设施受损影响，伊朗能源短缺加剧。西北部西阿塞拜疆省学校及大学将关闭至12月21日改为线上授课，当局通过关闭公共机构及学校采取节能措施应对冬季低温导致的供暖危机。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261210-10136886",
+   "pubTime": "22:08",
+   "pubTs": "2026-12-10T22:08:09+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "雀巢证实遭黑客入侵 传被勒索8000万美元",
+   "summary": "雀巢证实遭黑客入侵，部分员工及消费者资料外泄，黑客索取8000万美元赎金。公司称已控制事态并聘请专家调查，业务未受影响。黑客此前声称窃取约36万份文件，涉及51GB数据。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261210-10136645",
+   "pubTime": "21:16",
+   "pubTs": "2026-12-10T21:16:06+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号",
+   "summary": "澳洲实施全球首个儿童社媒禁令一周年调查显示，仍有42%受访儿童持有受限平台账号，虽较此前下降但数码生活基本未变。主要原因包括平台未核实年龄、用户虚报年龄及平台判断错误。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261210-10136582",
+   "pubTime": "21:01",
+   "pubTs": "2026-12-10T21:01:14+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "普京拒绝给出停战时间表 称俄核武库远超北约总和",
+   "summary": "普京在年度记者会上对俄乌战争持强硬立场，拒绝提供停战时间表，称俄方掌握战略主动权且进攻速度加快。他强调俄核武库远超北约总和，并誓言加强加里宁格勒军事部署，目前和谈陷入僵局。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261210-10136372",
+   "pubTime": "20:48",
+   "pubTs": "2026-12-10T20:48:44+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "加沙暴雨强风致四人死亡 逾12万顶帐篷被淹或受损",
+   "summary": "加沙遭暴雨强风侵袭，至少四名巴勒斯坦人死亡，包括一名儿童。逾12万顶流离失所者帐篷被淹或受损，影响超22万人。过去一月已有13人因恶劣天气死亡，多地建筑物倒塌，40人受伤。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261210-10136434",
+   "pubTime": "20:34",
+   "pubTs": "2026-12-10T20:34:28+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "亚马逊高管勾勒AI硬件路线图：2027年起公司将陆续推出多款移动AI设备",
+   "summary": "亚马逊设备业务负责人透露，将从2027年起推出多款移动AI设备，将Alexa从家居带入口袋。帕奈称这些移动设备将具备智能体和深度推理能力，并提醒厂商需为芯片长期供应紧张做好准备。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2559035",
+   "pubTime": "22:29",
+   "pubTs": "2026-12-10T22:29:20+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "2027年内存续涨、闪存看跌 国产厂商如何接住“三十年一遇的机会”？",
+   "summary": "全球存储芯片经历一年景气周期后，2026年底普涨局面松动。服务器内存单价翻倍，国产厂商净利润大增。预计2027年内存续涨而闪存看跌，手机厂商因成本高企调低配置，SK海力士计划停产手机用闪存。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2559030",
+   "pubTime": "22:13",
+   "pubTs": "2026-12-10T22:13:59+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "美国CPI主要指标全部符合预期 道指、纳指期货均跌超1% | 今夜看点",
+   "summary": "美国11月CPI及核心CPI均符合预期，但Nscale暂停数据中心建设令AI板块承压，美股期指下跌，道指纳指期货跌超1%。瑞银上调加息预测，美联储此前宣布加息25基点，点阵图显示2027年至少再加息两次。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2559012",
+   "pubTime": "21:53",
+   "pubTs": "2026-12-10T21:53:20+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "150亿元ABN注册额度集中披露 信托加速布局银行间资产证券化市场",
+   "summary": "交易商协会披露三份定向ABN注册通知书，多家信托参与项目合计150亿元。年末发行窗口临近，信托加速布局银行间资产证券化市场，覆盖发行、发起与投资全链条，消费金融及小微贷款为核心发力领域。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2558770",
+   "pubTime": "21:36",
+   "pubTs": "2026-12-10T21:36:05+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "450亿美元算力合作蒙阴影！英伟达支持的Nscale暂停一大型数据中心建设",
+   "summary": "英伟达支持的Nscale因融资未落实，暂停美国西弗吉尼亚州Monarch数据中心园区建设，预计2027年一季度恢复。该项目原计划为Anthropic提供算力，其停滞令最高450亿美元的算力合作面临不确定性。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2558967",
+   "pubTime": "21:26",
+   "pubTs": "2026-12-10T21:26:06+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股公告精选｜裕元集团年内经营收入超70亿美元 迅策启动A股上市计划",
+   "summary": "港股公告显示，裕元集团前11月经营收益约72亿美元，同比微降；宝胜国际收益下跌；新天绿色能源发电量增长。迅策科技启动A股上市计划，拟募集资金用于研发及补充流动资金。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2558992",
+   "pubTime": "21:22",
+   "pubTs": "2026-12-10T21:22:51+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "科创板晚报|DeepSeek计划明年2月初前提交IPO文件 沐曦股份拟1亿元-2亿元回购",
+   "summary": "科创板日报报道，中央经济工作会议强调推进“人工智能+”行动。DeepSeek计划明年2月初前提交IPO文件，SpaceX数据中心项目获许可。沐曦股份拟1至2亿元回购股份，芯片元器件迎来新一轮涨价。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2558988",
+   "pubTime": "21:10",
+   "pubTs": "2026-12-10T21:10:29+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
