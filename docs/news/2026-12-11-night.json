@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-11",
+ "fetched_at": "2026-12-11 22:30",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "澳大利亚网络攻击蔓延至银行、零售及政府部门",
+   "summary": "澳大利亚正面临持续一周的密集网络攻击，受影响范围涵盖超市、银行及政府部门。由于网络攻击激增已威胁到国家经济，澳大利亚总理计划会见人工智能企业首席执行官，共同商讨应对策略并加强网络安全防御。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVk1TUtPaEFEcmY0NklsS1BHOTQ2Qkl3ZHVQM3VBMXM2T3NzcDFFR2FoRHhkbVhQV0R4RktMNmM2X0RhMmpua0VEMnRDVjk4T1dqQXRfZnF0N3RzNHNkeFNkTFJITV84eGhSb01SeVd1MnBKR0tscmRKMDJYaUtBbkF3?oc=5",
+   "pubTime": "21:57",
+   "pubTs": "2026-12-11T21:57:34+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "IBM 首次估算量子计算业务价值，年收入或达300亿美元",
+   "summary": "IBM 首次向投资者展示了量子计算的商业前景，预计该业务每年可创造约300亿美元的收入。尽管此前沃森人工智能业务曾被寄予厚望但表现不及预期，但市场仍将此估值视为买入 IBM 股票的重要理由。",
+   "source": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUXdOWU1wenBaR1dlMDRTY25mak9oRU1qdVR0c1d3d2IzS3JzdHVLWmh1YmVvN3ExNlFIV294WHFlTU9ZU3VDOHNlOGUtVVJ3SlE3dGcxMXJ6QWVLQ2FhUWc2LWlKdi1nTEE0SV9faXVKZDZQWnJoR0EwSzRyTnFYbmpkdFZ2aFdPSnFyNg?oc=5",
+   "pubTime": "21:36",
+   "pubTs": "2026-12-11T21:36:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "纳斯达克指数期货小幅上涨，市场试图从AI融资担忧引发的抛售中复苏",
+   "summary": "纳斯达克指数期货在近期大幅抛售后小幅回升。此前，由于投资者对人工智能领域融资前景及资金压力感到担忧，市场出现了大规模抛售潮。目前交易员正努力寻求反弹，试图从这一波跌势中逐步恢复。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
+   "pubTime": "21:31",
+   "pubTs": "2026-12-11T21:31:17+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "投资者担忧通胀顽固及利率上升，美股大幅下跌",
+   "summary": "受通胀数据持续高企和利率进一步上升的预期影响，美股市场出现大幅下跌。投资者对美联储可能长期维持高利率政策感到不安，这种对宏观经济环境的担忧情绪主导了市场，导致各大股指集体走低。",
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkdySjZGMTc5eG0wdWRodEZKa3h3ek4xMFlldzlvWDFNYm5ILWUxZHdTT1ptSGJTVnFhQ2REeWR5Sl85VnJOYTZiVGFNSkloTHZYZWMtYnZ2S3BZblZrWHJiSHo5eUxLRWdsUDBfZWRRNVFodzJxZDBaYXNReGt5OXN2TTA?oc=5",
+   "pubTime": "20:51",
+   "pubTs": "2026-12-11T20:51:14+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "德州电网运营商：受数据中心热潮推动，未来8年电力需求或翻三倍",
+   "summary": "德州电网运营商 ERCOT 表示，受人工智能和数据中心建设热潮驱动，德克萨斯州的电力需求在未来八年内可能增长三倍。预计到 2027 年数据中心将使能源消耗增加 28%，到 2032 年这一数字将大幅飙升。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
+   "pubTime": "20:47",
+   "pubTs": "2026-12-11T20:47:32+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "国际油价大跌逾5%，受美众议院投票及以色列政坛变动影响",
+   "summary": "国际油价跌至四个月低点，跌幅超过 5%。此前美国众议院投票限制对伊朗战争，且以色列政坛出现变动。这些政治信号提升了中东局势降温的预期，加之库存回升，共同导致原油市场出现剧烈波动。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "pubTime": "20:39",
+   "pubTs": "2026-12-11T20:39:56+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "零售商分散物流渠道，末端配送公司市场份额提升",
+   "summary": "随着零售商为了降低风险和成本而开始选择多元化的承运商，专注于“最后一公里”的末端配送公司正获得更多市场份额。这种物流策略的转变打破了传统快递巨头的垄断，为新兴配送服务商提供了增长机遇。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYW91UWNpRS1MWVpMU3ZjWFFwNzBNc0VLYWN6ZDIxMXFKNlZ1SGNSNlk0WUN0ejNMZWx1M210UFV5czlxOF9aSlFzbmdTUUlVaFVPREh4bk9LSWJyYlh1Y1Y4Mi1FdHAwU2p4VjVFczhQWmdiaUhMMUtsaUdLeHZlN0ZtZk1KSTN6a2c3V1VWbkdRamxmOXpWaGhpdTJSSFht0gGmAUFVX3lxTFBoNjRvZW1sQ2xBcXh1eEQ2SkNGV2xMWG9Yd3VMSkJsRXJJZUhkU0RFUmVlUnBsMkZlc0hydVcwbWl3a2VWcl9SeXdYaFl1bm5zOWhfS0VZTW1RbVJSY3BpTlJPcUljQTR5aVc0UDhqRkdFeS0xRW41Mm5ZZGdUelBoR0ZNYWN0Q1RMTGNQRTFoVG1yaUR6VTUxUVVyeERhbWRDbm83U3c?oc=5",
+   "pubTime": "20:00",
+   "pubTs": "2026-12-11T20:00:01+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "基辅汽车爆炸致四死 乌军准将据报遇难",
+   "summary": "乌克兰首都基辅市中心发生汽车爆炸事件，造成包括北方作战司令部副司令西尔琴科准将在内的四人死亡。乌克兰当局将此次事件定性为恐怖袭击，并指责俄罗斯企图借此破坏乌克兰的国家稳定。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261211-10142470",
+   "pubTime": "22:09",
+   "pubTs": "2026-12-11T22:09:40+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "变革和克制：艾森科特上台意味着什么？",
+   "summary": "以色列国防军前总参谋长艾森科特取代内坦亚胡出任总理。相比前任的强势，艾森科特行事风格较为克制，更倾向于配合美国总统特朗普的步调，这有望减少美以公开摩擦并为外交安排铺平道路。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261211-10140407",
+   "pubTime": "22:07",
+   "pubTs": "2026-12-11T22:07:39+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "特朗普私人俱乐部举行G20峰会 学者料形式大于实质",
+   "summary": "美国总统特朗普将在迈阿密私人高尔夫俱乐部主持G20峰会。尽管特朗普力图展现影响力，但受限于国内政治实力削弱，分析认为峰会形式大于实质。中美元首将再次会晤，而普京将缺席由外长代表参加。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261211-10142437",
+   "pubTime": "21:57",
+   "pubTs": "2026-12-11T21:57:20+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "黄仁勋承诺调整供货模式以防晶片流入中国 但被批为时已晚",
+   "summary": "英伟达首席执行官黄仁勋承诺将调整先进AI系统的供货模式，通过保留设备所有权及加强实地检查，防止受管制芯片转运至中国。尽管其强调严格遵守出口管制，但仍面临美国两党议员的严厉批评。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261211-10140953",
+   "pubTime": "21:49",
+   "pubTs": "2026-12-11T21:49:03+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "欧盟同意大幅提高烟草税 电子烟及尼古丁袋首次纳税",
+   "summary": "欧盟成员国达成协议，将从2028年起逐步提高烟草产品最低税率，并首次将电子烟及尼古丁袋纳入征税范围。到2032年，每包香烟的最低征税额将升至四欧元，旨在遏制年轻人吸烟趋势。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261211-10142385",
+   "pubTime": "21:37",
+   "pubTs": "2026-12-11T21:37:18+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "美国黑客称入侵六国移民系统 多国政商名人资料外泄",
+   "summary": "美国网络安全研究员兹维尔声称成功入侵六国移民系统，并公开了包括英国哈里王子、法国总统马克龙及OpenAI首席执行官奥尔特曼在内的多位名人的护照与签证资料。英国政府已对此展开紧急调查。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261211-10142315",
+   "pubTime": "21:11",
+   "pubTs": "2026-12-11T21:11:12+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "也门战略重镇塔伊兹战事升级 逾百人死亡",
+   "summary": "也门胡塞武装加紧围攻战略重镇塔伊兹，与政府军爆发激烈冲突，造成双方逾百人死亡。尽管政府军在沙特联军空袭支援下击退了部分进攻，但胡塞武装仍持续收紧包围圈并切断关键通道。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261211-10142221",
+   "pubTime": "20:49",
+   "pubTs": "2026-12-11T20:49:08+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "美联储加息是否过头？AI债券与高收益债券市场敲响警钟",
+   "summary": "美联储加息后金融市场剧烈波动，道指创下月内最大单日跌幅。投资者担忧货币政策过度紧缩将影响AI基础设施融资，科技巨头债券信用利差走阔，高收益债券市场也释放出明显的警惕信号。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2560223",
+   "pubTime": "22:23",
+   "pubTs": "2026-12-11T22:23:05+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "油价回落提供支撑 美股科技股抛压有所缓和 纳指期货转涨 | 今夜看点",
+   "summary": "周五美股盘前三大期指企稳，科技股抛压有所缓和。此前美联储加息及通胀数据引发市场暴跌，特朗普对此公开表达不满。尽管AI建设受阻消息一度打压期货，但目前纳指期货已由跌转涨。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2560202",
+   "pubTime": "21:35",
+   "pubTs": "2026-12-11T21:35:12+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "盖茨警告AI网络攻击将进入高发期 未来一年或每周都有安全事件",
+   "summary": "微软联合创始人比尔·盖茨警告称，随着黑客利用AI模型提升攻击能力，未来一年网络攻击将进入高发期，甚至可能每周发生安全事件。他提醒政府与企业关注数据丢失及业务停摆风险，加强安全防范。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2560208",
+   "pubTime": "21:27",
+   "pubTs": "2026-12-11T21:27:34+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "全国发展和改革工作会议：深入实施扩大内需战略，整体优化扩大内需政策",
+   "summary": "全国发展和改革工作会议在北京召开，总结了2026年工作并部署2027年重点任务。会议强调要深入实施扩大内需战略，增强新质生产力引领作用，在保持经济稳健前行的同时，持续深化改革开放并筑牢安全屏障。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2560200",
+   "pubTime": "21:23",
+   "pubTs": "2026-12-11T21:23:29+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "科技部：加强量子科技、生物科技、脑机接口等前沿技术研发，部署实施新一批国家科技重大专项和重点专项",
+   "summary": "科技部召开党组会传达中央经济工作会议精神，研究部署2027年科技工作。会议明确将加强量子科技、生物科技及脑机接口等前沿技术研发，并部署实施新一批国家科技重大专项，推动高水平科技自立自强。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2560201",
+   "pubTime": "21:23",
+   "pubTs": "2026-12-11T21:23:19+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "获超40亿海外税收补贴 长城汽车或“增厚”2026全年利润｜速读公告",
+   "summary": "长城汽车公告称收到约41.74亿元海外税收政策补贴，该金额占公司最近一期经审计净利润的42.31%。这笔补贴拟计入2026年当期损益，规模约为该公司2026年前三季度归母净利润的1.1倍。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2560198",
+   "pubTime": "21:11",
+   "pubTs": "2026-12-11T21:11:52+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "可灵AI完成股改，视频大模型第一股进入冲刺期",
+   "summary": "视频大模型企业可灵AI运营主体已由有限责任公司变更为股份有限公司，并更名为北京可灵智能科技股份有限公司。此次股改被视为企业对接资本市场的常规动作，标志着其上市进程进入冲刺阶段。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2560195",
+   "pubTime": "21:08",
+   "pubTs": "2026-12-11T21:08:54+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
