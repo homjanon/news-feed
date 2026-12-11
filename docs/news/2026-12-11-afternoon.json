@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-11",
+ "fetched_at": "2026-12-11 15:20",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "美股期货在周四大跌后继续走低",
+   "summary": "周四美股遭遇大范围抛售，道指暴跌近1600点，主要股指受重挫。市场对美联储加息的现实预期与人工智能领域的担忧发生碰撞，导致美股期货在周五开盘前继续走低。分析师认为利率压力和科技股估值回调是引发此次崩盘的主因。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
+   "pubTime": "15:00",
+   "pubTs": "2026-12-11T15:00:48+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "Anthropic警告人工智能“灾难性”风险自上次评估以来有所增加",
+   "summary": "人工智能初创公司Anthropic发布最新评估报告，警告AI带来的灾难性风险正在加剧。首席执行官Dario Amodei对黄仁勋和扎克伯格等科技领袖的安全立场提出质疑，强调随着技术进步，必须加强安全对齐以防范潜在威胁。",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
+   "pubTime": "14:33",
+   "pubTs": "2026-12-11T14:33:35+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "AI板块抛售引发亚洲股市大跌，避险情绪推升债市",
+   "summary": "受华尔街科技股抛售及美联储加息担忧影响，亚洲股市周五全线重挫，韩国综合指数暴跌近5%。投资者因担忧AI融资前景而转向避险资产，推动债券和美元走强。市场普遍对科技股估值过高及宏观经济压力感到不安。",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
+   "pubTime": "13:58",
+   "pubTs": "2026-12-11T13:58:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "德州电网根据州长审计指令推迟18个AI数据中心项目",
+   "summary": "德州电网运营商ERCOT在州长阿博特授权的审计中，宣布推迟18个AI数据中心项目。由于数据中心热潮可能导致德州未来八年电力需求翻三倍，电网面临巨大压力。此次审计旨在评估高耗能项目对全州能源消耗和电网稳定性的长期影响。",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVlxZXJLMF9SaEVOblI4UnpZd3E5T1ZjMzFSSWVNeENBZXN6bjh3SEwtcVQydUNTSnZNdzN5WVZnX0J3eEhxU2hKZ3VBWVFwUlBKVDQtNXNtbjE1YVV3c1JMUktlajFnUGFxdHZFOEl1Ui10UmNfYUhyVWVQZ3Q2bHVLY2RrbmdXTlpGRElkQXFuNmlXX0FMcUR0Nl85c3dUOU5CVWVLcU5GOWMtbmZZSA?oc=5",
+   "pubTime": "10:17",
+   "pubTs": "2026-12-11T10:17:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "Megaspeed称被起诉中国高管的活动与公司无关",
+   "summary": "针对有关中国商人非法获取AI芯片的报道，与英伟达有关联的Megaspeed公司发表声明，称被起诉高管的个人活动与公司业务无关。然而，相关记录显示双方存在业务往来。此事件引发了关于欧洲在美中科技竞争中地位及芯片出口管制的广泛讨论。",
+   "source": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVjFLelZQdnVqOHlqLUd2NlhiZEVhV0djN0thYVBIMGtuWWJSSXhIelVPVVN2SlJybWJVTkZ1aHhTbHlQRzlDMjVsZkZIWFh6SXBvZnBzUDBoekpnRTFKOEhJb1J6ekRLN0hvMV9OYUxKVUJOYnJmdTFfZ004SlFkb2pjSV9Ob1Y5?oc=5",
+   "pubTime": "10:07",
+   "pubTs": "2026-12-11T10:07:10+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国农业部对两家大型肉类包装巨头启动合规审查",
+   "summary": "美国农业部宣布对JBS和National Beef这两家巴西控股的肉类包装巨头启动全面合规审查。此次行动旨在加强行业监管，同时农业部还将针对实验室培育肉类产品采取进一步的监督措施，以确保市场公平竞争、供应链透明及食品安全。",
+   "source": "NewsNation",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVnQ2azBvVzNiaDF3S0JTeDRPNGxPaGpMS1c5Y1NQeDNUY3g3aGVJNm9rNEpmeWNMQ3V4Qmk2MzYyeHRPaUdNYkhjVGZsc1YwMFlkZ2JOS2JfVGo4VkltZzd3amp0RVlTclE2M3dUTXlWT3A3akpWeHFaemI4Tm85S1VqSXFEX2xDYUZfWHhqX1JTbTduQzdRNjBRZ9IBoAFBVV95cUxPSEhjSzJyVnZOU3huaHVQWEJKczhMMERjTGxRLVJsaFg4WXNja0ZydjZpNHZMb3l6eUtIdVJNWWlVekFraWNYMGg0TnhLNWR1UjR2cFNmR2pzNUc5T1k3TzJUa192T2ppbjNXempjeS1pOEgwT3Zha2RmNThwOU1nbWhjaGF0MjljLUZ1dTh4MV9YeDRxZTlUUDRrdzZRaXFi?oc=5",
+   "pubTime": "09:37",
+   "pubTs": "2026-12-11T09:37:59+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国2027财年前两个月财政赤字达5870亿美元",
+   "summary": "美国财政部数据显示，2027财年前两个月联邦预算赤字飙升至5870亿美元，较去年同期增长28%。赤字扩大的主要原因是债务利息支出等融资负担加重。仅11月份的预算缺口就达到1830亿美元，反映出美国政府面临的严峻财政压力。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
+   "pubTime": "09:10",
+   "pubTs": "2026-12-11T09:10:53+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "韩情报首长提名人反驳“亲华倾向”质疑",
+   "summary": "韩国国情院院长提名人康锦实回应“亲华”质疑，称曾任中国地方政府顾问系无薪荣誉职，旨在招商引资。她强调自己与美国也有广泛交流，相关任职正值韩企进军中国高峰期，并非政治倾向问题。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261211-10140090",
+   "pubTime": "15:11",
+   "pubTs": "2026-12-11T15:11:03+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "尽管受天气干扰 中国今年粮食产量仍创新高",
+   "summary": "中国国家统计局数据显示，今年全国粮食总产量达7.22亿公吨，创历史新高。尽管局部地区遭遇极端天气，但得益于优良品种、合理密植及先进机械等增产措施，单位面积产量亦创纪录，粮食安全保障能力进一步提升。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261211-10139983",
+   "pubTime": "14:57",
+   "pubTs": "2026-12-11T14:57:21+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "吉利有望跻身首批进军加拿大中国车企 拟明年开售电动SUV",
+   "summary": "吉利汽车计划明年在加拿大销售E5电动SUV，有望成为首批进入该市场的中国车企。受益于加中电动车关税协议，吉利、奇瑞等品牌正积极布局，通过推出针对性车型，旨在开拓利润丰厚的北美市场。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261211-10139532",
+   "pubTime": "13:37",
+   "pubTs": "2026-12-11T13:37:11+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "浙江宁波一厂房起火 三死33伤",
+   "summary": "浙江宁波北仑区两家企业厂房发生火灾，造成3人死亡、33人受伤。起火现场存有大量易燃材料导致蔓延迅速，处置难度大。目前火情已扑灭，涉事人员被控制，当地正开展安全生产专项排查整治。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261211-10139415",
+   "pubTime": "13:13",
+   "pubTs": "2026-12-11T13:13:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "法外长提议对欧中贸易关系进行实质性再平衡",
+   "summary": "法国外长巴罗访华期间提议对欧中贸易关系进行实质性再平衡，以应对巨大的贸易逆差。他同时敦促中方协助防止俄乌战争升级，并就人工智能治理、维护多边主义及全球和平贡献等议题与中方交换了意见。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261211-10138893",
+   "pubTime": "13:07",
+   "pubTs": "2026-12-11T13:07:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "美国称中国先进武器发展对美及地区稳定构成新挑战",
+   "summary": "美国太平洋司令部表示，中国在珠海航展展示的先进武器系统体现了其军事现代化的快速推进，对美国家安全构成挑战。美方称无意寻求对抗，将通过保持战备和实施拒止威慑，以维持有利的战略力量平衡。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261211-10139335",
+   "pubTime": "12:56",
+   "pubTs": "2026-12-11T12:56:22+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒",
+   "summary": "华裔厨师梁杰财在纽约不幸遇害，其远在广东恩平的七旬老母尚不知情。为防老人过度悲伤，当地村干部与村民正小心隐瞒死讯，并已安排亲戚照料老人生活，做好安抚与陪护工作，体现了邻里间的温情。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261211-10138667",
+   "pubTime": "12:37",
+   "pubTs": "2026-12-11T12:37:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "美国大幅提高工签申请最低工资标准 美国科技巨头面临更高成本",
+   "summary": "美国政府公布签证工资规则改革方案，大幅提高H-1B等工作签证的最低工资标准。此举通过提高薪资门槛调整抽签权重，预计将显著增加科技巨头雇佣外籍员工及留学生的成本，对人才引进政策产生深远影响。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2559665",
+   "pubTime": "15:19",
+   "pubTs": "2026-12-11T15:19:55+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "十债收益率逼近1.5%关口，中央经济工作会议或指明债市三大走向",
+   "summary": "中央经济工作会议定调2027年继续实施适度宽松货币政策，受此利好影响，10年期国债收益率续创历史新低。业内分析认为，总量宽松基调与降准降息预期将为债市跨年行情指明方向，利率中枢下行基础牢固。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2559632",
+   "pubTime": "15:13",
+   "pubTs": "2026-12-11T15:13:43+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "首单信托“互销”落地，销售渠道规范后，同业代销实现优势互补",
+   "summary": "华澳信托与华宝信托达成合作，落地首单信托同业代销项目。在监管新规规范销售渠道、划定“白名单”的背景下，此举标志着持牌机构间通过合规代销实现资源互补与优势共享，有助于规避非持牌机构销售风险。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2559522",
+   "pubTime": "15:03",
+   "pubTs": "2026-12-11T15:03:50+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "“闲鱼150元开会员卡”上热搜，山姆回应",
+   "summary": "闲鱼平台出现拆分山姆会员副卡权益的“撮合生意”，通过主副卡解绑与体验卡转卖，使开卡成本降至约105元。卖家借此赚取差价并整合分散需求，引发社会热议。山姆客服对此现象已作出相关回应。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2559635",
+   "pubTime": "15:03",
+   "pubTs": "2026-12-11T15:03:46+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "习近平将赴美国出席二十国集团领导人峰会",
+   "summary": "应美国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团（G20）领导人第二十一次峰会。此次出访旨在参与全球经济治理，通过多边外交平台推动国际合作与和平发展。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2559643",
+   "pubTime": "15:02",
+   "pubTs": "2026-12-11T15:02:48+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "基金公司的快闪福利，你偶遇了哪家的？930后有哪些营销新打法？",
+   "summary": "12月以来，多家基金公司在上海核心商圈密集举办线下快闪活动。这一营销模式的转变，主要受9月30日实施的《金融产品网络营销管理办法》影响，旨在通过线下互动探索合规营销新路径，增强品牌亲和力。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2559623",
+   "pubTime": "14:47",
+   "pubTs": "2026-12-11T14:47:12+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "私募圈人才的马太效应：头部量化明显扩员，多家老牌私募人员减少",
+   "summary": "私募行业人才分布呈现马太效应，今年以来量化私募成为增员主力，贡献了全行业近45%的人员增量。其中百亿量化机构扩员最为显著，而部分老牌私募则面临人员流失，行业内部人才竞争与分化日益加剧。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2559612",
+   "pubTime": "14:36",
+   "pubTs": "2026-12-11T14:36:17+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
