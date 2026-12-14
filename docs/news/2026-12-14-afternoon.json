@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-14",
+ "fetched_at": "2026-12-14 15:20",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "越南批准在河内建设价值9.2亿美元的特朗普大厦",
+   "summary": "越南政府文件显示，当局已批准在河内建设一座耗资9.2亿美元的特朗普大厦。与此同时，越南宣布了波音公司的采购交易，旨在美越签署贸易协定前夕加强经贸联系，并试图通过此类合作规避美国可能征收的35%关税。",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUFiZEpmVHFxVUx5cW5SY3NlMGdwYzNuaTBWX1lzanJwVzlyYjctdTB4b05hWWhycFZWejdWT083Sk9wcDU5S3pFb0RKcG15SjlJT1hkUVA3eHliaVMtajV0S3RvNk51T290Vnd6ZVZ6SU81WC1adEdIRFJtaVNvcDhFaGpQV3JvZjUxWDRB?oc=5",
+   "pubTime": "14:51",
+   "pubTs": "2026-12-14T14:51:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "政府干预引发亚洲人工智能投资热潮降温",
+   "summary": "随着各国政府加强监管，曾一度火热的亚洲人工智能交易市场疑虑丛生。受通胀报告担忧、美联储政策前景以及科技股抛售潮影响，亚洲股市普遍下跌，日本股市也因加息预期打击AI相关股票而出现大幅下滑。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
+   "pubTime": "13:31",
+   "pubTs": "2026-12-14T13:31:17+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "Meta旗下WhatsApp及Facebook等应用遭遇全球性宕机",
+   "summary": "社交媒体巨头Meta旗下的WhatsApp、Instagram和Facebook在全球范围内遭遇大规模宕机，数千名用户报告无法正常使用服务。此次服务中断波及美国及全球多个地区，目前用户反馈的故障信号显示受影响范围较广。",
+   "source": "Android Authority",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdi1DQ0VLaE4xWjNmTFg2N1RMdGxPd2RfMXlMZkZjaW1IMjlsVjE5ZTB1ejJoanEweVhVUzdOaktwVEU3THFTNWVDbUpISmRVakphdHZfTWlxUlh6clo4RXppcmVWWHl6X0NMTU5oUEIyVHpqSmp1azA5VjhPRklzMkk4eTBEalhH?oc=5",
+   "pubTime": "13:29",
+   "pubTs": "2026-12-14T13:29:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达股价回吐涨幅，投资者警惕潜在市场陷阱",
+   "summary": "英伟达股价近期表现低迷，几乎抹去了自首席执行官黄仁勋回归以来的所有涨幅。分析师警告投资者可能正面临危险的市场陷阱。目前市场对英伟达是否仍具买入价值存在分歧，其股价已逼近回吐全部反弹收益的边缘。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
+   "pubTime": "13:21",
+   "pubTs": "2026-12-14T13:21:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美股期货在经历动荡周后反弹，芯片巨头领涨",
+   "summary": "在经历了一周的剧烈波动后，美股期货出现回升。尽管利率压力和人工智能领域的焦虑此前扰乱了市场，但标普500和纳斯达克指数在英伟达和博通等芯片巨头的带动下开始反弹，投资者正密切关注即将到来的行业动态。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjM2tpaTFfbndoRkc0Yzk5dXp2elo2NmtDSUdPaVJLZTliOHphc25XLVRkMl9qMzduYkMtMXhkQmxORE9yd0xqRk1sLVFaN2Ryel9JN3hUNi05b2xEWFhxWXUyTS1lRzBkeGVGSnBYdHd3bHE1Ynpj0gF8QVVfeXFMUFJBdHR4aVVhZ1REZEN0WjRQUVUyMExIanU5ZUNvRFBTZVpzN1JveG5FX0xrRXJHel83OHZsNEhWY21ZSk5qcjZLOHFvWFZ1NHd0Q1poaXJOY0NCckVvZklDQnh1ZGh5OGwwczlYbks3WnA0b3ZoT3NpMDdsZg?oc=5",
+   "pubTime": "13:13",
+   "pubTs": "2026-12-14T13:13:12+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英国石油公司同意以36亿美元出售英国北海业务",
+   "summary": "英国石油公司（BP）已达成协议，将其经营了60年的英国北海业务出售给Serica Energy，交易总额最高达36亿美元。此举标志着BP正式退出该地区，也是其资产剥离计划的一部分。受此消息影响，英国股市在经历波动后表现平稳。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHIwWG9OMldBLVU3bEgzTVkxZWtLTEJiTlBQUDRzTFB5RTN0eVFmT25DYWNvVjhEUDJ6MGdGVWtxSU5nbEdqR0dxS0JNSmlEWWZUanJsZWdHTEJqdnI4X25XRENiRWhrOUVQWTlJT1EzR1ZFVmFpUXJpN1o2X3FFN29JNkk1R3ltTmtWQTJkWmZFOUhnLVVxY0VWMjJOWW0tTWd0dVhQVXZxSEM5WWE4Sw?oc=5",
+   "pubTime": "13:10",
+   "pubTs": "2026-12-14T13:10:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "亚洲股市在AI忧虑中窄幅震荡，科技股尝试反弹",
+   "summary": "尽管人工智能领域的担忧依然存在，但亚洲股市在美股止跌后趋于稳定。随着芯片股反弹，亚洲主要股指多见上涨。投资者目前正密切关注各国央行的利率决议以及英伟达等科技巨头的业绩表现，市场整体处于窄幅波动状态。",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
+   "pubTime": "13:03",
+   "pubTs": "2026-12-14T13:03:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "甘肃会宁地震应急响应升至二级 中国官方拨1亿人民币灾后重建",
+   "summary": "甘肃会宁12月14日发生5.8级地震，造成甘肃与宁夏共61人遇难、121人受伤。中国官方已将应急响应提升至二级，并紧急下达1亿元中央预算内投资支持灾后重建，全力开展抢险救援工作。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261214-10151816",
+   "pubTime": "15:12",
+   "pubTs": "2026-12-14T15:12:31+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "《GTA 6》被中国多个平台禁播",
+   "summary": "备受关注的游戏《GTA 6》据报已遭中国多个主流社交及直播平台禁播。由于该游戏尚未取得中国进口网络游戏版号，且无官方发行渠道，相关平台已根据监管要求执行禁播措施，目前已无法搜到相关直播。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261214-10151609",
+   "pubTime": "14:50",
+   "pubTs": "2026-12-14T14:50:40+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "上海工作团和分论坛团赴台 出席双城论坛",
+   "summary": "上海工作团及分论坛团约60人于12月14日抵达台北，准备参加即将举行的双城论坛。台北市副市长林奕华表示，已向台中央说明上海台办作为承办单位的角色，强调没必要禁止相关人员赴台，以确保论坛实务运作顺畅。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261214-10151575",
+   "pubTime": "14:47",
+   "pubTs": "2026-12-14T14:47:52+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国厨师地铁遇害 纽约市长吁正视反亚裔暴力",
+   "summary": "中国公民梁杰财在纽约地铁遭殴打不幸身亡，纽约市长马姆达尼对此表示，尽管目前尚无证据表明袭击涉及仇恨动机，但该事件凸显了亚裔社群长期面临的暴力与骚扰问题，呼吁全美正视并讨论针对亚裔的种族歧视。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261214-10151032",
+   "pubTime": "14:33",
+   "pubTs": "2026-12-14T14:33:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "甘肃地震致多人死伤 陆委会代表台政府表慰问",
+   "summary": "针对甘肃会宁发生的5.8级地震，台湾陆委会代表政府向大陆表达诚挚慰问，祈愿逝者安息并盼搜救顺利。陆委会已请海基会掌握当地台人安危，目前已知有五名台湾人在灾区登录，将持续关注其安全状况。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261214-10151253",
+   "pubTime": "13:47",
+   "pubTs": "2026-12-14T13:47:59+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "今年韩中民航客运量近2000万人次创新高",
+   "summary": "韩国官方数据显示，今年前11个月韩中民航旅客运输量达1903万人次，同比增长23.3%，创历史同期新高。全年客运量有望突破2016年的纪录，这主要得益于中国对韩国公民实施单方面免签等利好政策。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261214-10150836",
+   "pubTime": "13:33",
+   "pubTs": "2026-12-14T13:33:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "江西省委：省级领导干部要严格管好配偶子女和身边工作人员",
+   "summary": "在原江西省委常委卢小青因涉嫌严重违纪违法被查后，江西省委常委会召开会议表态坚决拥护中央决定。会议强调，省级领导干部要带头严以律己，严格管好配偶、子女和身边工作人员，自觉净化社交圈与生活圈。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261214-10150545",
+   "pubTime": "13:15",
+   "pubTs": "2026-12-14T13:15:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "合肥：倡议全市各级党政机关及企事业单位，可视情允许职工迟到早走，不计入考勤",
+   "summary": "为应对持续低温雨雪冰冻天气，合肥市发布倡议书，建议全市各级党政机关及企事业单位视情允许职工迟到早走且不计入考勤。同时号召机关单位带头开展扫雪除冰行动，保障城市运行安全与市民出行便利。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2561243",
+   "pubTime": "14:46",
+   "pubTs": "2026-12-14T14:46:45+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "荣盛发展：法院受理预重整，指定清算组担任临时管理人",
+   "summary": "荣盛发展公告称，河北廊坊中院已决定对公司进行预重整，并指定清算组担任临时管理人。此次预重整由债权人申请，旨在化解债务危机。公司同时警示，后续能否进入正式重整存不确定性，且存在面值退市风险。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2561248",
+   "pubTime": "14:46",
+   "pubTs": "2026-12-14T14:46:29+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "私募现身251只ETF前十大持有人名单，港股主题为何更受欢迎？",
+   "summary": "今年以来，共有183家私募机构出现在251只ETF的前十大持有人名单中，合计申购金额超32亿元。其中港股主题ETF最受青睐，业内认为港股目前估值安全边际充足，未来存在显著的均值回归投资机会。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2561225",
+   "pubTime": "14:26",
+   "pubTs": "2026-12-14T14:26:20+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "AI手机碰上“生态墙” 豆包手机助手下线系统级智能体服务",
+   "summary": "搭载于努比亚相关机型的豆包手机助手宣布，将于12月14日下线系统级智能体服务，距离其正式上市仅约90天。此举引发已购机消费者强烈不满，纷纷就核心AI功能下线及补偿方案在社区表达抗议。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2561216",
+   "pubTime": "14:21",
+   "pubTs": "2026-12-14T14:21:27+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "政策暖风叠加OpenAI在华设供应链公司 小米和比亚迪电子涨超3%",
+   "summary": "受中央经济工作会议推进“人工智能+”行动及OpenAI在华设公司等利好提振，港股科技硬件板块走强。小米集团与比亚迪电子涨幅均超3%，市场对AI端侧落地及消费电子产业链的景气度预期显著提升。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2561168",
+   "pubTime": "13:41",
+   "pubTs": "2026-12-14T13:41:15+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "10年国债收益率逼近1.5%，中小行单周抛售超千亿，关键点位下机构多空博弈升级",
+   "summary": "10年期国债收益率近期逼近1.5%关口，债市多头情绪浓厚。但在利率进入历史低位之际，机构多空博弈升级，中小银行单周抛售规模超千亿元，超长端国债已出现小幅回调，市场对后续走势分歧加剧。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2561161",
+   "pubTime": "13:38",
+   "pubTs": "2026-12-14T13:38:01+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "单日40余条、10亿元“大包”频现！银行年末密集“上架”不良资产，试点收官倒计时",
+   "summary": "临近岁末，银行不良资产处置进入加速期，12月以来挂牌项目已超600条，且频现10亿元以上的资产包。除年末出表需求外，不良贷款批转试点将于2026年底到期，政策不确定性也促使金融机构加快处置节奏。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2561151",
+   "pubTime": "13:30",
+   "pubTs": "2026-12-14T13:30:38+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
