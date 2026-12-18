@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-18",
+ "fetched_at": "2026-12-18 15:20",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "纳斯达克100指数期货走低，美光科技财报后股价大跌拖累大盘",
+   "summary": "受美光科技财报后股价大跌影响，纳斯达克100指数期货走低。尽管美光业绩超出预期，但因市场预期过高导致股价承压。与此同时，在日本央行加息后，亚洲股市普遍上涨，日元汇率保持坚挺。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
+   "pubTime": "14:46",
+   "pubTs": "2026-12-18T14:46:20+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国国会议员持有英伟达股票情况披露",
+   "summary": "最新披露显示了美国国会议员持有英伟达股票的详细情况。有议员在11月减持英伟达并转投网络安全股，另有议员在特定时点抛售股票。目前相关部门正对英伟达首席执行官黄仁勋及议员的持股情况展开调查。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
+   "pubTime": "13:43",
+   "pubTs": "2026-12-18T13:43:32+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "日本央行加息至31年来最高水平，并暗示未来将进一步加息",
+   "summary": "日本央行宣布上调利率至31年来的最高水平，此举标志着其货币政策的重大转向。央行同时发出信号，若经济和物价走势符合预期，未来可能还会进一步加息，以应对通胀压力并实现政策正常化。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+   "pubTime": "12:21",
+   "pubTs": "2026-12-18T12:21:33+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "日本正式宣布结束通货紧缩时代",
+   "summary": "日本政府和央行近期释放明确信号，宣布日本长达数十年的通货紧缩时代已经结束。随着物价和工资出现同步增长的迹象，日本正努力转向温和通胀的经济模式，这为其货币政策的持续调整奠定了基础。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vYzczX09jU29feHdoTm5IUEo0SDlocXcxM3ExT3dic2I5MHE0ZGJTaFowb2FkZmlWS01FbTJWaXMxb1B5b2RXOVFwZzJVU3dMMDBCZXBNc04tR1J0YWVjRTNMVDlkV3ZXS25KVWZFTjBvYTVQTkJuZEdfVQ?oc=5",
+   "pubTime": "11:04",
+   "pubTs": "2026-12-18T11:04:31+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "Theranos创始人霍姆斯申请撤销欺诈定罪，指控检方隐瞒证据",
+   "summary": "Theranos创始人伊丽莎白·霍姆斯正寻求撤销其欺诈罪名并申请出狱。她指控检方在审判期间隐瞒了关键证据，导致陪审团未能掌握案件全貌。目前，她正通过法律手段挑战此前的定罪裁决。",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSkJUdjVHckFsNTNLaFdJNGcwLTZrZDlYV2ItU1NpU2dnLVowZkV3TXBvWHhUZlRJMnlUMmVwbHBHaUg0QURpV0tvdFRvV3d6UDRPbHZiaEtyMllXeDJvNTR6elNEUmxoRzJQWDhTc0Q5TGNKQzhDYS1ySmVNYm9NcW9BNHVPNnpWbVpjOHJvdk42SE1QeFE?oc=5",
+   "pubTime": "11:04",
+   "pubTs": "2026-12-18T11:04:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "卢特尼克被指在英伟达丑闻前曾阻挠芯片走私打击行动",
+   "summary": "美国商务部长提名人卢特尼克被指在英伟达芯片走私丑闻爆发前，曾搁置了针对中国的芯片出口限制措施。尽管国务院此前已警告存在大规模芯片流向中国的情况，但相关打击行动仍被推迟，引发外界对监管不力的质疑。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX2FMMkJYa0w1TlRBaHpnQ2daM1lRQVZMSDVSaFVNZGFiZmxScXdUV2szMGpNY1B3eExWUnRJZ0gwQU9qd1NsOGpGR0h6b0p1Ylh1ZU9PYWQzc0NCSjFubXpxM0VjdGVjeG4tdzREb010M25FWEhjV2UyVTZtejl6SWJsSmRQMS1Lc0ZNZ0FyVlJ3UQ?oc=5",
+   "pubTime": "10:34",
+   "pubTs": "2026-12-18T10:34:47+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "AI巨头Anthropic发布数百项生物学猜想，并悬赏1亿美元进行验证",
+   "summary": "人工智能初创公司Anthropic发布了名为“Claude猜想”的公开目录，包含数百项由AI生成的生物科学构想。公司为此设立了1亿美元的资助基金，鼓励科研人员对这些AI生成的科学假设进行实验验证，旨在加速生物学领域的突破。",
+   "source": "Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tU210MFgtelQ2WUZFVEsxOHBmYnRseGRNQWl2NnBYMlo5elA1bXU0Wmx3c3hESHM2dEFTNEJfV2tDcmdpa3kzRWRWRkFqc0RrX3JucmRCcTdCX1RYd09F?oc=5",
+   "pubTime": "09:57",
+   "pubTs": "2026-12-18T09:57:56+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数",
+   "summary": "知情人士透露，华为计划明年将人工智能晶片出货量提高至200万颗以上，旨在争夺英伟达在中国市场的份额。华为轮值董事长徐直军表示，未来五年出货量有望增长10倍。但受限于内存短缺等因素，实际出货量仍存变数。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261218-10173926",
+   "pubTime": "14:43",
+   "pubTs": "2026-12-18T14:43:22+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "《复仇者联盟5》在华口碑下滑 豆瓣评分比《牛来》低",
+   "summary": "漫威大片《复仇者联盟5》在中国上映后口碑持续下滑，豆瓣评分从6.3分跌至5.9分，甚至低于此前备受争议的国产动画《牛来》。尽管该片票房开局亮眼，但评分走低引发热议，相关话题一度登上微博热搜。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261218-10173870",
+   "pubTime": "14:33",
+   "pubTs": "2026-12-18T14:33:30+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "第三批首三架F16V战机抵台",
+   "summary": "台湾向美国采购的66架F16V战机中，第三批首三架于12月18日飞抵台东志航基地。台空军表示，后续三架将按计划飞返，目前空、技勤人员正按计划执行训练，以逐步形成战力，强化整体空防能力。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261218-10173782",
+   "pubTime": "14:16",
+   "pubTs": "2026-12-18T14:16:42+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "台陆委会批北京借习特会操作美国“疑赖论”",
+   "summary": "针对大陆称特朗普在习特会中表示“不支持台湾地区领导人”，台湾陆委会副主委沈有忠批评北京刻意扭曲美方言论，借此操作“疑美论”与“疑赖论”，试图营造美国不信任赖清德政府的假象。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261218-10173680",
+   "pubTime": "13:54",
+   "pubTs": "2026-12-18T13:54:23+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "王沪宁星期天起率团访问越南柬埔寨",
+   "summary": "中共政治局常委、全国政协主席王沪宁将于12月20日至23日率团对越南和柬埔寨进行正式友好访问。访问期间，王沪宁将与越南及柬埔寨高层会面，包括与柬埔寨国王、参议院主席及首相举行会谈。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261218-10173669",
+   "pubTime": "13:49",
+   "pubTs": "2026-12-18T13:49:45+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "傅崐萁反驳郑丽文党内互打说 称尽早推总统候选人是民意",
+   "summary": "国民党立法院党团要求提前确定2028年总统候选人，引发架空党主席郑丽文的质疑。郑丽文批评党内互斗风气，党团总召傅崐萁则反驳称，尽早推出人选是顺应民意以赢得大选，并非针对个人的内部攻击。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261218-10172691",
+   "pubTime": "13:32",
+   "pubTs": "2026-12-18T13:32:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国人在智利遇劫被枪击身亡",
+   "summary": "一名中国商人在智利首都大区遭遇持枪抢劫并不幸身亡。中国驻智利大使馆已启动领事保护机制，要求智方加大侦查力度并缉拿凶手。使馆提醒在智中国公民提高防范意识，尽量避免携带大量现金。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261218-10172894",
+   "pubTime": "13:10",
+   "pubTs": "2026-12-18T13:10:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "AI颠覆生物学？Anthropic发布数百条猜想 阿莫代伊：实验成功率可达80%",
+   "summary": "Anthropic发布了由AI自主挖掘的数百条生物学猜想目录，并设立1亿美元基金邀请全球科学家进行验证。这些猜想由数千个Claude智能体在基因组数据中发现，旨在改变人类对生物学的理解并开发新工具。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2565929",
+   "pubTime": "15:14",
+   "pubTs": "2026-12-18T15:14:02+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股评级汇总：中信建投维持汇丰控股买入评级",
+   "summary": "中信建投发布研报维持汇丰控股“买入”评级，认为其估值低估且战略合作稳固。同时，国海证券维持环联连讯“买入”评级，指出AI数据中心需求激增推动其业绩强劲增长，在手订单充足。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2565951",
+   "pubTime": "15:05",
+   "pubTs": "2026-12-18T15:05:16+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "宗馥莉的“哈兜兜”已投产，娃哈哈有员工月薪仅8块多",
+   "summary": "宗馥莉控制的宏胜饮料集团已投产名为“哈兜兜”的常温酸奶饮品，作为娃哈哈商标问题的后手。该产品瓶型类似“爽歪歪”，目前尚未上市。宏胜计划2027年销售额达300亿元，并披露了多款新品的推进进度。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2565920",
+   "pubTime": "14:43",
+   "pubTs": "2026-12-18T14:43:07+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "美国常驻联合国副代表遭特朗普解雇",
+   "summary": "美国总统特朗普解雇了常驻联合国副代表塔米·布鲁斯，决定即刻生效。布鲁斯曾任国务院发言人，她证实已离职并回顾了任职经历。此前有消息称，她曾提交备忘录指控即将上任的白宫新闻秘书。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2565912",
+   "pubTime": "14:34",
+   "pubTs": "2026-12-18T14:34:03+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "明年7月1日前！“华尔街一哥”划出红线：抢跑后量子密码迁移",
+   "summary": "摩根大通首席执行官杰米·戴蒙表示，为应对AI加速带来的量子计算威胁，该行力争在明年年中前完成量子安全准备。随着传统加密技术面临破解风险，银行业正紧迫升级底层安全系统以保护消费者数据。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2565891",
+   "pubTime": "14:24",
+   "pubTs": "2026-12-18T14:24:05+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "安卓版微信有漏洞能被攻破？微信刚刚回应",
+   "summary": "针对多伦多大学公民实验室披露的安卓版微信“零点击”远程代码执行漏洞，微信安全团队回应称，已于10月初收到报告并快速完成了全量修复。用户无需操作即可放心使用，该漏洞此前曾被指可能获取应用权限。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2565858",
+   "pubTime": "13:45",
+   "pubTs": "2026-12-18T13:45:04+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "31年新高！日本央行加息25基点 明年更多加息已在路上？",
+   "summary": "日本央行宣布加息25个基点，将政策利率上调至1.5%，创1995年以来新高。此举旨在应对持续升温的通胀压力，日本11月核心通胀率已升至2.6%。市场普遍预期，在通胀持续背景下，未来仍有加息空间。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2565813",
+   "pubTime": "12:28",
+   "pubTs": "2026-12-18T12:28:35+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
