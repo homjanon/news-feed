@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-19",
+ "fetched_at": "2026-12-19 15:20",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "特朗普表示有意解雇美联储理事丽莎·库克",
+   "summary": "特朗普表示希望解雇美联储理事丽莎·库克，其顾问哈塞特正就此准备报告。尽管此前听证会曾提及针对库克的调查，但最新消息确认司法部并未对其立案。此举再次引发了外界对白宫可能干预美联储独立性的广泛担忧。",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
+   "pubTime": "14:40",
+   "pubTs": "2026-12-19T14:40:41+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国联邦航空管理局官员私下推动AI接管部分空管职责",
+   "summary": "美国联邦航空管理局（FAA）官员正私下推动利用人工智能接管部分空中交通管制任务。然而，有举报人警告称，这种仓促部署AI工具的行为可能危及公众飞行安全，并强调在AI指挥飞机时仍需人工干预以确保万无一失。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+   "pubTime": "11:21",
+   "pubTs": "2026-12-19T11:21:01+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "雷达故障导致洛杉矶国际机场一度暂停航班起降",
+   "summary": "由于局部雷达系统出现故障，美国联邦航空管理局（FAA）对洛杉矶国际机场发布了短暂的地面停飞指令。此次故障导致大量航班延误，机场一度陷入混乱。目前相关部门正努力恢复正常的空中交通秩序并疏导滞留旅客。",
+   "source": "ABC7 Los Angeles",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3RFN3M1cVBMVnNrV1dBMDJaWUVZdXBRWmxPVnd4NlpFZVhUdVpheGxfbXpYYnExTElDakgwY0NwbW9kSmtNdGltemd6TjRNdHFYMHo1T2hWaG0xWWpMZ2xSd085eExEUE9qOTF4U1R6ME1TbjJ1OVZQZm1SQWVvMXN0QTNFaVMwX1hrZ3VIOS1CV1JrUnIyM2s2Q2JjeXhPX2ZWWTVMR3FjcEpJVVdLZTNZQVAyZ0xSQnhBRtIBwgFBVV95cUxNTnc2TDNJUVd4UUN6YWl1Y1I3ejJqU3Y3aExicDRVN2NqZXNmRXNDSzJTNUJHeUFyYVl4WlJyTkdhRjAxV3B1bmpueEdYekVQSnBRQ1Zta05PekJSdEoyclhnSzA1eXRxQk5tdkl4OEtldkpSMUVUOG9TOFR3RDcxVlFoM1RZSlRSOXlvNEh6NmZKOXRWMHVCeDEyV2JlSV9VWmQ5RGFlNTgzTEcwZDFHZTZxN2JhZWcyX3ltM3MwZm83QQ?oc=5",
+   "pubTime": "11:00",
+   "pubTs": "2026-12-19T11:00:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "网络安全高管面临严峻挑战：攻击加速与AI威胁并存",
+   "summary": "随着网络攻击频率加速和AI攻击工具的普及，网络安全领导者正承受巨大压力。专家指出，AI正在加剧技术债务问题并引发全球范围内的安全危机，业界亟需建立新的安全标准和协作机制来共同应对日益复杂的网络威胁。",
+   "source": "TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vdElIbGQySzBrbDlvT1JuVjhRWVhXc0NwbGNQcnVYMFlhNzBYVlRlUnliR0xpNHZTYUhxYU1objlKZ1BYLVpiRTNZRy03MjJDaV9PUTdVQUY5LVpSQ0Z0Z3BfMWFGLU5zM19WUnNrZHBMZ2VheVpqN2hOeVY?oc=5",
+   "pubTime": "10:45",
+   "pubTs": "2026-12-19T10:45:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "纽约布鲁克林因水管破裂出现巨大天坑",
+   "summary": "纽约布鲁克林日落公园附近因主供水管破裂出现巨大天坑，导致当地居民被紧急疏散，部分地铁线路运行受阻。此次事故还造成了区域性停水，相关部门正在现场进行紧急抢修，并对周边建筑的安全性和基础设施老化问题进行评估。",
+   "source": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSGRCRHVSU19Kbk5jX1FVNXUxTlZ5ZEhZWWowT1AyYjE2VVEzTUVNSmtLRnh6YnpoT2VWMlZjazVGRWNYX0FHVmthVmRCSEJnenpIdmRBTkNsb21aUmdfQWp6REN3UGw3TTJXZndjcmNvanVEX09CQS14RC1sS2MxcGM4ZkNNWjVxVWsxbUx1Qk9wdENWTlE2Vms4bEYwSlFMU1E?oc=5",
+   "pubTime": "10:13",
+   "pubTs": "2026-12-19T10:13:47+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "网络攻击频发引发企业高管恐慌，CEO纷纷加大安全投入",
+   "summary": "面对近期激增的网络攻击，全球企业首席执行官们感到极度不安，许多CEO已向IT团队提供“空白支票”以加强防御。网络安全公司观察到，企业正将原本五年的预算缩短至五个月内投入，以应对迫在眉睫的数字化安全威胁。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc05ZSUpicDl1Nm1EZlItSkMweWNTZXNFd1NNandkY2htYU1zRXBHS01kRGw0TFVlRy12aGlDVDdMSTNXYllHQ19vR3ZGSlZaSHhPZW9tVGtPMGtjaXFDTnJkWG1KRzZDMF84UUx4U2FGNmRDT1BzWWVWY0ZaM0xadzAtT0xveXpEZEJLZ2FzVkducTFkV2hORkFnSVN1QTZrSktDQmsyT2ZUZ2draXc?oc=5",
+   "pubTime": "10:00",
+   "pubTs": "2026-12-19T10:00:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国商务部将数十家外国公司列入贸易黑名单",
+   "summary": "美国商务部宣布将数十家外国实体列入贸易黑名单，其中包括Megaspeed印尼分公司等。此举是在参议院就卢特尼克提名举行听证会后做出的，反映了特朗普政府在贸易监管和国家安全审查方面的持续收紧态势。",
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEhQdGxsSFktLUNHU1NpalNLR2NHZWg5Uktka0Itd0lRVWJqWGRJbTJ3bnhEaEhrVkRMTU1YTFAxQVRPU0FjSzk4Q0ZHUldQNmYtc0Utc1p3SzVrWHZKcG1xRV96d3R5YWdzN1dqQW1SblRsN0NHaGFNNVlxUGVpRno4aW4wZV91VjlCWEE5ODhxaVZYUDhyRGQwMFJhU1dFNjkyeTk2a9IBrAFBVV95cUxNUFBVWG5YUTNNdWFTTXFjVVl6UTVmd0dRbUVQZnAwTHYycHdoNk1NcGxMVzNURUJZTkhnXy1UeEYtSjFRUjV0cWdYS1dNV05KMmZhWURsRnRCeVNkdExNNmo0S2xWc0tWdUNJM3A2RTdfSUdjdTBwVW9WeDlqeUdLSTU5RzV5TExoRTJ3ZjhxQ0ttSzRKejhJbXNtMjBlVDV5UTlLRWQ1WGgtVTVO?oc=5",
+   "pubTime": "09:07",
+   "pubTs": "2026-12-19T09:07:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "中国发布中外联合军事训练条例 加强与外军联演全流程管理",
+   "summary": "中央军委主席习近平签署命令发布《中外联合军事训练条例》，自2027年1月1日起施行。该条例共九章82条，重点规范中外联训的筹划准备与组织实施，旨在加强全流程管理，深化国际军事合作并提高实战化水平。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261219-10178314",
+   "pubTime": "15:15",
+   "pubTs": "2026-12-19T15:15:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "港澳特首明起赴北京述职",
+   "summary": "香港特首李家超与澳门特首岑浩辉将于12月20日起赴京述职。李家超将向国家领导人汇报香港各方面最新情况，这预计是他本届任期内最后一次述职。去年述职时，中央对其维护国家安全及推动经济增长的工作给予了高度肯定。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261219-10178369",
+   "pubTime": "14:41",
+   "pubTs": "2026-12-19T14:41:19+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中汽协吁行业企业坚持长期主义 也请消费者信任企业",
+   "summary": "针对尊界品牌刹车踏板支架断裂事件，中国汽车工业协会呼吁行业坚持安全为本的长期主义。中汽协表示，汽车安全有严谨的保障程序，若发现设计缺陷企业会及时启动召回，请消费者对企业保持信任，共同关注汽车安全性能。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261219-10178296",
+   "pubTime": "14:31",
+   "pubTs": "2026-12-19T14:31:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "不落实“党委领导下的校长负责制” 南华大学原校长张灼华被开除公职",
+   "summary": "湖南省政协原副主席、南华大学原校长张灼华因严重职务违法被开除公职。通报指其政治意识淡漠，不落实“党委领导下的校长负责制”，违规引进任用人才，并涉及收受礼金、违规占用公车及搞权色、钱色交易等多项违纪违法行为。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261219-10177592",
+   "pubTime": "13:30",
+   "pubTs": "2026-12-19T13:30:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "日本关西经济界代表团明起访华",
+   "summary": "日本关西经济界约80人代表团将于12月20日至22日访问北京。代表团由关经联会长松本正义等领衔，旨在日中关系遇冷的背景下，通过民间经济交流寻找对话突破口，强调双方在产业链中具有无法切割的紧密关系。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261219-10177812",
+   "pubTime": "13:02",
+   "pubTs": "2026-12-19T13:02:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国国务院食安办等四部门约谈哈尔滨政府主要负责人",
+   "summary": "针对哈尔滨濒死病猪非法屠宰销售事件，国务院食安办等四部门约谈哈尔滨市政府负责人。要求其落实属地责任，深挖彻查违法行为并严厉追责，同时全面排查整治食品安全隐患，堵塞监管漏洞以切实保障肉品质量安全。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261219-10177626",
+   "pubTime": "12:35",
+   "pubTs": "2026-12-19T12:35:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国林草局官网不见局长刘国洪资料",
+   "summary": "中国国家林业和草原局官网“领导专区”已撤下局长刘国洪的个人资料，相关百科信息显示其已不再担任该职。刘国洪此前曾任自然资源部副部长，于2025年初出任林草局局长，目前官方尚未正式公布其最新去向。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261219-10178002",
+   "pubTime": "12:03",
+   "pubTs": "2026-12-19T12:03:34+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "香港强积金年内收益率几近归零 12月上半月骤亏约500亿港元",
+   "summary": "受全球市场波动影响，香港强积金12月上半月投资亏损约503亿港元，人均亏损逾万港元。若跌势持续，2026年全年回报或由盈转亏。此前积累的收益因四季度股市动荡被侵蚀，总资产规模已从8月底高位明显回落。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566795",
+   "pubTime": "14:05",
+   "pubTs": "2026-12-19T14:05:28+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "东北证券李冠英：四个观察指标 识别交易拥挤度",
+   "summary": "东北证券李冠英在财联社投资年会上表示，AI算力基建因交易拥挤已出现阶段性调整。他提出通过沪深300非金融行业权重等四个指标识别交易拥挤度，提醒投资者关注产业周期与资金结构，在共识交易中寻找新的平衡。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566763",
+   "pubTime": "11:57",
+   "pubTs": "2026-12-19T11:57:54+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "债市冰火分化！利率债遭疯抢，信用债被抛售，资金剧烈转向",
+   "summary": "年末债市出现剧烈分化，利率债收益率屡创新低，而信用债尤其是低评级品种则持续走弱。受个别国企舆情及理财赎回链条影响，加之化债资源退坡和城投“退平台”预期，信用债的定价逻辑正面临重塑，导致资金流向发生转变。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566294",
+   "pubTime": "11:52",
+   "pubTs": "2026-12-19T11:52:54+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "比特币价格持续回撤 投资者账面浮亏已超4000亿美元",
+   "summary": "随着比特币价格近期持续回撤，投资者账面浮亏已超过4000亿美元，约为2022年熊市高峰时的两倍。尽管价格一度回升至4.7万美元上方，但自2025年高点以来，加密货币市场整体市值已蒸发约2.6万亿美元。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566749",
+   "pubTime": "10:57",
+   "pubTs": "2026-12-19T10:57:13+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "券商一周13张罚单！佣金输送牵出“窝案”，一员工借多个账户炒股亏损8万多",
+   "summary": "监管部门本周密集披露13张罚单，涉及浙商证券、国海证券等4家券商及13名从业人员。违规行为涵盖佣金输送、内控失效及员工违规炒股等，其中有员工借用多个账户炒股亏损8万余元，显示了监管对合规执业的严查态势。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566745",
+   "pubTime": "10:32",
+   "pubTs": "2026-12-19T10:32:48+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "前11月证券交易印花税攀高，距离全年历史峰值仅差84亿",
+   "summary": "财政部数据显示，今年前11个月证券交易印花税收入达2675亿元，同比增长44.2%，距离全年历史最高纪录仅差84亿元。11月单月收入为164亿元，环比增长超36%，是自7月以来单月收入首次实现环比回升。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566739",
+   "pubTime": "10:17",
+   "pubTs": "2026-12-19T10:17:15+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "券商投教考核新标，分类评价加分上限由0.05分提至0.3分，删除投教基地加分",
+   "summary": "中证协拟修订券商投教评估指南，将投教工作在分类评价中的加分上限由0.05分提升至0.3分，并按等次实施差异化激励。此次修订旨在强化正向引导，调动券商投教工作的内生动力，相关指标变化将直接影响年度评价结果。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566716",
+   "pubTime": "09:52",
+   "pubTs": "2026-12-19T09:52:46+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
