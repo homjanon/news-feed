@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-20",
+ "fetched_at": "2026-12-20 15:20",
+ "translator": "agnes-3.0-flash(7条) + gemini-3-flash(14条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "纽约州长否决全美最严算法定价禁令",
+   "summary": "纽约州长霍楚尔宣布将否决该州禁止监控定价的法案，该法案旨在限制算法动态定价，此举被视为对纽约市相关禁令的利好，受到科技界关注。",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlV5QWVLYmhVV1hEbzhOYzR2Um1rdVpmaXVMSXI4NTRQdVNZdUV5ZzZkUi1wbkpVM2pzSjVrT0EzTnVYWl84ZWdHalN5bU5lZksxV2JkcGxSejlZaGJsVWVZWkFVa0Q0RVY1dU1RQW40dm0tbFd3aGtXN0hZcTd2ZFhiYUc0SEJhTzhHZTN6MGFSZ25iUTRJVzZnS2VFbmozZ01yQjNXVU1tQ0gySnpZ?oc=5",
+   "pubTime": "13:32",
+   "pubTs": "2026-12-20T13:32:35+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "黄仁勋不只向特朗普施压，曾推动多位总统关注中国",
+   "summary": "英伟达CEO黄仁勋不仅向特朗普政府施压，此前也向多位总统呼吁关注中国芯片问题。近期英伟达供应链机密曝光，引发国会强烈反应及多方调查。",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORldHdzFKUHV4QWtTcE92Nl9fZnRYeVB0bkpKWUxYa3NBeXY4NkcxZDdqREw5bldNQUltXzFwbU45ZEdRdVZ1bHpDbHhRUFVsWUs0T2phMnlxT0ZfckMwSFFja2N1amRRMUJ0SGh0RXRCUWVjcGlaMUthRzlWalhNNEZuSS16V3h6NXc?oc=5",
+   "pubTime": "11:37",
+   "pubTs": "2026-12-20T11:37:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "亚马逊警告纽约市配送法或致失业五千人",
+   "summary": "亚马逊警告纽约市新通过的配送法规可能导致其失去五千个工作岗位，并使每单成本增加五美元。该法案被视为针对亚马逊配送模式的全国性监管先例。",
+   "source": "NewsNation",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVFyOXhHM0ZiN2F5XzAtNHZvQVM3RjV0THBhVHVEcHVpQk8ySzJBUGY5ajFScjkzR1UyMkxjTXVIdWt5QzNmd3BLa3hXUTFTbGVCaUNzaU8tT09KWjVjekt4elJsekFNdE9ELUFoUHM1alF4UXJtQVlMbFNmQ1RjcnRST2Jld0JvdmfSAY8BQVVfeXFMTlFSNmpmcm5USkpVaVRWa0ZEUnNkdjBDdXdOWE90QVhSdTZCSjVsVzAxd0dnYlQxaWR0Q2VoWU5sbWdRUjRocnlWd0VRSFl5aWpMTV9rNDZyOEtCbXZuQU5UeFZBcXNIODFCQzZIQ1Fqd3dwNS1rTXlZWWgzTkJDdE5uWWxxdkZDamp2Qk9PbWs?oc=5",
+   "pubTime": "11:27",
+   "pubTs": "2026-12-20T11:27:49+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达股价141美元，2027年能否重回240美元？",
+   "summary": "英伟达股价目前处于141美元，市场关注其能否在2027年回升至240美元。受AI情绪波动影响，其2026年走势剧烈，股价恢复面临较大挑战。",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSEhoUFBYcVNCSUg3MXZIa1RBUDZUSDFQZXoyTE5Xc3VVMWI1NGFsZVZLcG04bmJHNFJkemlRNEZEZS1nYXRaVDRpM29qMzR6SzJBTWJ5YW1qd295SDgteXBlT0ZVMlU4YmJ5LUl6ajJTeHpBYXhIRjFsbmtPZFJXUUV1RnZfYUVwQ2l1NlRoc1NFMjhGNEdBendnc3I?oc=5",
+   "pubTime": "10:30",
+   "pubTs": "2026-12-20T10:30:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "芝加哥高档餐厅代客泊车台连同20余把车钥被盗",
+   "summary": "芝加哥南环路一家高档餐厅的代客泊车台连同超过20把顾客车钥匙被盗。顾客称盗窃发生于Wabash与Cullerton路附近的餐厅，事件引发关注。",
+   "source": "Chicago Tribune",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNzNGYmw4ZnYyZFFNcWN2QkJRVmxTd1FHelJMSTV0UXVhYlBNT0ZNdUV4OGNJUWZzRklfQ3lScnlKMnR4Q2hTVV9ocDdudi1QM2xzM3J1VThiYWR5WGxyUUV2OVN2MVctQ3o4LVI0dnVXZllOVjUzdHUyTEgtdmxOY3lRMmc2YnpDSmpJR1NFZnk?oc=5",
+   "pubTime": "08:09",
+   "pubTs": "2026-12-20T08:09:08+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "Claude生成270个假说震动科学界，令多年研究过时",
+   "summary": "Anthropic的AI系统Claude生成了270个生物学假说，令科学界震惊，部分专家称这使得多年的研究变得多余。公司正寻求科学家协助验证这些发现。",
+   "source": "Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5",
+   "pubTime": "07:28",
+   "pubTs": "2026-12-20T07:28:35+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "超级周六最后时刻购物潮涌向南点购物中心",
+   "summary": "圣诞节前最后一个星期六，南点购物中心挤满了最后时刻抢购节日礼物的顾客，各地商店迎来假日购物高峰，数百万人集中消费。",
+   "source": "WRAL",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMzVFYnk4bUFHSGdNQ1BDTFV4Y2hsY2ZfY0IyeUtpRE9YXzhOOXpDem9mS0ozRXVSYmZEU3N0a1BrVEl6LXJlcDNndEhDdklwR2xxQVNRQ0h2UnVOS0NMVmMwQkxXZkJQT25tZzRobnZtWF9ETGhJclNJQmxwOWpWTjJJOE16NGhPaWhNM3QyNlk?oc=5",
+   "pubTime": "06:25",
+   "pubTs": "2026-12-20T06:25:17+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "澳门特首：将把维护国家安全摆在首位",
+   "summary": "澳门行政长官岑浩辉在回归27周年酒会上表示，将把维护国家安全摆在首位，坚持底线思维。他强调只要坚守“一国”之本、善用“两制”之利并坚持“爱国者治澳”原则，澳门就能释放制度优势并实现高质量发展。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261220-10181155",
+   "pubTime": "15:00",
+   "pubTs": "2026-12-20T15:00:21+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "郑丽文：国民党有完整制度 不是一人说了算",
+   "summary": "针对国民党2028年总统候选人提名的猜测，郑丽文强调国民党拥有完整的制度与决策系统，并非一人说了算。她表示明年的提名将依循制度进行，并针对近期“九合一”选举中台中地区的败选结果进行了检讨与反思。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261220-10181086",
+   "pubTime": "13:51",
+   "pubTs": "2026-12-20T13:51:25+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "香港IPO热潮退烧 逾600家企业上市申请待审批",
+   "summary": "受人工智能交易热度减退及监管趋严影响，香港IPO热潮明显降温。本季度集资额较上季骤降，上市宗数创2012年以来同期新低。尽管全年集资额创近年新高，但多数大型IPO破发，市场正关注其全球上市地位的稳固性。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261220-10180807",
+   "pubTime": "13:31",
+   "pubTs": "2026-12-20T13:31:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "黄国昌连任民众党主席：吹响迎向2028集结号角",
+   "summary": "台湾民众党举行党主席选举，现任主席黄国昌作为唯一候选人，以6142票成功连任。黄国昌表示，此次选举结果标志着民众党正式吹响迎向2028年大选的集结号角，他将承担重任并致力于为党开创新局。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261220-10180844",
+   "pubTime": "13:00",
+   "pubTs": "2026-12-20T13:00:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国股市大跌 华尔街看涨预期落空",
+   "summary": "摩根大通、高盛等投行年初对中国股市的看涨预期落空，MSCI中国指数今年大跌23%。受房地产低迷、价格战及AI盈利未达预期等因素影响，中国股市表现低迷。尽管投行调低了预期，但仍寄望于低估值和政策利好推动明年回暖。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261220-10180672",
+   "pubTime": "12:01",
+   "pubTs": "2026-12-20T12:01:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中国多地最低气温较历史同期偏低7摄氏度以上",
+   "summary": "受强冷空气影响，中国中央气象台发布大风及低温预警。预计12月20日至22日，新疆、西北、东北及华南等多地气温将大幅下降，部分地区日最低气温较历史同期偏低7摄氏度以上，需注意防范大风与持续低温天气。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261220-10180744",
+   "pubTime": "11:32",
+   "pubTs": "2026-12-20T11:32:48+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中信证券：国家队调整护市策略 转向小额高频买入",
+   "summary": "中信证券报告指出，中国“国家队”资金近期调整了护盘策略，由大额买入转向小额、高频操作，并加码配置小型股。自11月27日国务院发声以来，国家队进场频率明显提高，但日均买入额较前期高点有所下降。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/china/story20261220-10180729",
+   "pubTime": "11:24",
+   "pubTs": "2026-12-20T11:24:23+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "反内卷叠加旺季调价 快递网点告别“越忙越亏”？",
+   "summary": "在反内卷政策与旺季调价的双重影响下，快递行业价格竞争有所缓和，网点经营压力得到缓解。申通、圆通、韵达11月业务量均实现同比增长，但单票收入表现分化，业务量的增长尚未完全转化为收入端的同步增长。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566990",
+   "pubTime": "15:03",
+   "pubTs": "2026-12-20T15:03:54+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股IPO周报：富特科技递表冲击“A+H”上市 晶存科技挂牌首日涨超四成",
+   "summary": "本周港股IPO市场动态活跃，新能源汽车电源供应商富特科技正式递交上市申请，拟冲击“A+H”上市。此外，本周共有三家公司通过聆讯，晶存科技等三只新股挂牌，其中晶存科技在上市首日表现亮眼，股价涨幅超过四成。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566974",
+   "pubTime": "14:43",
+   "pubTs": "2026-12-20T14:43:21+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "无人机送货不加价 杭州如何迈向日均千单？",
+   "summary": "杭州正推进无人机接力配送模式，在不增加配送费的前提下显著缩短了履约时间。杭州低空公司表示，目前单日履约峰值已达400单，计划年底实现日均500单，并力争在2027年达到日均千单以上，推动低空经济产业化发展。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566966",
+   "pubTime": "14:11",
+   "pubTs": "2026-12-20T14:11:32+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "国家数据局：培育壮大数据基础设施企业",
+   "summary": "国家数据局就《国家数据基础设施建设行动计划》公开征求意见，提出要培育壮大数据基础设施企业体系。通过实施领航计划、利用国家创业投资引导基金孵化明星企业，并推动数据服务企业梯次化发展，旨在形成标志性开源成果。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566972",
+   "pubTime": "14:11",
+   "pubTs": "2026-12-20T14:11:28+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "七大千禧年数学难题又被攻克一道？OpenAI论文声称证明BSD秩猜想",
+   "summary": "OpenAI在GitHub发布预印本论文，声称证明了七大千禧年数学难题之一的BSD秩猜想。CEO萨姆·奥特曼随后分享了这一研究成果。该论文长达896页，目前尚未经过同行评审，仍需数学界进行独立审查与验证其证明的准确性。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566968",
+   "pubTime": "14:07",
+   "pubTs": "2026-12-20T14:07:18+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
+   "summary": "中央财办副主任韩文秀在第18届中国经济年会上强调，明年将把就业与财政、货币政策并列，重点解决高校毕业生就业结构性矛盾。政府将发挥中小微企业吸纳就业的作用，并加强对人工智能给就业带来影响的监测评估与有效应对。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566939",
+   "pubTime": "11:14",
+   "pubTs": "2026-12-20T11:14:10+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "AI放大网络攻击威胁 金融行业警铃大作！加央行官员直呼囤现金",
+   "summary": "人工智能技术显著增强了网络攻击的规模与速度，全球金融行业正面临严峻威胁。保险巨头Athene近期遭遇攻击，引发行业警惕。面对日益增长的金融系统性风险，相关官员敦促消费者做好应对准备，甚至有建议称应持有部分现金备用。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2566935",
+   "pubTime": "10:54",
+   "pubTs": "2026-12-20T10:54:04+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
