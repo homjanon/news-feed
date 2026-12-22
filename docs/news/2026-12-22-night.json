@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-22",
+ "fetched_at": "2026-12-22 22:30",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "纳斯达克期货五日来首次下跌，受AI芯片限制法案拖累",
+   "summary": "受美国国会通过新的人工智能芯片出口限制法案影响，纳斯达克期货在连续上涨四天后首次走低。英伟达等芯片股在盘前交易中普遍下跌，中国、欧洲和日本对此限制措施表示反对，认为此举既无必要也不明智。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+   "pubTime": "21:35",
+   "pubTs": "2026-12-22T21:35:36+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "股市“圣诞行情”有望在连续三年低迷后回归",
+   "summary": "在经历了连续三年的低迷表现后，美股有望在今年迎来“圣诞行情”。尽管市场刚刚走出回调区间，引发了部分看涨人士对后市的担忧，但投资者仍对未来的市场前景充满期待，希望看到更广泛的上涨和更多的小型IPO。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZFFfY2F4VFZrbHlQSmFHLWIxVTVycEhDcmJmY2dVNUwtbTVBXzlNVXVlQmp2bVFNYjg3djJ5NmpmSk5xcmpPal9VajdaMHhIeFkwZlk2a0pVME5xT2JVSWNQNTBxWi1LcTlZUVkwOXN1ekpHXzZzbEdrczF6YnBUdWlMeUdXcEo5cWEzeE56UjJncDdUbk9wWHVfbGdpX2JGUndrUEYtLTYyQXFyUjBMamZpbVJyNG4zRHY1a2dON0N1czVxTHhrZXh2NmpWYkxI?oc=5",
+   "pubTime": "21:06",
+   "pubTs": "2026-12-22T21:06:50+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国消费者今年全力投入假日购物，支出增长5%",
+   "summary": "尽管面临经济压力，美国消费者在今年的假日购物季依然表现出极高的热情。Visa数据显示，受在线销售增长推动，美国假日零售支出同比增长了5%。这一数据反映出美国消费市场的强劲韧性，消费者在节日期间的挥霍意愿显著增强。",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSkVGQlRaNHlKLTRYSWktYkFkVGQ0eGNmV2dUa2RLZk1lWXUtYXZMWjUxa3k4NmVMMnRCeXpJWFNoeWFfdUFvbWVSRTJHbTFuMHRGQ0YxN1l2UjR2ZGhXNnBNSkJZRzk3VmdHMXQ0cGFIc1BzOFRPaUpVak5YVnZSSmN2SWxoQzZnNEQwQ0dIVGlHLVFZOUZ4V1Q1Ym96ZlpUY0E?oc=5",
+   "pubTime": "20:01",
+   "pubTs": "2026-12-22T20:01:38+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "数据中心电力线路建设引发争议，考验AI利益分配",
+   "summary": "围绕为数据中心建设电力线路的争议，正引发关于谁能从人工智能中获益的讨论。路易斯安那州监管机构已批准为Meta建设7座新燃气电厂，而Meta庞大的AI数据中心建设也正在考验美国国会新通过的许可法案，凸显了能源供应与科技扩张之间的矛盾。",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0RaU1hLdUk1clZNVFUyYzU0RzJhbUFmTng3eXhVUXVLcDVPUXdSZ3FnUW8yNUtiRS0tUWtPaVVUdEFTUWt4bE9pcnY2MXFGd2JGWTdWREF3YzJtOVpCa01wc0RGZ21fY3hRaHdZY0gzRFhvOVNLOVFWaVJRU3Z2ZS1PNWJBWlJyWEVHeGo4bE53Wm9XMlljX0hldkpRdjc2cm90NA?oc=5",
+   "pubTime": "20:00",
+   "pubTs": "2026-12-22T20:00:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "受芯片出口新规影响，美股将终结四连涨势头",
+   "summary": "由于美国政府出台了更严格的芯片出口限制规定，美股市场预计将结束连续四个交易日的上涨势头。投资者对半导体行业面临的政策风险感到担忧，相关板块的波动直接拖累了大盘表现，市场情绪在政策收紧的背景下转趋谨慎。",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV1VHdpeGF1ZWhxR2hvRUVpRG8zMTNDTWgxQlEyN2pBM0NxSDEzMFdSUnlzQkM1SjlzLXlkV3hiUmJUZW4welczR3NvTkVwVEFJV2thVFNaWEJSZ2dNMkR4LUVrY2tXcTZUakh6VmJNSG1SelZGdmctX2NDYlBIUklyUlhyZTlMSWVzZXpDOERGNjBpNlZqTl9IbnFfOG55dFlMVlpLaktQcm1PbWkwaE9R?oc=5",
+   "pubTime": "19:07",
+   "pubTs": "2026-12-22T19:07:51+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "2026年AI发展超越科幻，2027年或将更加离奇",
+   "summary": "2026年的人工智能发展比科幻小说更令人惊叹，经历了“流氓代理”、中美科技竞赛加剧以及英伟达丑闻等动荡事件。展望2027年，随着技术进一步演进和应用深化，AI领域可能会出现更加离奇的变化，继续重塑全球科技格局。",
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZUJTb1pObzN3SFJubkNodEUyMnRPME5wTVJaUnIzZWhjSWpvWjlzNGZhdU9rR1NxWi1Bb3B0aV9oZzl0LVlaZUx6S1NMd011blNyb1JCNkpNblJacmt4Y1VNX2RPcnVpYUFiQWlYT0tNZUpyd2dVSXFCVllQZGU2M1B1RW9XRzJPZVlzV3NwNC1yYm5sQjdGYUtTQlVuM1RwSVdjbDZ1elFWd043RnhDdGRPdlZBNURLRFowaTB6NEVYODR4SlFfSzRPRHdhZUFsNzBqcXVBQmltb2ZB?oc=5",
+   "pubTime": "19:00",
+   "pubTs": "2026-12-22T19:00:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "英伟达CEO黄仁勋再次致歉，年终寄语称将全力以赴",
+   "summary": "英伟达首席执行官黄仁勋在致员工的年终信中再次表达了歉意，并承诺将“不知疲倦地”工作以重新赢得信任。他强调自己将全力以赴，带领公司应对当前的挑战。此前英伟达因相关丑闻陷入信任危机，黄仁勋此举旨在稳定军心并重塑公司形象。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5",
+   "pubTime": "18:58",
+   "pubTs": "2026-12-22T18:58:57+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "西班牙极右翼呼声党支持费霍任首相",
+   "summary": "西班牙极右翼政党呼声党证实将投票支持保守派人民党党魁费霍出任首相。两党在众议院合计掌握绝对多数席位，但呼声党尚未决定是否加入联合政府，其角色将取决于最终与人民党达成的协议。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261222-10193314",
+   "pubTime": "22:27",
+   "pubTs": "2026-12-22T22:27:58+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "泽连斯基：国产FP-7弹道导弹首次击中俄军事目标",
+   "summary": "乌克兰总统泽连斯基宣布，乌军首次使用国产新型FP-7弹道导弹成功击中俄罗斯军事目标。该导弹由私营企业Fire Point制造，射程达250公里。目前该公司正研发射程更远、具备打击莫斯科能力的FP-9导弹。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261222-10193244",
+   "pubTime": "22:17",
+   "pubTs": "2026-12-22T22:17:04+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "日本福冈政坛爆公款私用丑闻 知事议会涉虚报",
+   "summary": "日本福冈县政坛爆发公款私用丑闻。县议会前议长藏内勇夫涉嫌挪用逾2.6亿日元公款组织豪华海外考察；知事服部诚太郎及副知事等人也被揭发在海外公务活动中存在虚报费用、公私不分等严重问题。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261222-10193134",
+   "pubTime": "22:11",
+   "pubTs": "2026-12-22T22:11:52+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "有记录以来最强厄尔尼诺料明年1月达峰",
+   "summary": "世界气象组织警告，本轮厄尔尼诺现象为1950年有记录以来最强，预计将于明年1月达到峰值并维持“超强”水平。受此影响，全球多地降雨模式改变，极端天气频发，且影响将在峰值后持续较长时间。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261222-10192803",
+   "pubTime": "20:19",
+   "pubTs": "2026-12-22T20:19:12+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "以媒：美方和以军不支持 内坦亚胡袭伊计划告吹",
+   "summary": "据以色列媒体报道，前总理内坦亚胡在本月下台前曾试图对伊朗发动袭击，但因未获美国和以色列军方的支持而告吹。现任政府官员对此予以否认，并批评内坦亚胡的言论可能加剧地区冲突风险。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261222-10192744",
+   "pubTime": "20:10",
+   "pubTs": "2026-12-22T20:10:17+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "默茨拒绝设工作组研究取缔德国选择党",
+   "summary": "德国总理默茨拒绝了成立工作组研究取缔极右翼政党德国选择党的提议。尽管该党在地方选举中取得突破，但默茨主张通过选举而非行政手段击败对手，并指出联邦参议院已有权直接向法院提出动议。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261222-10192627",
+   "pubTime": "19:59",
+   "pubTs": "2026-12-22T19:59:30+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "塞尔维亚炸药厂爆炸已致20死 俄罗斯否认涉案",
+   "summary": "塞尔维亚“第一火花”炸药厂连环爆炸事件死亡人数升至20人。尽管美国情报界评估认为俄罗斯情报部门可能涉案，但俄方对此予以否认。目前塞尔维亚当局正与欧盟检察官合作调查爆炸原因。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261222-10192704",
+   "pubTime": "19:56",
+   "pubTs": "2026-12-22T19:56:04+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "欧洲软件巨头酝酿八年来最大收购 目标估值据悉达30亿欧元",
+   "summary": "德国软件巨头SAP正就收购法国AI初创公司Pigment展开排他性谈判，交易估值约30亿欧元。若成交，这将是SAP自2018年以来规模最大的收购案，旨在加强其在人工智能领域的布局，预计2027年完成。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2569379",
+   "pubTime": "22:30",
+   "pubTs": "2026-12-22T22:30:23+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "云南锗业拟定增不超36.25亿元 投建百万片级磷化铟衬底产能等项目|速读公告",
+   "summary": "云南锗业披露定增预案，拟募资不超过36.25亿元。其中约27.25亿元将投向磷化铟项目，旨在建设百万片级（6英寸当量）产能；另有3亿元用于收购云南鑫耀股权，6亿元用于补充流动资金。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2569446",
+   "pubTime": "22:20",
+   "pubTs": "2026-12-22T22:20:29+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "君亭酒店筹划“易主”再度告吹 股价已较此前湖北文旅收购价低逾三成｜速读公告",
+   "summary": "君亭酒店控股股东吴启元筹划的公司控制权变更事项再次告吹，这是年内第二次终止此类筹划。目前公司股价已较此前湖北文旅提出的收购价下跌逾三成。公司股票将于12月23日起复牌。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2569441",
+   "pubTime": "22:08",
+   "pubTs": "2026-12-22T22:08:04+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "俞浩：感谢东哥",
+   "summary": "追觅科技CEO俞浩发文感谢京东及刘强东在公司困难时期给予的信任。他表示已对个人经营决策进行反思，未来将坚定聚焦主业、完善治理，当前重点是恢复生产、稳住团队并逐步解决历史遗留问题。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2569430",
+   "pubTime": "21:47",
+   "pubTs": "2026-12-22T21:47:48+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "逼近34万亿关口，银行理财12月份存续规模降幅收窄",
+   "summary": "受信用债市场调整影响，银行理财存续规模持续缩水。12月以来全市场规模降至34.06万亿元，较上月减少约1971亿元，但降幅较11月明显收窄。业内正关注跨年后资金回流及债市配置需求的恢复情况。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2569427",
+   "pubTime": "21:40",
+   "pubTs": "2026-12-22T21:40:12+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点",
+   "summary": "受美国国会通过涉及出口管制的法案影响，美股科技硬件板块承压，三大指数连涨势头中断。英伟达、阿斯麦等AI产业链明星股盘前领跌，跌幅接近5%，市场对圣诞节前的反弹情绪受到压制。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2569423",
+   "pubTime": "21:34",
+   "pubTs": "2026-12-22T21:34:10+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "国际油价快速走高 WTI原油期货涨4%",
+   "summary": "国际油价周二快速走高，WTI原油期货价格涨幅超过4%，报84.941美元/桶；布伦特原油期货价格同步上涨3.83%，报91.980美元/桶。市场情绪受相关因素提振，原油价格出现显著反弹。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2569413",
+   "pubTime": "21:11",
+   "pubTs": "2026-12-22T21:11:15+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
