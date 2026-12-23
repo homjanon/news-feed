@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-23",
+ "fetched_at": "2026-12-23 22:30",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "通胀数据走高及芯片股下跌，纳指期货走低令年底反弹受阻",
+   "summary": "受核心通胀率升至三年高位及芯片股走低影响，纳斯达克指数期货出现下跌。美联储青睐的PCE物价指数上月上涨3.8%，强化了市场对1月加息的预期，使得美股年底的反弹势头暂时停滞。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
+   "pubTime": "21:52",
+   "pubTs": "2026-12-23T21:52:27+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国关键通胀数据公布前夕，金价维持平稳",
+   "summary": "在美国关键的PCE通胀数据公布前，黄金价格保持平稳。此前受投资者观望情绪影响，金银价格已连续三个交易日下跌。目前市场正密切关注通胀走势，以研判美联储未来的货币政策走向。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+   "pubTime": "20:50",
+   "pubTs": "2026-12-23T20:50:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "特朗普警告对华芯片限制或引发贸易战，暗示可能行使否决权",
+   "summary": "特朗普警告称，国会通过的旨在打击芯片走私的法案可能会损害美国经济并引发贸易战，他暗示可能对此行使否决权。与此同时，中国也警告称，若美国继续推进人工智能出口管制，将采取反制措施。",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
+   "pubTime": "20:34",
+   "pubTs": "2026-12-23T20:34:33+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "新型药物有望重塑常见血癌治疗，强生公司处于领先地位",
+   "summary": "强生公司在开发治疗多发性骨髓瘤等常见血癌的新型药物方面取得进展。其推进的三特异性药物和双特异性靶向疗法有望重塑该领域的治疗格局。目前，强生在这一新药研发竞赛中处于领先地位。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5",
+   "pubTime": "20:00",
+   "pubTs": "2026-12-23T20:00:01+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "独家：消息称中国考虑扩大稀土出口限制以应对美国芯片法案",
+   "summary": "据消息人士透露，针对美国近期通过的芯片法案及人工智能芯片限制，中国正考虑扩大稀土出口限制作为反制措施。随着美国对华技术出口管制升级，中方可能通过限制关键原材料出口来应对潜在的贸易对峙。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+   "pubTime": "19:36",
+   "pubTs": "2026-12-23T19:36:15+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "星舰下一步计划：SpaceX火箭前往历史性的太空海岸",
+   "summary": "SpaceX的星舰火箭正前往佛罗里达州太空海岸。此前，SpaceX在第16次试飞中成功实现了星舰和超重型助推器的首次“双重回收”，标志着其在火箭完全可重复使用技术方面取得了重大突破。",
+   "source": "Space",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZG9kQWVIUW9xRkdLMnJqQWlQbEVsUlNuTHdJY3oyM0tRV0d4MWY5c1VsRWZSTUZrQnVndm5XUDRrbWFNSGZiOTRWbHUtMlh4QUFqWjM5YmUzMTFHY2RWcnJhRkV0VU9LQ1BuWWVIZzh6S2VsQzVzYkJOYll0UTBCQmZwdWwtR1hVVXNlQnNFQkdodXdPTVROQlVzTEVab3daZHpmOGtJdUFDRWxxUklISXBKeXJhVTh1RVQzVG1Yem9pSERZUmwtMkJ2R0tyWmRf?oc=5",
+   "pubTime": "19:00",
+   "pubTs": "2026-12-23T19:00:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "独家：人工智能新突破缩短加密技术生存周期",
+   "summary": "人工智能领域的最新突破正显著缩短传统加密技术的有效生存时间，迫使科技行业加速向更强大的密码学体系过渡。微软等公司正推动后量子加密迁移，以应对AI技术对现有网络安全架构带来的严峻挑战。",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xNlVzSlRyMjdkN0Z5V3RXZnNNY1JkTGlLZ3h3UVF6SUhkc2J3a1Z2d3JuTVQ5M005Sk9Oekp0YTVoWWZsTmk0R0RWTmtqVHFSV3U0Ty1lS0Z4M191WmNFSWpDVDFuMm9LTDhrZ1lR?oc=5",
+   "pubTime": "18:20",
+   "pubTs": "2026-12-23T18:20:07+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "弹劾大法院院长掀街头抗议 5000大学生市民首尔集会",
+   "summary": "韩国国会通过大法院院长曹喜大弹劾案后，约5000名大学生及市民在首尔举行集会，抗议执政党对司法机关实施政治报复，要求维护三权分立与民主宪政秩序。共有24所大学参与了此次街头抗议行动。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261223-10198682",
+   "pubTime": "22:11",
+   "pubTs": "2026-12-23T22:11:08+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "反对弹劾最高法院院长 韩国数千大学生集会抗议",
+   "summary": "韩国20多所大学的约5000名学生在首尔集会，谴责执政共同民主党主导通过最高法院院长曹喜大的弹劾案。学生团体认为此举是对司法机构的政治报复，旨在向未能维护司法权威的院长施压。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261223-10198804",
+   "pubTime": "21:51",
+   "pubTs": "2026-12-23T21:51:56+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "东京晴空塔附近列车脱轨五人受伤 往返成田机场路线延误",
+   "summary": "日本京成电铁押上线一列载有130多名乘客的列车，在东京晴空塔附近的押上站一带发生脱轨事故，造成五名乘客受伤。受此影响，往返东京上野与成田机场的“成田Sky Access线”出现大面积延误。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261223-10198676",
+   "pubTime": "21:45",
+   "pubTs": "2026-12-23T21:45:00+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "美晶片出口管制法案引欧洲不满 欧盟促磋商不排除反制",
+   "summary": "美国国会通过法案，拟进一步限制先进芯片及设备输往中国，并要求荷兰、日本等盟友在150天内同步管制措施。欧盟对此表示强烈不满，认为此举损害了成员国的出口管制自主权，不排除采取反制措施。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261223-10197941",
+   "pubTime": "21:20",
+   "pubTs": "2026-12-23T21:20:36+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "特朗普首会艾森科特 两国暂无意立即攻击伊朗",
+   "summary": "美国总统特朗普与以色列总理艾森科特在海湖庄园举行会晤，双方表示目前无意立即对伊朗发动攻击，但将成立战略小组协调行动。艾森科特警告称，若伊朗动用化学或非常规武器，必将付出沉重代价。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261223-10197901",
+   "pubTime": "21:09",
+   "pubTs": "2026-12-23T21:09:30+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "芬兰空军在领空内击落一架无人机",
+   "summary": "芬兰空军在芬兰中部哈武卡马基上空发现并击落了一架疑似无人飞行器。目前该飞行器的来源尚不明确，芬兰边防警卫队已将其作为侵犯领空案件展开调查。此前曾有数架源自乌克兰方向的无人机误入北约领空。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261223-10198662",
+   "pubTime": "21:04",
+   "pubTs": "2026-12-23T21:04:12+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "俄节日停火前猛攻乌军工和能源设施",
+   "summary": "在圣诞节停火协议生效前夕，俄罗斯对乌克兰境内的军工企业、能源设施及港口基础设施发动大规模空袭。俄方称打击了基辅的导弹工厂及两座热电厂，并摧毁了乌方800多架无人机，双方在停火前持续交火。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261223-10198608",
+   "pubTime": "20:46",
+   "pubTs": "2026-12-23T20:46:47+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "美联储最青睐的通胀指标出炉 核心PCE同比涨幅创三年新高",
+   "summary": "美国11月个人消费支出（PCE）价格指数同比上涨3.8%，略高于预期。剔除食品和能源后的核心PCE同比涨幅扩大至3.4%，创下三年来最高水平。尽管环比涨幅有所回落，但核心通胀压力依然引起市场关注。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2570886",
+   "pubTime": "22:05",
+   "pubTs": "2026-12-23T22:05:13+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "重庆钢铁首次收盘价跌破面值 多家钢企近日启动增持",
+   "summary": "重庆钢铁A股收盘价首次跌破1元面值，触发退市风险提示，若连续20个交易日低于面值将面临强制退市。与此同时，酒钢宏兴、山东钢铁等多家钢企近期相继发布控股股东或高管的增持公告以稳定股价。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2570868",
+   "pubTime": "21:54",
+   "pubTs": "2026-12-23T21:54:55+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "英集芯拟斥资6.48亿元控股亿芯源 横向切入高速光通信芯片赛道",
+   "summary": "电源管理芯片厂商英集芯公告称，拟支付6.48亿元收购厦门亿芯源65%的股权。此次交易旨在通过横向并购切入高速光通信、激光雷达收发及主控芯片赛道，利用双方在供应链和研发技术上的协同效应进行业务拓展。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2570862",
+   "pubTime": "21:48",
+   "pubTs": "2026-12-23T21:48:15+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "Anthropic新研究缓解量子威胁担忧 比特币一度升破4.9万美元",
+   "summary": "AI巨头Anthropic发布研究笔记，探讨如何保护数字钱包免受量子计算机攻击，缓解了投资者对加密货币安全性的担忧。受此利好提振，比特币一度升破4.9万美元，相关加密货币概念股也在盘后集体走高。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2570845",
+   "pubTime": "21:32",
+   "pubTs": "2026-12-23T21:32:49+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股公告精选｜京能清洁能源年内收到近50亿元补贴 中船防务拟募资建设数智化提升项目",
+   "summary": "京能清洁能源前11个月累计收到国家可再生能源发电补贴49.71亿元，预计全年总额同比明显增长。四川成渝高速近120亿元资产支持专项计划正式成立。此外，信利国际等公司也披露了最新的业务进展。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2570840",
+   "pubTime": "21:26",
+   "pubTs": "2026-12-23T21:26:22+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "【明日主题前瞻】我国科研团队成功找到适合太空的“金属3D打印配方”",
+   "summary": "中国科学院太空制造技术团队利用电磁弹射微重力实验装置，成功开展了钛合金与不锈钢的微重力激光增材制造实验。该研究验证了工艺在微重力条件下的可控性，为我国空间原位制造和在轨维修奠定了技术基础。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2570279",
+   "pubTime": "21:19",
+   "pubTs": "2026-12-23T21:19:10+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股风向标｜AI交易逆风压制市场风偏 多空谨慎恒指延续震荡",
+   "summary": "港股周三反弹走强，恒生指数收涨1.63%，科网股集体回升带动大市，腾讯、美团等蓝筹股表现亮眼。尽管如此，AI硬件板块持续走弱，市场情绪整体趋于谨慎，恒指短线维持在22000点上方震荡。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2570809",
+   "pubTime": "21:08",
+   "pubTs": "2026-12-23T21:08:33+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
