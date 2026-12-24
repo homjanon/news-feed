@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "afternoon",
+ "editionName": "下午茶",
+ "date": "2026-12-24",
+ "fetched_at": "2026-12-24 15:20",
+ "translator": "agnes-3.0-flash(7条) + gemini-3-flash(14条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "芯片股与贸易协议提振美股期货，年终反弹势头增强",
+   "summary": "受芯片板块走强及贸易协议延长推动，美股期货上涨，市场年终反弹势头得到加强，科技股表现回暖。",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
+   "pubTime": "13:40",
+   "pubTs": "2026-12-24T13:40:55+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "特朗普排除立即对伊朗采取行动，油价下跌",
+   "summary": "因特朗普表示不会立即对伊朗采取军事行动，市场供应担忧缓解，国际油价随之回落，结算价下跌约3%。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "pubTime": "12:03",
+   "pubTs": "2026-12-24T12:03:40+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "雷杜汉机场断电，假期旅客出行受阻",
+   "summary": "受潮湿天气影响，树木压倒电线导致雷杜汉机场停电，假日出行旅客措手不及，恢复供电预计需持续至周四早晨。",
+   "source": "WRAL",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83REVvQjZNNGpKZFpnV0hIV2FwbUlKaHJ3aWFfaUYzTnpkTnI5ZEQxUjA2VmlHUjBPUFFJaFRnUzlfOUZZaWdJby1NTU9vN05wclp2ZnVXODFNOHM3Zm9MZW14MGpVOXNVQy0xeC01Z2R3Y3dUeTBRRFZBYw?oc=5",
+   "pubTime": "12:02",
+   "pubTs": "2026-12-24T12:02:36+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "法官叫停纽约市信使法律，支持亚马逊等企业",
+   "summary": "在市长马姆达尼支持的配送改革法案通过后数日，法官裁定纽约市无法执行要求解雇信使须有正当理由的新法，站到了亚马逊等公司一边。",
+   "source": "Fox Business",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZy1SdXZwRDVlQ0JHclhEcl9sSGJkWWkzNDBrTmE0eE1oWEVyZWNMRVJ5OWRpSWM5SlJGRmdOZ0ZlelZmbmdPN0ctQV9jMnRLNktCUVNocGUzLXpHb2lEZWN2dlUwUm1sM0stZFFYQl94TUs0TlNTaV9mbXVTVkVvRnptM2NwZGVaWFd5RFd2ZjNudVh3ekJpYVhhbXNJMWdkcENuMkt4NWxNOWpndkxRQUVDZWM4SHfSAbwBQVVfeXFMTXcybmxBLVhGMEpaNDY4ZE9Vdy1YSXo5OVh2VE9yMkM3SmlzanRNbUVJX2E5N2xZQWxBSUtDWVJRcGxBeW04cGIxTUFrWlVQanZtbHhURGZ0dlNqOUlSYXU0ZUlJTFZ4bk5pdjhOaEZNOW5KRWFPWFRyZDJCVkhUQURJbUxCbE9kWVd0SC1qQzBHcjhQd1VpemNtLVp6ZmdXZTFhTWRVN0p3eHgtQlhCbzVTZnB6TEEybEpfYWc?oc=5",
+   "pubTime": "08:47",
+   "pubTs": "2026-12-24T08:47:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "汽油拉低美国PCE通胀，但核心物价压力仍高",
+   "summary": "汽油价格下跌缓和了美国月度个人消费支出通胀，但核心通胀加速至三年高位，美联储首选指标显示物价压力依然较高。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+   "pubTime": "07:39",
+   "pubTs": "2026-12-24T07:39:48+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "沃尔玛数字价签引发消费者信任与涨价担忧",
+   "summary": "沃尔玛启用数字价签测试消费者信任度，此举引发外界对商品涨价的担忧，对零售商的价格透明度构成挑战。",
+   "source": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTHdLTW10SGRqbGRwQ3FWNkY2Ym84b0NJTjVsSXg5TWNEY3Zhc0I4SXdodUJsd29tWXUtR3FtX0pvMUk2N2liZjYxbU5ybktfUHMya2dwMzJsSU1DY1hzajdKaUtkRWhKOUR6TFg2WEZxM2pGR2JxdXM4UWpGbGNEU0w0TGF5b3hhaXRfSy15aWdYTXV6Z2lsUmJiMnF6di1KS21nd2FFWHpXOW5GeGxfOElOYw?oc=5",
+   "pubTime": "07:30",
+   "pubTs": "2026-12-24T07:30:32+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "知名超市品牌Pathmark重返新泽西及周边地区",
+   "summary": "闭店十余年后，知名超市品牌Pathmark重返特拉河谷地区，在新泽西及邻近州开设12家新店，替代部分Save A Lot门店。",
+   "source": "Fox Business",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTEEyR2hjN1d2VmVQM3Z1bG02WUlNXzZ1U3k0WGc0b2cxWTZRTzlwN29UUHc5TFlEVDY0S0lGVTVQV2liUXVLLXdqX0Q4TUh6QTZIU2lyMy1BbW1XT0Z3dzNqcXM4WnNuYll6TnFYXzhkTEFpU1VkMVFWTWZ4Zk1vSkMwZTU4cEw2ZkY4OHdkMlA2Zm05QkJQZ9IBngFBVV95cUxNcFhfbnU5YmhYdFdGdzd2OWplc29JNWgzenNJdjN4T01SRmtYQW9FR0Z4ZE8xLWE0RXFydmNUcFhjMV9QaDhZSzE2cjFBSWtXQ0JNc0dUOUo2VUxTVlkxWWlfZDM5ak9OZERHMmQ5Qkgxd1JEYUk3d3NuZ0NhX2dCdkxrUExfcGxTamlQYUFHYkNlVE15UnBpbkd0V1ZVZw?oc=5",
+   "pubTime": "07:05",
+   "pubTs": "2026-12-24T07:05:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "上海地产集团董事长黄永平任上被查",
+   "summary": "上海地产集团党委书记、董事长黄永平因涉嫌严重违纪违法，目前正接受上海市纪委监委纪律审查和监察调查。黄永平曾任上海市政府副秘书长，于2023年起任现职。目前该集团官网已将其从领导班子名单中撤下。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261224-10202690",
+   "pubTime": "15:16",
+   "pubTs": "2026-12-24T15:16:57+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "秦皇岛酒吧致命火灾 中国官方通报员工不会用灭火器",
+   "summary": "中国国家消防救援局通报，今年8月秦皇岛酒吧火灾造成8人遇难，主因是员工面对火情不会使用灭火器导致火势蔓延。通报还指出，近期多起火灾暴露了占用消防通道、随意停用消防设施及建筑管理混乱等严重安全隐患。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261224-10202433",
+   "pubTime": "14:46",
+   "pubTs": "2026-12-24T14:46:23+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "《人民日报》批“经济寒冬论”是人为制造的流感病毒",
+   "summary": "《人民日报》刊文批评部分西方媒体和国内自媒体片面夸大中国经济困难，将“经济寒冬论”比作人为制造的“流感病毒”。文章强调中国经济运行稳健，此类言论意在削弱民众发展信心及对政府的信任，需引起警惕。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261224-10202441",
+   "pubTime": "14:45",
+   "pubTs": "2026-12-24T14:45:59+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "上海将迎寒潮 市区气温下半年首次跌破零度",
+   "summary": "受强冷空气影响，上海本周四至周六将迎来寒潮天气，气温降幅可达8至10摄氏度。预计本周末早晨市区最低气温将跌破零度，为今年下半年以来首次，郊区则可能出现零下7摄氏度的低温及冰冻现象。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261224-10202225",
+   "pubTime": "14:19",
+   "pubTs": "2026-12-24T14:19:05+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "中共高官接连被指私阅政治问题书籍 媒体人：或涉妄议中央",
+   "summary": "今年以来至少有11名中共官员在通报中被提及“私自阅看有严重政治问题的书籍”，包括近期被双开的易炼红和胡衡华。媒体分析认为，此类行为可能涉及妄议中央大政方针、诋毁领导人或歪曲党史等违纪内容。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261224-10202172",
+   "pubTime": "14:13",
+   "pubTs": "2026-12-24T14:13:59+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "北京卫戍区少将司令员杨瑞杰任北京市委常委",
+   "summary": "中共中央批准北京卫戍区少将司令员杨瑞杰出任北京市委委员、常委。现年54岁的杨瑞杰曾任武警广西总队司令员，目前同时担任陆军党委委员。北京卫戍区作为正军级单位，主要负责首都安全卫戍及反恐镇暴等任务。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261224-10201957",
+   "pubTime": "13:43",
+   "pubTs": "2026-12-24T13:43:47+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "上线仅九个月 腾讯版“龙虾”QClaw正式停运",
+   "summary": "腾讯旗下人工智能助手QClaw（俗称“龙虾”）于12月24日正式停止运营，距其上线仅九个月。平台表示因业务调整停运，用户可在明年3月24日前下载备份个人数据，逾期后除法定留存信息外，所有数据将被删除。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com/news/china/story20261224-10201308",
+   "pubTime": "13:34",
+   "pubTs": "2026-12-24T13:34:00+08:00",
+   "block": "中国视野",
+   "isNew": true
+  },
+  {
+   "title": "阿联酋王室，与特朗普家族加密项目“割席”",
+   "summary": "由阿联酋国家安全顾问支持的一家投资机构，已将其持有的特朗普家族加密货币项目WLF 49%的股权全部捐赠给美国慈善信托。此举发生在民主党重掌国会前夕，旨在处理这笔曾斥资5亿美元购入的潜在敏感投资。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2571717",
+   "pubTime": "15:20",
+   "pubTs": "2026-12-24T15:20:08+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "美国芯片出口管控料难执行 专家强调三大难题几乎无法解决",
+   "summary": "针对美国即将实施的严苛芯片出口管制新规，业内专家指出其在实践中几乎无法执行。主要障碍包括海关人员缺乏识别复杂服务器内部芯片型号的能力，且难以对庞大货运量进行逐一开箱检查，监管存在巨大漏洞。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2571712",
+   "pubTime": "15:19",
+   "pubTs": "2026-12-24T15:19:17+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "一图纵览华尔街预测：美联储明年利率将如何变？",
+   "summary": "华尔街各大行普遍预计美联储将在明年1月加息，但对后续利率路径分歧巨大，2027年底预测利差达125个基点。最新核心PCE物价指数同比涨幅升至3.4%，创三年新高，为通胀压力和政策走向提供了复杂论据。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2571685",
+   "pubTime": "15:18",
+   "pubTs": "2026-12-24T15:18:48+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股评级汇总：浙商证券维持禾赛买入评级",
+   "summary": "浙商证券维持禾赛“买入”评级，看好其车载激光雷达的龙头地位及新增长曲线。交银国际则维持康诺亚和科伦博泰生物“买入”评级，并因康诺亚核心产品销售大增而上调其目标价至110港元，关注其全球商业化进程。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2571708",
+   "pubTime": "15:13",
+   "pubTs": "2026-12-24T15:13:22+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "国家发改委：自12月24日24时起 国内汽、柴油价格每吨分别下调275元、270元",
+   "summary": "国家发改委宣布，受国际油价震荡下行影响，自12月24日24时起下调国内成品油价格。汽、柴油每吨分别下调275元和270元。折合零售价，92号汽油每升下调0.22元，车主加满一箱50升油将少花约11元。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2571687",
+   "pubTime": "15:00",
+   "pubTs": "2026-12-24T15:00:07+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "华尔街三大投行看涨中国：沪深300明年最高有望涨超20%",
+   "summary": "摩根大通、高盛与摩根士丹利相继发布2027年中国股市展望，一致看好市场反弹。三家机构预计沪深300指数明年有15%至22%的上行空间，目标位最高看至4800点；MSCI中国指数涨幅预期则在18%至32%之间。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2571407",
+   "pubTime": "14:53",
+   "pubTs": "2026-12-24T14:53:39+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "年终盘点：科技巨头发债潮背后，谁为AI算力买单？",
+   "summary": "2026年美国四大科技巨头在AI基础设施上的资本开支合计约7200亿美元，接近前三年总和。为支撑庞大的算力扩张需求，这些企业纷纷转向债券市场筹资，推动了美元投资级债券发行规模的显著增长。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2570889",
+   "pubTime": "14:53",
+   "pubTs": "2026-12-24T14:53:12+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
