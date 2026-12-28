@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-28",
+ "fetched_at": "2026-12-28 22:30",
+ "translator": "gemini-3-flash(7条) + agnes-3.0-flash(14条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "AI推升金融机构网络风险，消费者将受何影响？",
+   "summary": "随着人工智能技术降低了黑客攻击的门槛，全球银行正面临日益严峻的网络威胁。各大金融机构正将技术资源集中于网络防御，以应对“民主化”的黑客攻击。对于消费者而言，这意味着个人金融数据的安全风险上升，银行需加强防护措施。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcldFVzFQSnVhWVBDYnV6ZUcxclMwbDhrb1ZGUTdBMzB3R1Y2OWdCa1U0R0JVT1JZVF9LZ1U5YVJxSDh6ZlVfUUV5S1RtUUcyQmt4TGcwNm16elVCclBxTUJIdl9kemdCMEVGTGduLVZMOWpFaHl5MDVxNEl2QWJTdU1wX1V5akIyX2h5RVhiYWplcWw4RWhzNFMyTGIwUXBFVDEyamNmd3ZlVGVudVY4eGxDNnJLMG1MWWc?oc=5",
+   "pubTime": "21:17",
+   "pubTs": "2026-12-28T21:17:07+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "经营17年后，冰淇淋品牌The Comfy Cow将关闭其旗舰店",
+   "summary": "位于路易斯维尔的知名冰淇淋品牌The Comfy Cow宣布，其在Westport Village经营了17年的旗舰店即将关闭。该品牌在当地拥有深厚的社区基础，此次闭店标志着其原始经营地点的终结，引发了当地消费者的广泛关注。",
+   "source": "WLKY",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTW5CZE54MHcwSExOX0dnLWUyYVh5VDdmZzhvVWQ2b05DaUJtWGhKZFN6QTBpU056bXNacXgyMjhHZE83TXJUc0tiOGZtUmZzb0ZMQm4yYk5UcXR1UFB4OGZabWpaRVBOcmpYSVRweDVDNHlLWk5qcnFLNGZYRXpiU0czSGVLN3REMWRPYnFB?oc=5",
+   "pubTime": "21:06",
+   "pubTs": "2026-12-28T21:06:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美元受避险情绪推动走强，日元干预风险备受关注",
+   "summary": "受市场情绪不稳及地缘政治紧张局势影响，美元汇率持续走强。与此同时，日元汇率波动引发市场对政府干预的密切关注。受美元走强影响，黄金价格出现回落，白银跌幅超过2%，投资者正密切评估美国对古巴打击后的市场走向。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
+   "pubTime": "20:46",
+   "pubTs": "2026-12-28T20:46:20+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美元坚挺及美联储加息预期令金价承压",
+   "summary": "由于美元表现强劲以及市场对美联储进一步加息的预期升温，国际金价持续承压下跌。投资者正密切关注美联储会议纪要及失业金申请数据，以寻求未来利率路径的指引。强劲的美元汇率增加了黄金的抛售压力，导致金价走势疲软。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+   "pubTime": "20:22",
+   "pubTs": "2026-12-28T20:22:25+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国打击古巴后国际油价上涨",
+   "summary": "在美国对古巴发动军事打击后，地缘政治紧张局势加剧，导致国际原油价格出现上涨。市场对供应中断的担忧情绪升温，投资者正密切关注该地区局势的进一步发展及其对全球能源市场的潜在影响。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVhIeFd3TWdoWE5jOW40VDktZ1dSSnlseXJzNUh5dExoY2pCU3hGWVU4QU1GMWpZNHBMV0dnZ0NGV2J3WnlMLXdUN2hrR2tqRDJ1SWktRDB6YXRkQUdGU3owOG9SVmJJd0JmOW5ZSEJkczVVUnJyNHQwTnROOFZPLUgtZVZ6OE1fY0c3ZUp2VURJVUhOc2kweEFHUGZfV25J?oc=5",
+   "pubTime": "20:00",
+   "pubTs": "2026-12-28T20:00:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "Anthropic因在Claude桌面版中隐藏设备扫描模块面临舆论抨击",
+   "summary": "人工智能初创公司Anthropic被曝在Claude桌面应用中秘密植入设备扫描模块，用于识别用户电脑指纹以打击账号转售行为。此举引发了用户对隐私侵犯的强烈不满，公司目前正陷入公关危机，试图通过损害控制措施挽回声誉。",
+   "source": "Cybernews",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZDNEak96dk9mRHJYWlhkdS0xa1dkdjVBTTFKd1o1SFFQdTRlbEpORE55eG9JbGZtR3NPUmJnUGlMMzBUR1ltUmlRMFFhbzRhUi1JWDR4M2dVVjN5aTFPLWF1NU5iNHRlX1NMYzRsd21seHZuMEJNS2NxYnZDNkRVcVhZZw?oc=5",
+   "pubTime": "19:49",
+   "pubTs": "2026-12-28T19:49:51+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "“AI美元”表现强劲，或创2022年以来最佳年度表现",
+   "summary": "受美联储利率前景及人工智能热潮推动，美元汇率正迈向2022年以来的最佳年度表现。尽管近期连续八周的涨势有所终结，但在全球贸易局势变动和经济预期的支撑下，美元依然保持强势地位，而人民币则因贸易停火协议出现回升。",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc3lWZGVBcFBfM3dUWkd5aGxUY0dnSG0wSjZiREhIZUkzVTQ4SlRLbTNaeWlQUUpuVVZ5aEYtU1RUaUs2V001cWQ3eG1iZVctbDRSTXg0a3NWZVgwMnVyRVNqdmpIZW5WVEljWFZqRjRIekJzZmF3WU5tVFRfbjl0Ul9jdU00ay0wdzBHT01LRDR0VmNNUUNETUx1Q3h4VnZ4UUpkSVhldHZKMVMyMDZ1enZMM0VTMks4X0d3eG1IYnNYUQ?oc=5",
+   "pubTime": "19:00",
+   "pubTs": "2026-12-28T19:00:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "美国打击哈瓦那港军事设施 警告古巴勿报复",
+   "summary": "特朗普宣布美军打击古巴哈瓦那港军事设施及造船厂，以摧毁进攻性无人机和导弹项目。古巴谴责此举毫无正当理由，强调将防止升级但保留自卫权。特朗普表示暂不发动更多袭击，两国已展开沟通。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261228-10215428",
+   "pubTime": "22:25",
+   "pubTs": "2026-12-28T22:25:14+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "古巴主席：军队进入战备状态 将回击任何侵略",
+   "summary": "古巴主席迪亚斯—卡内尔证实美军空袭哈瓦那致一伤，驳斥美方借口。他表示军队已全面进入战备状态，随时准备击退任何侵略，但将竭尽所能避免军事冲突升级，火灾已扑灭。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261228-10216390",
+   "pubTime": "22:19",
+   "pubTs": "2026-12-28T22:19:28+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "美监控古巴军备数月 前情报官员质疑无人机威胁",
+   "summary": "白宫官员透露美方监控古巴军备扩张数月，特朗普称掌握基地建筑内部影像。但他拒绝透露武器来源。前情报官员质疑古巴无人机威胁说法，认为其规模不足以致命，美方动机存疑。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261228-10216398",
+   "pubTime": "22:15",
+   "pubTs": "2026-12-28T22:15:57+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "从猪湾事件到美军空袭 回顾美古逾60年恩怨",
+   "summary": "特朗普宣布美军袭击哈瓦那军事设施，这是1959年古巴革命以来美古紧张关系的新冲突。文章回顾自猪湾事件、导弹危机至今的六十余年恩怨，梳理两国关系恶化及断交的历史节点。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261228-10215886",
+   "pubTime": "22:08",
+   "pubTs": "2026-12-28T22:08:43+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "日本教育部长涉金钱丑闻辞职 高市内阁再受挫",
+   "summary": "日本教育部长关芳弘因滥用职权举办高收费政治筹款派对引发丑闻，于12月28日辞职，成为高市早苗组阁后第二位离职阁僚。防长小泉进次郎也因自卫队事件受问责，高市内阁面临执政压力。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261228-10216212",
+   "pubTime": "21:46",
+   "pubTs": "2026-12-28T21:46:41+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "特朗普谈古巴前景：总得有人接手治理",
+   "summary": "特朗普暗示美方有合适人选接手治理古巴，称古巴人民处境艰难。面对政权更迭提问，他以伊朗为例称打掉一个政权后又出现新政权，未明确空袭是否为最终目标，强调需削弱古巴共产党政府。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261228-10215683",
+   "pubTime": "18:49",
+   "pubTs": "2026-12-28T18:49:21+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "德国西部公寓楼爆炸倒塌 至少一死四伤",
+   "summary": "德国勒沃库森市一栋四层公寓楼发生爆炸后倒塌，至少致一死四伤，多人失踪。约300名应急人员参与救援，搜救犬和机械被用于挖掘废墟。事故原因仍在调查中，登记居民15人。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261228-10215585",
+   "pubTime": "18:35",
+   "pubTs": "2026-12-28T18:35:02+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "AI黄金时代属于谁？微软CEO呼吁行业从单纯的技术竞赛转向实际价值创造",
+   "summary": "微软CEO纳德拉发表文章指出，AI技术突破需转化为实际经济与社会价值。他借文艺复兴历史提醒，技术繁荣未必直接改善当下生活，呼吁行业从单纯技术竞赛转向关注实际价值创造。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2574900",
+   "pubTime": "22:06",
+   "pubTs": "2026-12-28T22:06:19+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "子公司被裁决赔偿逾3.3亿！爱美客“童颜针”代理权纠纷仲裁落地",
+   "summary": "爱美客公告，子公司REGEN在“童颜针”经销合同纠纷仲裁中败诉，需赔偿约3.34亿元，独家代理权终止。此裁决将加大公司盈利端压力，跨境执行及后续撤销申请进展仍待观察。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2574894",
+   "pubTime": "21:32",
+   "pubTs": "2026-12-28T21:32:36+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股公告精选｜福莱特拟约31亿元投建海外生产基地 时代电气子公司增资获小米入股",
+   "summary": "福莱特拟在阿曼投建约31亿元光伏玻璃基地；中煤能源榆林项目投产，投资238亿元；中国建材子公司增资；时代电气子公司获小米入股。此外，还有多家公司发布业绩或人事变动公告。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2574896",
+   "pubTime": "21:31",
+   "pubTs": "2026-12-28T21:31:10+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "港股IPO年末再分化：精实测控挂牌前“踩刹车” 瑶芯微暗盘暴涨近一倍",
+   "summary": "港股年末新股发行现分化，瑶芯微暗盘大涨超90%，而精实测控因市况不佳突然宣布暂缓上市。两只新股在同一时间展现不同市场待遇，凸显当前港股IPO市场冷热分化的结构性特点。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2574886",
+   "pubTime": "21:21",
+   "pubTs": "2026-12-28T21:21:45+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "美股避险情绪升温 军工、稀土概念走强 芯片板块继续承压 | 今夜看点",
+   "summary": "受美军空袭古巴影响，美股市场避险情绪升温，纳指期货跌1%，军工及稀土概念走强，芯片板块承压。特朗普将举行记者会，黄金白银比特币走弱，日元汇率跌至7月以来低点。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2574867",
+   "pubTime": "21:19",
+   "pubTs": "2026-12-28T21:19:51+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "SemiAnalysis展望2027年：AI交易或迎通缩冲击，CPU出货增速有望比肩GPU",
+   "summary": "SemiAnalysis预测2027年AI产业面临通缩冲击，市场焦点从供给瓶颈转向需求变现。预计CPU出货增速将比肩GPU，软件算法效率提升降低算力依赖，商业化收入需支撑持续扩张的投资规模。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2574779",
+   "pubTime": "21:19",
+   "pubTs": "2026-12-28T21:19:22+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "香港一AI科技公司创始人黄斌坠楼不幸身亡，终年44岁",
+   "summary": "AI科技公司创始人黄斌被发现在尖沙咀酒店高处坠下，重伤不治，终年44岁。警方调查发现其此前用公司4亿元投资ETF亏损约1亿元，引发现金流危机及欠款纠纷，他缺席解决财务困境的会议后身亡。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2574885",
+   "pubTime": "21:17",
+   "pubTs": "2026-12-28T21:17:15+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
