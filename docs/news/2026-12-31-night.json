@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "edition": "night",
+ "editionName": "夜豆浆",
+ "date": "2026-12-31",
+ "fetched_at": "2026-12-31 22:30",
+ "translator": "gemini-3-flash(21条)",
+ "counts": {
+  "total": 21,
+  "new": 21
+ },
+ "items": [
+  {
+   "title": "特朗普对精炼铜征收新关税引发市场震荡，铜价大幅飙升",
+   "summary": "美国总统特朗普宣布从1月1日起对精炼铜进口征收15%的新关税，这一突发举措令全球市场感到震惊。受此政策影响，精炼铜价格迅速飙升，引发了包括《华尔街日报》和《环球邮报》在内的多家主流媒体对供应链及通胀压力的广泛关注。",
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
+   "pubTime": "21:00",
+   "pubTs": "2026-12-31T21:00:58+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "值得持有十年的高性价比车型推荐",
+   "summary": "《今日美国》发布了一篇关于长期持有汽车的导购建议，重点推荐了一款在可负担性、耐用性和维护成本方面表现卓越的车型。该文章旨在为寻求长期稳定交通工具的消费者提供参考，强调了在当前市场环境下选择高性价比汽车的重要性。",
+   "source": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVZfQ0xEQzdPckwxdTY1dHRBck1PV2RaUnNsdFhfZUZ6VGhHaTVGbWRLV1YycHFpMFVELXpvUWpPZ1hQTjVobEFJd3RVUVNYbTI3T1BDeVc3bGUyNERlRm90elp5RGdWZW5MbnhVcFkyZ29ON2dZWm9KUklzWU9yalN1TkFnZlJrNEduemhWNmhMTTIxeXhMRzhycWR3UmhndzZ5V0JTcUY4dFh3ZGRN?oc=5",
+   "pubTime": "20:03",
+   "pubTs": "2026-12-31T20:03:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "2026年度最佳车型盘点：从超级跑车到创新技术",
+   "summary": "Ars Technica等多家媒体发布了2026年度最佳车型回顾。评选涵盖了阿斯顿·马丁Valhalla和迈凯伦W1等顶级超跑，同时也关注了汽车领域的五大技术创新。这些评测展示了2026年汽车工业在性能、设计和智能化方面的最新突破。",
+   "source": "Ars Technica",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkYyelNkNlU5OUpfZWo4Z01SRkpqc3BKaHJjUVNBcWFQQ2g0LVN2Z21WaXdlQVVRaFQzQkxudzBSUFVHcU9BcFhQYXNZU1pnV2VIdy1pTm5Yd2tvOUpHcVpWWC1lekNFYXZKMVpQam1xZmpmSERRbkYtclhaY0tHaF82cTE?oc=5",
+   "pubTime": "20:00",
+   "pubTs": "2026-12-31T20:00:03+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "比特币未能通过各项市场考验，面临自FTX倒闭以来最糟糕的一年",
+   "summary": "《华尔街日报》指出比特币在多项市场测试中表现不佳，由于加密担忧和市场情绪低迷，比特币正面临自FTX倒闭以来最严重的年度亏损。尽管有观点认为这可能是买入机会，但连续两年的亏损和市场信心的丧失使其前景充满不确定性。",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1VVdEtDNDlkS1ZfSmtSamVhQ1RwemRGODAxbDlWSmVzQXdPODhBZzJ5N3RzeXhla2FiaFNhVl9yYmR2N3JFbllYMkxNMUg2YXBfM2wxQmNYTjhSbDRPTWltTGVubWJVaXFqUzc0bnNkODBuanJyVE5uRmFNUjhtYS1iT1I?oc=5",
+   "pubTime": "18:30",
+   "pubTs": "2026-12-31T18:30:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "人工智能助力医疗新药研发，2026年行业投入达37亿美元",
+   "summary": "2026年人工智能在医疗领域迎来爆发式增长，研究人员利用AI在药物研发方面取得了突破性进展。Menlo Ventures的报告显示，该年度医疗AI领域的支出高达37亿美元，AI已成为推动医学创新、解决支付方摩擦及提升临床证据质量的核心力量。",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xM0ZGR3pndUpfdHJmLWxlZ0VtTEJTVnV6c1N6RUJtM1hYZkRWUWw3bTdnY2pSdFpwT01iaHBDcGV4bFN4RzRfUWM5WVJ3ZzRVclByNFRWeE4zbzY5MjdUSHpwSG5GM2tKenAwNDlnSTVIcGFEeHNV?oc=5",
+   "pubTime": "18:06",
+   "pubTs": "2026-12-31T18:06:52+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "2026年市场回顾：战争阴云、债券波动与人工智能热潮",
+   "summary": "2026年的全球市场经历了剧烈动荡，主要受伊朗战争、人工智能波动及石油供应冲击的影响。路透社和彭博社指出，这一年的市场特征包括IPO热潮、比特币崩盘以及受地缘政治驱动的欧洲股市动荡，多重因素交织定义了极具挑战性的年度金融走势。",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+   "pubTime": "17:46",
+   "pubTs": "2026-12-31T17:46:50+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "比亚迪高管李柯回应福特首席执行官：应积极参与竞争而非仅发警告",
+   "summary": "针对福特首席执行官吉姆·法利对中国电动汽车威胁的警告，比亚迪执行副总裁李柯回应称，传统车企应积极加入竞争。作为全球最大的电动汽车生产商，比亚迪的崛起引发了国际车企的警觉，双方的互动凸显了全球汽车行业向电动化转型过程中的激烈博弈。",
+   "source": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmp1blpETmxUczMzV0x5QkU4dHlnUzk4M05QMmVPOUpmbWs2Q1cwOGhRblctamMwZl9YQU41YzlXVjVVckV6VWxfYUZxcmt2MjIzVDU2bS1nczBrNGtCOFN6MTRMZUhVVHg2WHlJazVDcXBrZ3UxQW1BMkJlNWxXUVJLREZsYlE?oc=5",
+   "pubTime": "17:20",
+   "pubTs": "2026-12-31T17:20:00+08:00",
+   "block": "谷歌精选",
+   "isNew": true
+  },
+  {
+   "title": "土耳其弃用俄制防空系统 促美国解除制裁交付F-35战机",
+   "summary": "土耳其证实已放弃并移出俄制S-400防空系统，旨在化解与美国的军购争端。土耳其国防部敦促美方尽快解除相关制裁，并恢复F-35战机的供应。美国对此表示欢迎，此前曾因该系统将土耳其逐出F-35项目。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261231-10231970",
+   "pubTime": "21:42",
+   "pubTs": "2026-12-31T21:42:38+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "特朗普签署航空安全法案 强制客机配备防撞监测系统",
+   "summary": "美国总统特朗普签署航空安全法案，强制要求客机配备防撞监测设备并加强军民航协调。该法案旨在吸取2025年华盛顿空难教训，纳入了多项安全建议，要求大型飞机运营商最迟于2031年底完成相关设备安装。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261231-10231873",
+   "pubTime": "20:47",
+   "pubTs": "2026-12-31T20:47:35+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "冬季风暴元旦袭法国 多地列车服务将受影响",
+   "summary": "冬季风暴“埃里克”预计于元旦凌晨登陆法国，带来强风暴雨并严重影响假期出行。法国气象局已针对多个省份发布橙色预警，西部地区列车服务将面临暂停或干扰，内政部呼吁民众避免非必要出行。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261231-10231740",
+   "pubTime": "19:33",
+   "pubTs": "2026-12-31T19:33:32+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "俄乌完成战俘交换 俄指乌方违反新年停火协议",
+   "summary": "俄乌双方完成新一轮战俘交换，各释放350名军人。尽管双方此前达成新年停火协议，但俄罗斯指责乌军在协议生效后多次发动袭击，违反停火约定。乌方目前尚未对此指控作出回应，两天内双方共交换1400人。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261231-10231653",
+   "pubTime": "19:04",
+   "pubTs": "2026-12-31T19:04:52+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "美国施压古巴结束共产党统治 古巴总统誓言绝不屈服",
+   "summary": "美军空袭哈瓦那后，特朗普政府继续施压要求结束古巴共产党统治，并警告可能发动更多袭击。古巴总统迪亚斯-卡内尔对此表示强烈抗议，誓言绝不向美国屈服投降，将坚定捍卫古巴革命成果，局势持续紧张。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261231-10231560",
+   "pubTime": "18:29",
+   "pubTs": "2026-12-31T18:29:10+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "美情报评估：特朗普虽加大施压 古巴政权仍稳固",
+   "summary": "美国情报机构评估认为，尽管特朗普政府加大经济与军事施压，但古巴政权依然稳固。分析指出，目前的军事打击难以实现政权更迭的目标，古巴领导层相信能熬过此轮压力，除非美国采取更直接的行动。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261231-10230359",
+   "pubTime": "17:46",
+   "pubTs": "2026-12-31T17:46:10+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令",
+   "summary": "美国总统特朗普签署法案，规定至少在2042年前禁止中国汽车进入美国市场，并允许商务部无限期延长禁令。此举旨在保护本土制造业及国家安全，同时美国还宣布将分阶段上调进口精炼铜的关税。",
+   "source": "联合早报",
+   "url": "https://www.zaobao.com.sg/news/world/story20261231-10230885",
+   "pubTime": "17:43",
+   "pubTs": "2026-12-31T17:43:57+08:00",
+   "block": "国际视野",
+   "isNew": true
+  },
+  {
+   "title": "存储大年，中部两座半导体产业重镇的进阶",
+   "summary": "西安奕材拟向武汉和合肥的硅材料基地分别投资60亿元及97亿元，其武汉工厂尚未投产产能即被锁定。同时，TCL中环子公司也计划在合肥投资82亿元建设大硅片项目，显示出中部地区半导体产业正加速进阶。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2578961",
+   "pubTime": "22:21",
+   "pubTs": "2026-12-31T22:21:14+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "哈国子公司8.9亿元订单解除 金卡智能称将参与后续招投标|速读公告",
+   "summary": "金卡智能公告称，因最终客户尚无确认的资金来源，其哈萨克斯坦子公司与BTS Digital签署协议，解除价值约8.9亿元人民币的智能燃气表销售合同。公司表示将继续关注该项目进展，并积极参与后续的招投标工作。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2578963",
+   "pubTime": "22:14",
+   "pubTs": "2026-12-31T22:14:14+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "华润微拟挂牌转让子公司股权 价格不低于3.47亿元 标的公司今年获宝鼎投资入股",
+   "summary": "华润微拟在上海联合产权交易所公开挂牌转让子公司润新微电子33.25%的股权，底价不低于3.47亿元。润新微主要从事硅基氮化镓材料及元器件研发，产品应用于新能源汽车等领域，今年曾获得外部投资入股。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2578958",
+   "pubTime": "22:06",
+   "pubTs": "2026-12-31T22:06:02+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "英伟达跌落美股市值榜首 历史上类似遭遇者多在次年大幅反弹",
+   "summary": "英伟达市值较峰值蒸发约2.5万亿美元，排名滑落至全美第四，今年累计下跌约27%。历史数据显示，此前在市值榜首遭遇类似重挫的巨头多在次年迎来反弹，其中苹果公司曾在一年内收复全部失地。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2578949",
+   "pubTime": "21:49",
+   "pubTs": "2026-12-31T21:49:43+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "民营房企滨江集团明年锚定600亿销售目标 融资成本控制在2.7%以内",
+   "summary": "民营房企滨江集团将2027年销售目标定为600亿元以上，力争排名进入全国前15。管理层表示，在当前市场调整期，公司将采取适度防守策略，优先确保财务安全与稳定运营，并计划将融资成本控制在2.7%以内。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2578952",
+   "pubTime": "21:46",
+   "pubTs": "2026-12-31T21:46:41+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "美股矿业、油气板块逆势走强 网络安全牛股再冲新高 | 今夜看点",
+   "summary": "受芯片出口法案及精炼铜关税影响，美股三大期指走弱，但矿业与油气板块逆势走强。2026年最后一个交易日，网络安全板块表现亮眼，多只个股冲向新高，而标普500指数在经历波动后全年仍保有约7%的涨幅。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2578933",
+   "pubTime": "21:27",
+   "pubTs": "2026-12-31T21:27:23+08:00",
+   "block": "财经深度",
+   "isNew": true
+  },
+  {
+   "title": "上市25年 产能全国第二 纸企山鹰国际锁定退市 | 速读公告",
+   "summary": "老牌纸企山鹰国际因连续20个交易日股价低于1元，触及交易类强制退市情形，将于明年1月4日起停牌。尽管公司产能位居全国第二，但因扩张过快导致业绩未能同步跟上，最终在上市25年后走向退市终点。",
+   "source": "财联社",
+   "url": "https://www.cls.cn/detail/2578938",
+   "pubTime": "21:23",
+   "pubTs": "2026-12-31T21:23:37+08:00",
+   "block": "财经深度",
+   "isNew": true
+  }
+ ]
+}
